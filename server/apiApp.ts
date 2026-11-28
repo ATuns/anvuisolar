@@ -78,6 +78,7 @@ function resolveSessionSecret(): string {
   if (IS_VERCEL) {
     const seed = [
       process.env.ADMIN_PASSWORD || '',
+      KV_TOKEN || '',
       process.env.VERCEL_PROJECT_ID || '',
       process.env.VERCEL_ORG_ID || '',
       'an-vui-solar-session-v1',
