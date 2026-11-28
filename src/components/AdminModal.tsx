@@ -126,11 +126,13 @@ export function AdminModal({
     configured: boolean;
     defaultUsername: string;
     source: 'env' | 'claimed' | 'unconfigured';
+    storageMode: 'cloud-redis' | 'ephemeral-tmp' | 'local-disk';
   }>({
     loading: true,
     configured: true,
     defaultUsername: 'Admin',
     source: 'unconfigured',
+    storageMode: 'local-disk',
   });
 
   // Auth form fields
@@ -253,6 +255,7 @@ export function AdminModal({
     setLeadsLoading(true);
     try {
       const res = await fetch('/api/leads', {
+        cache: 'no-store',
         headers: { Authorization: `Bearer ${adminToken}` },
       });
       if (res.status === 401) {
@@ -289,6 +292,7 @@ export function AdminModal({
     setActionNotice('');
 
     fetch('/api/admin/status', {
+      cache: 'no-store',
       headers: adminToken ? { Authorization: `Bearer ${adminToken}` } : undefined,
     })
       .then((res) => res.json())
@@ -299,6 +303,7 @@ export function AdminModal({
           configured: Boolean(data.configured),
           defaultUsername: data.defaultUsername || 'Admin',
           source: data.source || 'unconfigured',
+          storageMode: data.storageMode || 'local-disk',
         });
         setLoginUser(data.defaultUsername || 'Admin');
         if (adminToken && !data.authenticated) {
@@ -911,14 +916,14 @@ export function AdminModal({
                   <div className="p-3.5 rounded-xl bg-[#FFF8E6] border border-[#F5A600]/50 text-xs text-[#0F223D] leading-relaxed">
                     <p className="font-bold mb-1">Thiết lập tài khoản Admin lần đầu</p>
                     <p>
-                      Mật khẩu quản trị chưa được cấu hình trên máy chủ. Hãy tạo mật khẩu một lần (được mã
-                      hóa an toàn trên máy chủ) để khóa quyền quản trị cho AN VUI SOLAR.
+                      Mật khẩu quản trị chưa được cấu hình trong biến môi trường máy chủ. Hãy đặt mật
+                      khẩu một lần (ví dụ: <strong>AnVui@123</strong>) để mở khóa trang quản trị.
                     </p>
                   </div>
                 ) : (
                   <p className="text-sm text-[#5C6F87]">
                     Đăng nhập để thêm, chỉnh sửa hoặc xóa Sản phẩm, Loại &amp; Hãng, Lắp đặt trọn gói, Solar
-                    Pump, Dự án và Blog.
+                    Pump, Dự án, Blog và thông tin Liên hệ.
                   </p>
                 )}
 
@@ -1071,7 +1076,13 @@ export function AdminModal({
                 Trang quản trị AN VUI SOLAR
               </h2>
               <p className="text-xs text-slate-300">
-                Đang đăng nhập: <span className="text-[#F5A600] font-semibold">{adminUsername || 'Admin'}</span> · Phím tắt ẩn: Ctrl + X + 1
+                Đang đăng nhập:{' '}
+                <span className="text-[#F5A600] font-semibold">{adminUsername || 'Admin'}</span> ·{' '}
+                {authStatus.storageMode === 'cloud-redis'
+                  ? 'Đã kết nối Cloud Redis (đồng bộ mọi thiết bị)'
+                  : authStatus.storageMode === 'ephemeral-tmp'
+                    ? 'Chưa gắn Vercel Storage (Upstash Redis)'
+                    : 'Phím tắt ẩn: Ctrl + X + 1'}
               </p>
             </div>
           </div>
@@ -1081,7 +1092,7 @@ export function AdminModal({
               type="button"
               onClick={handleResetDefaults}
               disabled={saving}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-slate-200 hover:text-white bg-white/10 hover:bg-white/15 rounded-lg cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-slate-200 hover:text-white bg-white/10 hover:bg-white/15 rounded-lg cursor-pointer disabled:opacity-50"
               title="Khôi phục dữ liệu mẫu ban đầu"
             >
               <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
@@ -1175,8 +1186,15 @@ export function AdminModal({
         </div>
 
         {/* Status Banners */}
-        {(actionNotice || actionError) && (
-          <div className="px-6 pt-3 shrink-0">
+        {(authStatus.storageMode === 'ephemeral-tmp' || actionNotice || actionError) && (
+          <div className="px-6 pt-3 shrink-0 space-y-2">
+            {authStatus.storageMode === 'ephemeral-tmp' && (
+              <p className="text-xs sm:text-sm font-medium text-amber-900 bg-amber-50 border border-amber-300 rounded-lg px-4 py-2.5">
+                Website trên Vercel chưa kết nối cơ sở dữ liệu đám mây. Hãy vào trang dự án trên{' '}
+                <strong>Vercel → tab Storage → Create Database → Upstash Redis → Connect Project</strong>{' '}
+                rồi Redeploy để mọi chỉnh sửa lưu vĩnh viễn và đồng bộ trên mọi thiết bị.
+              </p>
+            )}
             {actionNotice && (
               <p className="text-xs sm:text-sm font-medium text-[#0F223D] bg-[#FFF8E6] border border-[#F5A600] rounded-lg px-4 py-2.5">
                 {actionNotice}

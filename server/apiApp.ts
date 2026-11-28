@@ -226,13 +226,18 @@ async function readCmsData(): Promise<CmsData> {
 
 async function writeCmsData(data: CmsData): Promise<void> {
   if (HAS_REMOTE_KV) {
-    await kvSetJson(KV_CMS_KEY, data);
+    const ok = await kvSetJson(KV_CMS_KEY, data);
+    if (!ok) {
+      throw new Error('Không thể ghi dữ liệu lên Upstash Redis. Vui lòng kiểm tra biến môi trường Storage trên Vercel.');
+    }
   }
   try {
     ensureDataDir();
     fs.writeFileSync(CMS_FILE, JSON.stringify(data, null, 2), 'utf8');
   } catch {
-    // Ignore local write failure when remote KV is active on serverless
+    if (!HAS_REMOTE_KV) {
+      throw new Error('Không thể lưu dữ liệu trên máy chủ.');
+    }
   }
 }
 
@@ -254,13 +259,18 @@ async function readLeads(): Promise<LeadSubmission[]> {
 async function writeLeads(leads: LeadSubmission[]): Promise<void> {
   const trimmed = leads.slice(0, 500);
   if (HAS_REMOTE_KV) {
-    await kvSetJson(KV_LEADS_KEY, trimmed);
+    const ok = await kvSetJson(KV_LEADS_KEY, trimmed);
+    if (!ok) {
+      throw new Error('Không thể lưu danh sách báo giá lên Upstash Redis.');
+    }
   }
   try {
     ensureDataDir();
     fs.writeFileSync(LEADS_FILE, JSON.stringify(trimmed, null, 2), 'utf8');
   } catch {
-    // Ignore local write failure when remote KV is active on serverless
+    if (!HAS_REMOTE_KV) {
+      throw new Error('Không thể lưu danh sách báo giá trên máy chủ.');
+    }
   }
 }
 
@@ -680,7 +690,15 @@ function sanitizeCmsItem(
 
 export function createApiApp(): Express {
   const app = express();
-  app.use(express.json({ limit: '2mb' }));
+  app.use(express.json({ limit: '4mb' }));
+
+  // Prevent browser or CDN edge caching of live API responses
+  app.use('/api', (_req, res, next) => {
+    res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate, proxy-revalidate');
+    res.setHeader('Pragma', 'no-cache');
+    res.setHeader('Expires', '0');
+    next();
+  });
 
   // ==========================================================================
   // Public CMS Read Endpoint
@@ -703,6 +721,7 @@ export function createApiApp(): Express {
       defaultUsername: status.defaultUsername,
       authenticated: Boolean(verified),
       username: verified?.sub ?? null,
+      storageMode: HAS_REMOTE_KV ? 'cloud-redis' : IS_VERCEL ? 'ephemeral-tmp' : 'local-disk',
     });
   });
 
@@ -814,6 +833,13 @@ export function createApiApp(): Express {
         data.categories.push(sanitized as CategoryMenuBranch);
       } else {
         (data[collection] as unknown[]).unshift(sanitized);
+        if (collection === 'products') {
+          const prod = sanitized as SolarProduct;
+          const cat = data.categories.find((c) => c.id === prod.category);
+          if (cat && prod.brand && !cat.brands.some((b) => b.toLowerCase() === prod.brand.toLowerCase())) {
+            cat.brands.push(prod.brand);
+          }
+        }
       }
       await writeCmsData(data);
       res.status(201).json({ item: sanitized, data });
@@ -849,6 +875,12 @@ export function createApiApp(): Express {
         data.products = data.products.map((prod) =>
           prod.category === updatedCat.id ? { ...prod, categoryLabel: updatedCat.label } : prod
         );
+      } else if (collection === 'products') {
+        const prod = sanitized as SolarProduct;
+        const cat = data.categories.find((c) => c.id === prod.category);
+        if (cat && prod.brand && !cat.brands.some((b) => b.toLowerCase() === prod.brand.toLowerCase())) {
+          cat.brands.push(prod.brand);
+        }
       }
 
       await writeCmsData(data);

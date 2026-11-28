@@ -1,0 +1,727 @@
+{
+  "entities": {
+    "Category": {
+      "title": "Category",
+      "description": "Product category branch and its associated manufacturer brands.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "brands": {
+          "type": "array",
+          "description": "Bounded list of manufacturer brands (max 30 items)."
+        },
+        "sortOrder": {
+          "type": "number"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "label", "description", "brands", "sortOrder", "createdAt", "updatedAt"]
+    },
+    "Product": {
+      "title": "Product",
+      "description": "Solar equipment product with specs, variants, and multi-image gallery.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "sku": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "brand": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "categoryLabel": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "shortDesc": {
+          "type": "string",
+          "maxLength": 320
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 1500
+        },
+        "image": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "images": {
+          "type": "array",
+          "description": "Bounded gallery image URLs (max 12 items)."
+        },
+        "customIllustration": {
+          "type": "string",
+          "enum": ["", "smart-meter", "ac-dc-box", "mounting-rail"],
+          "maxLength": 40
+        },
+        "warranty": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "availability": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "specs": {
+          "type": "array",
+          "description": "Bounded list of key-value technical specifications (max 12 items)."
+        },
+        "variants": {
+          "type": "array",
+          "description": "Bounded list of pricing variants (1 to 8 items)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "sku",
+        "name",
+        "brand",
+        "category",
+        "categoryLabel",
+        "shortDesc",
+        "description",
+        "image",
+        "images",
+        "customIllustration",
+        "warranty",
+        "availability",
+        "specs",
+        "variants",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "TurnkeyPackage": {
+      "title": "TurnkeyPackage",
+      "description": "Turnkey solar installation package.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "subtitle": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "capacityKwp": {
+          "type": "number"
+        },
+        "monthlyBillRange": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "systemType": {
+          "type": "string",
+          "enum": ["storage", "no-storage"],
+          "maxLength": 20
+        },
+        "systemTypeLabel": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "priceVnd": {
+          "type": "number"
+        },
+        "monthlyGenerationKwh": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "inverterModel": {
+          "type": "string",
+          "maxLength": 140
+        },
+        "batterySpec": {
+          "type": "string",
+          "maxLength": 140
+        },
+        "panelSpec": {
+          "type": "string",
+          "maxLength": 140
+        },
+        "warranty": {
+          "type": "string",
+          "maxLength": 140
+        },
+        "highlights": {
+          "type": "array",
+          "description": "Bounded list of package highlights (max 8 items)."
+        },
+        "featured": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "subtitle",
+        "capacityKwp",
+        "monthlyBillRange",
+        "systemType",
+        "systemTypeLabel",
+        "priceVnd",
+        "monthlyGenerationKwh",
+        "inverterModel",
+        "batterySpec",
+        "panelSpec",
+        "warranty",
+        "highlights",
+        "featured",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "SolarPump": {
+      "title": "SolarPump",
+      "description": "Solar agricultural water pumping system.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "powerHp": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "panelCapacity": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "dailyWaterFlow": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "maxHead": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "inverterSpec": {
+          "type": "string",
+          "maxLength": 180
+        },
+        "panelSpec": {
+          "type": "string",
+          "maxLength": 180
+        },
+        "priceVnd": {
+          "type": "number"
+        },
+        "application": {
+          "type": "string",
+          "maxLength": 260
+        },
+        "highlights": {
+          "type": "array",
+          "description": "Bounded list of pump highlights (max 8 items)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "powerHp",
+        "panelCapacity",
+        "dailyWaterFlow",
+        "maxHead",
+        "inverterSpec",
+        "panelSpec",
+        "priceVnd",
+        "application",
+        "highlights",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Project": {
+      "title": "Project",
+      "description": "Completed solar installation project showcase.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180
+        },
+        "category": {
+          "type": "string",
+          "enum": ["residential", "villa", "commercial"],
+          "maxLength": 30
+        },
+        "categoryLabel": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "location": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "capacityKwp": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "equipment": {
+          "type": "string",
+          "maxLength": 240
+        },
+        "beforeBill": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "afterBill": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "completedDate": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "image": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "summary": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "category",
+        "categoryLabel",
+        "location",
+        "capacityKwp",
+        "equipment",
+        "beforeBill",
+        "afterBill",
+        "completedDate",
+        "image",
+        "summary",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "BlogPost": {
+      "title": "BlogPost",
+      "description": "Educational solar blog article.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "slug": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "category": {
+          "type": "string",
+          "enum": ["guide", "solax", "savings"],
+          "maxLength": 30
+        },
+        "categoryLabel": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "publishedAt": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "readTime": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "excerpt": {
+          "type": "string",
+          "maxLength": 400
+        },
+        "sections": {
+          "type": "array",
+          "description": "Bounded list of article sections (1 to 12 items)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "slug",
+        "title",
+        "category",
+        "categoryLabel",
+        "publishedAt",
+        "readTime",
+        "excerpt",
+        "sections",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ContactInfo": {
+      "title": "ContactInfo",
+      "description": "Public business contact details and Zalo quick-contact settings.",
+      "type": "object",
+      "properties": {
+        "hotline": {
+          "type": "string",
+          "minLength": 6,
+          "maxLength": 40
+        },
+        "workingHours": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "zaloPhone": {
+          "type": "string",
+          "minLength": 6,
+          "maxLength": 30
+        },
+        "zaloButtonLabel": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "email": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "addressMain": {
+          "type": "string",
+          "maxLength": 240
+        },
+        "addressBranch": {
+          "type": "string",
+          "maxLength": 240
+        },
+        "footerAddress": {
+          "type": "string",
+          "maxLength": 260
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "hotline",
+        "workingHours",
+        "zaloPhone",
+        "zaloButtonLabel",
+        "email",
+        "addressMain",
+        "addressBranch",
+        "footerAddress",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CatalogMeta": {
+      "title": "CatalogMeta",
+      "description": "Metadata document tracking whether default catalog data has been seeded to Firestore.",
+      "type": "object",
+      "properties": {
+        "seeded": {
+          "type": "boolean"
+        },
+        "version": {
+          "type": "number"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["seeded", "version", "createdAt", "updatedAt"]
+    },
+    "Lead": {
+      "title": "Lead",
+      "description": "Private customer quote, contact, or order submission (PII-isolated, Admin-only read/update/delete).",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "source": {
+          "type": "string",
+          "enum": ["quote", "contact", "order"],
+          "maxLength": 20
+        },
+        "status": {
+          "type": "string",
+          "enum": ["new", "contacted", "quoted", "closed"],
+          "maxLength": 20
+        },
+        "customerName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "phone": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 30
+        },
+        "city": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "roofType": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "subtitle": {
+          "type": "string",
+          "maxLength": 240
+        },
+        "monthlyBillVnd": {
+          "type": "number"
+        },
+        "requiredKwp": {
+          "type": "number"
+        },
+        "installedKwp": {
+          "type": "number"
+        },
+        "estimatedPriceVnd": {
+          "type": "number"
+        },
+        "recommendedEquipment": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "message": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "adminNote": {
+          "type": "string",
+          "maxLength": 600
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "source",
+        "status",
+        "customerName",
+        "phone",
+        "city",
+        "roofType",
+        "title",
+        "subtitle",
+        "monthlyBillVnd",
+        "requiredKwp",
+        "installedKwp",
+        "estimatedPriceVnd",
+        "recommendedEquipment",
+        "message",
+        "adminNote",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Authorized admin account registry (Admin-only).",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160
+        },
+        "role": {
+          "type": "string",
+          "enum": ["admin"],
+          "maxLength": 20
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "email", "role", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/categories/{categoryId}": {
+      "schema": { "$ref": "#/entities/Category" },
+      "description": "Public product categories and manufacturer brand lists, writable only by verified admins."
+    },
+    "/products/{productId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "Public solar product catalog, writable only by verified admins."
+    },
+    "/packages/{packageId}": {
+      "schema": { "$ref": "#/entities/TurnkeyPackage" },
+      "description": "Public turnkey solar installation packages, writable only by verified admins."
+    },
+    "/pumps/{pumpId}": {
+      "schema": { "$ref": "#/entities/SolarPump" },
+      "description": "Public solar water pump systems, writable only by verified admins."
+    },
+    "/projects/{projectId}": {
+      "schema": { "$ref": "#/entities/Project" },
+      "description": "Public completed installation case studies, writable only by verified admins."
+    },
+    "/blogs/{blogId}": {
+      "schema": { "$ref": "#/entities/BlogPost" },
+      "description": "Public educational blog articles, writable only by verified admins."
+    },
+    "/siteContact/{docId}": {
+      "schema": { "$ref": "#/entities/ContactInfo" },
+      "description": "Public business hotline, Zalo number, and address configuration (docId: main), writable only by verified admins."
+    },
+    "/catalogMeta/{docId}": {
+      "schema": { "$ref": "#/entities/CatalogMeta" },
+      "description": "Public catalog seeding state document (docId: state), writable only by verified admins."
+    },
+    "/leads/{leadId}": {
+      "schema": { "$ref": "#/entities/Lead" },
+      "description": "Customer quote, contact, and order submissions containing PII. Public create with strict validation; read/update/delete strictly restricted to verified admins."
+    },
+    "/admins/{adminUid}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "RBAC admin registry. Readable by self or admin; writable only by bootstrapped super-admin."
+    }
+  }
+}

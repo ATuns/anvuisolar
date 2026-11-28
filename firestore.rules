@@ -1,0 +1,599 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Pillar 1 / Global Safety Net: Default-deny catch-all
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // ========================================================================
+    // Phase 3: Hardened Global Primitives
+    // ========================================================================
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isBootstrappedAdmin() {
+      return isVerifiedUser() && request.auth.token.email == 'cbenergyvn@gmail.com';
+    }
+
+    function isAdmin() {
+      return isBootstrappedAdmin() || (
+        isVerifiedUser() &&
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isStr(val, minLen, maxLen) {
+      return val is string && val.size() >= minLen && val.size() <= maxLen;
+    }
+
+    function isNonNegNumber(val) {
+      return (val is int || val is float) && val >= 0;
+    }
+
+    function isStringList(val, maxItems) {
+      return val is list &&
+        val.size() <= maxItems &&
+        (val.size() == 0 || (val[0] is string && val[0].size() <= 1000));
+    }
+
+    function isSpecList(val, maxItems) {
+      return val is list &&
+        val.size() <= maxItems &&
+        (
+          val.size() == 0 ||
+          (
+            val[0] is map &&
+            val[0].keys().hasAll(['label', 'value']) &&
+            val[0].keys().hasOnly(['label', 'value']) &&
+            isStr(val[0].label, 1, 80) &&
+            isStr(val[0].value, 1, 140)
+          )
+        );
+    }
+
+    function isVariantList(val, maxItems) {
+      return val is list &&
+        val.size() >= 1 &&
+        val.size() <= maxItems &&
+        val[0] is map &&
+        val[0].keys().hasAll(['id', 'label', 'priceVnd', 'specHighlight']) &&
+        val[0].keys().hasOnly(['id', 'label', 'priceVnd', 'specHighlight']) &&
+        isStr(val[0].id, 1, 60) &&
+        isStr(val[0].label, 1, 80) &&
+        isNonNegNumber(val[0].priceVnd) &&
+        isStr(val[0].specHighlight, 0, 140);
+    }
+
+    function isSectionList(val, maxItems) {
+      return val is list &&
+        val.size() >= 1 &&
+        val.size() <= maxItems &&
+        val[0] is map &&
+        val[0].keys().hasAll(['heading', 'content']) &&
+        val[0].keys().hasOnly(['heading', 'content']) &&
+        isStr(val[0].heading, 1, 160) &&
+        isStr(val[0].content, 0, 2000);
+    }
+
+    // ========================================================================
+    // Pillar 2: Validation Blueprints (Anti-Update-Gap)
+    // ========================================================================
+    function isValidCategory(data, docId) {
+      return data.keys().hasAll(['id', 'label', 'description', 'brands', 'sortOrder', 'createdAt', 'updatedAt']) &&
+        data.keys().hasOnly(['id', 'label', 'description', 'brands', 'sortOrder', 'createdAt', 'updatedAt']) &&
+        isValidId(data.id) &&
+        data.id == docId &&
+        data.id != 'all' &&
+        data.id.size() <= 80 &&
+        isStr(data.label, 1, 80) &&
+        isStr(data.description, 0, 200) &&
+        isStringList(data.brands, 30) &&
+        isNonNegNumber(data.sortOrder) &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidProduct(data, docId) {
+      return data.keys().hasAll([
+          'id', 'sku', 'name', 'brand', 'category', 'categoryLabel',
+          'shortDesc', 'description', 'image', 'images', 'customIllustration',
+          'warranty', 'availability', 'specs', 'variants', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'id', 'sku', 'name', 'brand', 'category', 'categoryLabel',
+          'shortDesc', 'description', 'image', 'images', 'customIllustration',
+          'warranty', 'availability', 'specs', 'variants', 'createdAt', 'updatedAt'
+        ]) &&
+        isValidId(data.id) &&
+        data.id == docId &&
+        data.id.size() <= 80 &&
+        isStr(data.sku, 1, 40) &&
+        isStr(data.name, 1, 160) &&
+        isStr(data.brand, 1, 60) &&
+        isValidId(data.category) &&
+        data.category.size() <= 80 &&
+        isStr(data.categoryLabel, 1, 80) &&
+        isStr(data.shortDesc, 0, 320) &&
+        isStr(data.description, 0, 1500) &&
+        isStr(data.image, 0, 1000) &&
+        isStringList(data.images, 12) &&
+        isStr(data.customIllustration, 0, 40) &&
+        data.customIllustration in ['', 'smart-meter', 'ac-dc-box', 'mounting-rail'] &&
+        isStr(data.warranty, 0, 120) &&
+        isStr(data.availability, 0, 80) &&
+        isSpecList(data.specs, 12) &&
+        isVariantList(data.variants, 8) &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidPackage(data, docId) {
+      return data.keys().hasAll([
+          'id', 'name', 'subtitle', 'capacityKwp', 'monthlyBillRange',
+          'systemType', 'systemTypeLabel', 'priceVnd', 'monthlyGenerationKwh',
+          'inverterModel', 'batterySpec', 'panelSpec', 'warranty',
+          'highlights', 'featured', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'id', 'name', 'subtitle', 'capacityKwp', 'monthlyBillRange',
+          'systemType', 'systemTypeLabel', 'priceVnd', 'monthlyGenerationKwh',
+          'inverterModel', 'batterySpec', 'panelSpec', 'warranty',
+          'highlights', 'featured', 'createdAt', 'updatedAt'
+        ]) &&
+        isValidId(data.id) &&
+        data.id == docId &&
+        data.id.size() <= 80 &&
+        isStr(data.name, 1, 160) &&
+        isStr(data.subtitle, 0, 200) &&
+        isNonNegNumber(data.capacityKwp) &&
+        isStr(data.monthlyBillRange, 0, 120) &&
+        isStr(data.systemType, 1, 20) &&
+        data.systemType in ['storage', 'no-storage'] &&
+        isStr(data.systemTypeLabel, 0, 80) &&
+        isNonNegNumber(data.priceVnd) &&
+        isStr(data.monthlyGenerationKwh, 0, 100) &&
+        isStr(data.inverterModel, 0, 140) &&
+        isStr(data.batterySpec, 0, 140) &&
+        isStr(data.panelSpec, 0, 140) &&
+        isStr(data.warranty, 0, 140) &&
+        isStringList(data.highlights, 8) &&
+        data.featured is bool &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidPump(data, docId) {
+      return data.keys().hasAll([
+          'id', 'name', 'powerHp', 'panelCapacity', 'dailyWaterFlow', 'maxHead',
+          'inverterSpec', 'panelSpec', 'priceVnd', 'application', 'highlights',
+          'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'id', 'name', 'powerHp', 'panelCapacity', 'dailyWaterFlow', 'maxHead',
+          'inverterSpec', 'panelSpec', 'priceVnd', 'application', 'highlights',
+          'createdAt', 'updatedAt'
+        ]) &&
+        isValidId(data.id) &&
+        data.id == docId &&
+        data.id.size() <= 80 &&
+        isStr(data.name, 1, 160) &&
+        isStr(data.powerHp, 0, 80) &&
+        isStr(data.panelCapacity, 0, 100) &&
+        isStr(data.dailyWaterFlow, 0, 100) &&
+        isStr(data.maxHead, 0, 100) &&
+        isStr(data.inverterSpec, 0, 180) &&
+        isStr(data.panelSpec, 0, 180) &&
+        isNonNegNumber(data.priceVnd) &&
+        isStr(data.application, 0, 260) &&
+        isStringList(data.highlights, 8) &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidProject(data, docId) {
+      return data.keys().hasAll([
+          'id', 'title', 'category', 'categoryLabel', 'location', 'capacityKwp', 'equipment',
+          'beforeBill', 'afterBill', 'completedDate', 'image', 'summary',
+          'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'id', 'title', 'category', 'categoryLabel', 'location', 'capacityKwp', 'equipment',
+          'beforeBill', 'afterBill', 'completedDate', 'image', 'summary',
+          'createdAt', 'updatedAt'
+        ]) &&
+        isValidId(data.id) &&
+        data.id == docId &&
+        data.id.size() <= 80 &&
+        isStr(data.title, 1, 180) &&
+        isStr(data.category, 1, 30) &&
+        data.category in ['residential', 'villa', 'commercial'] &&
+        isStr(data.categoryLabel, 0, 80) &&
+        isStr(data.location, 0, 120) &&
+        isStr(data.capacityKwp, 0, 80) &&
+        isStr(data.equipment, 0, 240) &&
+        isStr(data.beforeBill, 0, 80) &&
+        isStr(data.afterBill, 0, 80) &&
+        isStr(data.completedDate, 0, 60) &&
+        isStr(data.image, 0, 1000) &&
+        isStr(data.summary, 0, 500) &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidBlog(data, docId) {
+      return data.keys().hasAll([
+          'id', 'slug', 'title', 'category', 'categoryLabel', 'publishedAt', 'readTime',
+          'excerpt', 'sections', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'id', 'slug', 'title', 'category', 'categoryLabel', 'publishedAt', 'readTime',
+          'excerpt', 'sections', 'createdAt', 'updatedAt'
+        ]) &&
+        isValidId(data.id) &&
+        data.id == docId &&
+        data.id.size() <= 80 &&
+        isStr(data.slug, 1, 120) &&
+        isStr(data.title, 1, 200) &&
+        isStr(data.category, 1, 30) &&
+        data.category in ['guide', 'solax', 'savings'] &&
+        isStr(data.categoryLabel, 0, 80) &&
+        isStr(data.publishedAt, 0, 40) &&
+        isStr(data.readTime, 0, 40) &&
+        isStr(data.excerpt, 0, 400) &&
+        isSectionList(data.sections, 12) &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidContactInfo(data) {
+      return data.keys().hasAll([
+          'hotline', 'workingHours', 'zaloPhone', 'zaloButtonLabel',
+          'email', 'addressMain', 'addressBranch', 'footerAddress',
+          'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'hotline', 'workingHours', 'zaloPhone', 'zaloButtonLabel',
+          'email', 'addressMain', 'addressBranch', 'footerAddress',
+          'createdAt', 'updatedAt'
+        ]) &&
+        isStr(data.hotline, 6, 40) &&
+        isStr(data.workingHours, 0, 120) &&
+        isStr(data.zaloPhone, 6, 30) &&
+        isStr(data.zaloButtonLabel, 0, 40) &&
+        isStr(data.email, 0, 120) &&
+        isStr(data.addressMain, 0, 240) &&
+        isStr(data.addressBranch, 0, 240) &&
+        isStr(data.footerAddress, 0, 260) &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidCatalogMeta(data) {
+      return data.keys().hasAll(['seeded', 'version', 'createdAt', 'updatedAt']) &&
+        data.keys().hasOnly(['seeded', 'version', 'createdAt', 'updatedAt']) &&
+        data.seeded is bool &&
+        isNonNegNumber(data.version) &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidLead(data, docId) {
+      return data.keys().hasAll([
+          'id', 'source', 'status', 'customerName', 'phone', 'city',
+          'roofType', 'title', 'subtitle', 'monthlyBillVnd', 'requiredKwp',
+          'installedKwp', 'estimatedPriceVnd', 'recommendedEquipment',
+          'message', 'adminNote', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'id', 'source', 'status', 'customerName', 'phone', 'city',
+          'roofType', 'title', 'subtitle', 'monthlyBillVnd', 'requiredKwp',
+          'installedKwp', 'estimatedPriceVnd', 'recommendedEquipment',
+          'message', 'adminNote', 'createdAt', 'updatedAt'
+        ]) &&
+        isValidId(data.id) &&
+        data.id == docId &&
+        data.id.size() <= 80 &&
+        isStr(data.source, 1, 20) &&
+        data.source in ['quote', 'contact', 'order'] &&
+        isStr(data.status, 1, 20) &&
+        data.status in ['new', 'contacted', 'quoted', 'closed'] &&
+        isStr(data.customerName, 1, 120) &&
+        isStr(data.phone, 8, 30) &&
+        isStr(data.city, 0, 200) &&
+        isStr(data.roofType, 0, 80) &&
+        isStr(data.title, 1, 200) &&
+        isStr(data.subtitle, 0, 240) &&
+        isNonNegNumber(data.monthlyBillVnd) &&
+        isNonNegNumber(data.requiredKwp) &&
+        isNonNegNumber(data.installedKwp) &&
+        isNonNegNumber(data.estimatedPriceVnd) &&
+        isStr(data.recommendedEquipment, 0, 500) &&
+        isStr(data.message, 0, 1000) &&
+        isStr(data.adminNote, 0, 600) &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidAdminUser(data, docId) {
+      return data.keys().hasAll(['uid', 'email', 'role', 'createdAt', 'updatedAt']) &&
+        data.keys().hasOnly(['uid', 'email', 'role', 'createdAt', 'updatedAt']) &&
+        isValidId(data.uid) &&
+        data.uid == docId &&
+        isStr(data.email, 3, 160) &&
+        isStr(data.role, 1, 20) &&
+        data.role == 'admin' &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    // ========================================================================
+    // Collection Rules (Strict Evaluation Order: Auth -> Static -> Relational)
+    // ========================================================================
+
+    // 1. Product Categories & Brands (Public storefront catalog, Admin write)
+    match /categories/{categoryId} {
+      allow get: if isValidId(categoryId);
+      allow list: if resource.data.id is string;
+      allow create: if isVerifiedUser() &&
+        isValidId(categoryId) &&
+        isValidCategory(incoming(), categoryId) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time &&
+        isAdmin();
+      allow update: if isValidCategory(incoming(), categoryId) &&
+        isVerifiedUser() &&
+        isValidId(categoryId) &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        (
+          isAdmin() &&
+          incoming().diff(existing()).affectedKeys().hasOnly(['label', 'description', 'brands', 'sortOrder', 'updatedAt'])
+        );
+      allow delete: if isVerifiedUser() && isValidId(categoryId) && isAdmin();
+    }
+
+    // 2. Solar Products (Public storefront catalog, Admin write, FK category check)
+    match /products/{productId} {
+      allow get: if isValidId(productId);
+      allow list: if resource.data.id is string;
+      allow create: if isVerifiedUser() &&
+        isValidId(productId) &&
+        isValidProduct(incoming(), productId) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time &&
+        isAdmin() &&
+        existsAfter(/databases/$(database)/documents/categories/$(incoming().category));
+      allow update: if isValidProduct(incoming(), productId) &&
+        isVerifiedUser() &&
+        isValidId(productId) &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        (
+          isAdmin() &&
+          existsAfter(/databases/$(database)/documents/categories/$(incoming().category)) &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'sku', 'name', 'brand', 'category', 'categoryLabel',
+            'shortDesc', 'description', 'image', 'images', 'customIllustration',
+            'warranty', 'availability', 'specs', 'variants', 'updatedAt'
+          ])
+        );
+      allow delete: if isVerifiedUser() && isValidId(productId) && isAdmin();
+    }
+
+    // 3. Turnkey Solar Installation Packages
+    match /packages/{packageId} {
+      allow get: if isValidId(packageId);
+      allow list: if resource.data.id is string;
+      allow create: if isVerifiedUser() &&
+        isValidId(packageId) &&
+        isValidPackage(incoming(), packageId) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time &&
+        isAdmin();
+      allow update: if isValidPackage(incoming(), packageId) &&
+        isVerifiedUser() &&
+        isValidId(packageId) &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        (
+          isAdmin() &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'name', 'subtitle', 'capacityKwp', 'monthlyBillRange',
+            'systemType', 'systemTypeLabel', 'priceVnd', 'monthlyGenerationKwh',
+            'inverterModel', 'batterySpec', 'panelSpec', 'warranty',
+            'highlights', 'featured', 'updatedAt'
+          ])
+        );
+      allow delete: if isVerifiedUser() && isValidId(packageId) && isAdmin();
+    }
+
+    // 4. Solar Pump Systems
+    match /pumps/{pumpId} {
+      allow get: if isValidId(pumpId);
+      allow list: if resource.data.id is string;
+      allow create: if isVerifiedUser() &&
+        isValidId(pumpId) &&
+        isValidPump(incoming(), pumpId) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time &&
+        isAdmin();
+      allow update: if isValidPump(incoming(), pumpId) &&
+        isVerifiedUser() &&
+        isValidId(pumpId) &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        (
+          isAdmin() &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'name', 'powerHp', 'panelCapacity', 'dailyWaterFlow', 'maxHead',
+            'inverterSpec', 'panelSpec', 'priceVnd', 'application',
+            'highlights', 'updatedAt'
+          ])
+        );
+      allow delete: if isVerifiedUser() && isValidId(pumpId) && isAdmin();
+    }
+
+    // 5. Completed Projects
+    match /projects/{projectId} {
+      allow get: if isValidId(projectId);
+      allow list: if resource.data.id is string;
+      allow create: if isVerifiedUser() &&
+        isValidId(projectId) &&
+        isValidProject(incoming(), projectId) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time &&
+        isAdmin();
+      allow update: if isValidProject(incoming(), projectId) &&
+        isVerifiedUser() &&
+        isValidId(projectId) &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        (
+          isAdmin() &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'title', 'category', 'categoryLabel', 'location', 'capacityKwp', 'equipment',
+            'beforeBill', 'afterBill', 'completedDate', 'image', 'summary', 'updatedAt'
+          ])
+        );
+      allow delete: if isVerifiedUser() && isValidId(projectId) && isAdmin();
+    }
+
+    // 6. Educational Blog Articles
+    match /blogs/{blogId} {
+      allow get: if isValidId(blogId);
+      allow list: if resource.data.id is string;
+      allow create: if isVerifiedUser() &&
+        isValidId(blogId) &&
+        isValidBlog(incoming(), blogId) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time &&
+        isAdmin();
+      allow update: if isValidBlog(incoming(), blogId) &&
+        isVerifiedUser() &&
+        isValidId(blogId) &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        (
+          isAdmin() &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'slug', 'title', 'category', 'categoryLabel', 'publishedAt', 'readTime', 'excerpt', 'sections', 'updatedAt'
+          ])
+        );
+      allow delete: if isVerifiedUser() && isValidId(blogId) && isAdmin();
+    }
+
+    // 7. Public Business Contact & Zalo Settings (Single document: main)
+    match /siteContact/{docId} {
+      allow get: if isValidId(docId) && docId == 'main';
+      allow list: if false;
+      allow create: if isVerifiedUser() &&
+        isValidId(docId) &&
+        docId == 'main' &&
+        isValidContactInfo(incoming()) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time &&
+        isAdmin();
+      allow update: if isValidContactInfo(incoming()) &&
+        isVerifiedUser() &&
+        isValidId(docId) &&
+        docId == 'main' &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        (
+          isAdmin() &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'hotline', 'workingHours', 'zaloPhone', 'zaloButtonLabel',
+            'email', 'addressMain', 'addressBranch', 'footerAddress', 'updatedAt'
+          ])
+        );
+      allow delete: if false;
+    }
+
+    // 8. Catalog Seed Meta (Single document: state)
+    match /catalogMeta/{docId} {
+      allow get: if isValidId(docId) && docId == 'state';
+      allow list: if false;
+      allow create: if isVerifiedUser() &&
+        isValidId(docId) &&
+        docId == 'state' &&
+        isValidCatalogMeta(incoming()) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time &&
+        isAdmin();
+      allow update: if isValidCatalogMeta(incoming()) &&
+        isVerifiedUser() &&
+        isValidId(docId) &&
+        docId == 'state' &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        (
+          isAdmin() &&
+          incoming().diff(existing()).affectedKeys().hasOnly(['seeded', 'version', 'updatedAt'])
+        );
+      allow delete: if false;
+    }
+
+    // 9. Customer Quote / Contact / Order Leads (PII-Isolated: Admin-only read/update/delete)
+    match /leads/{leadId} {
+      allow get: if isVerifiedUser() && isValidId(leadId) && isAdmin();
+      allow list: if isBootstrappedAdmin();
+      allow create: if isValidId(leadId) &&
+        isValidLead(incoming(), leadId) &&
+        incoming().status == 'new' &&
+        incoming().adminNote == '' &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+      allow update: if isValidLead(incoming(), leadId) &&
+        isVerifiedUser() &&
+        isValidId(leadId) &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        (existing().status != 'closed' || isAdmin()) &&
+        (
+          isAdmin() &&
+          incoming().diff(existing()).affectedKeys().hasOnly(['status', 'adminNote', 'updatedAt'])
+        );
+      allow delete: if isVerifiedUser() && isValidId(leadId) && isAdmin();
+    }
+
+    // 10. RBAC Admin Registry (Self-read or Super-Admin only; Super-Admin write only)
+    match /admins/{adminUid} {
+      allow get: if isVerifiedUser() &&
+        isValidId(adminUid) &&
+        (request.auth.uid == adminUid || isBootstrappedAdmin());
+      allow list: if isBootstrappedAdmin();
+      allow create: if isBootstrappedAdmin() &&
+        isValidId(adminUid) &&
+        isValidAdminUser(incoming(), adminUid) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+      allow update: if isValidAdminUser(incoming(), adminUid) &&
+        isBootstrappedAdmin() &&
+        isValidId(adminUid) &&
+        incoming().uid == existing().uid &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['email', 'role', 'updatedAt']);
+      allow delete: if isBootstrappedAdmin() && isValidId(adminUid);
+    }
+  }
+}

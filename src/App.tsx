@@ -54,7 +54,7 @@ export default function App() {
   const [selectedBrand, setSelectedBrand] = useState<string | null>(null);
   const [productPage, setProductPage] = useState<number>(1);
 
-  // Live CMS state (initialized with defaults, immediately synced with /api/cms)
+  // Live CMS state (initialized with defaults, immediately synced with /api/cms & Upstash Redis on Vercel)
   const [cmsData, setCmsData] = useState<CmsDataState>({
     categories: PRODUCT_CATEGORY_TREE,
     products: SOLAX_PRODUCTS,
@@ -72,37 +72,52 @@ export default function App() {
 
   const pressedKeysRef = useRef<Set<string>>(new Set());
   const ctrlXTimestampRef = useRef<number>(0);
+  const lastCmsSyncRef = useRef<number>(0);
 
-  // Load persisted CMS data from server
-  useEffect(() => {
-    let active = true;
-    fetch('/api/cms')
-      .then((res) => (res.ok ? res.json() : null))
-      .then((data: CmsDataState | null) => {
-        if (!active || !data) return;
-        setCmsData({
-          categories:
-            Array.isArray(data.categories) && data.categories.length > 0
-              ? data.categories
-              : PRODUCT_CATEGORY_TREE,
-          products: Array.isArray(data.products) ? data.products : SOLAX_PRODUCTS,
-          packages: Array.isArray(data.packages) ? data.packages : TURNKEY_PACKAGES,
-          pumps: Array.isArray(data.pumps) ? data.pumps : SOLAR_PUMP_SYSTEMS,
-          projects: Array.isArray(data.projects) ? data.projects : COMPLETED_PROJECTS,
-          blogs: Array.isArray(data.blogs) ? data.blogs : BLOG_POSTS,
-          contactInfo:
-            data.contactInfo && typeof data.contactInfo === 'object'
-              ? { ...DEFAULT_CONTACT_INFO, ...data.contactInfo }
-              : DEFAULT_CONTACT_INFO,
-        });
-      })
-      .catch(() => {
-        // Keep initial defaults if offline
+  const loadCmsData = useCallback(async () => {
+    try {
+      const res = await fetch('/api/cms', { cache: 'no-store' });
+      if (!res.ok) return;
+      const data = (await res.json()) as CmsDataState | null;
+      if (!data) return;
+      lastCmsSyncRef.current = Date.now();
+      setCmsData({
+        categories:
+          Array.isArray(data.categories) && data.categories.length > 0
+            ? data.categories
+            : PRODUCT_CATEGORY_TREE,
+        products: Array.isArray(data.products) ? data.products : SOLAX_PRODUCTS,
+        packages: Array.isArray(data.packages) ? data.packages : TURNKEY_PACKAGES,
+        pumps: Array.isArray(data.pumps) ? data.pumps : SOLAR_PUMP_SYSTEMS,
+        projects: Array.isArray(data.projects) ? data.projects : COMPLETED_PROJECTS,
+        blogs: Array.isArray(data.blogs) ? data.blogs : BLOG_POSTS,
+        contactInfo:
+          data.contactInfo && typeof data.contactInfo === 'object'
+            ? { ...DEFAULT_CONTACT_INFO, ...data.contactInfo }
+            : DEFAULT_CONTACT_INFO,
       });
-    return () => {
-      active = false;
-    };
+    } catch {
+      // Keep current state if offline
+    }
   }, []);
+
+  // Load persisted CMS data on mount & auto-refresh when returning to the tab
+  useEffect(() => {
+    void loadCmsData();
+
+    const handleVisibilityOrFocus = () => {
+      if (document.visibilityState === 'hidden') return;
+      if (Date.now() - lastCmsSyncRef.current < 15_000) return;
+      void loadCmsData();
+    };
+
+    window.addEventListener('focus', handleVisibilityOrFocus);
+    document.addEventListener('visibilitychange', handleVisibilityOrFocus);
+    return () => {
+      window.removeEventListener('focus', handleVisibilityOrFocus);
+      document.removeEventListener('visibilitychange', handleVisibilityOrFocus);
+    };
+  }, [loadCmsData]);
 
   // Hidden shortcut listener: "Ctrl + X + 1" (supports both simultaneous chord & Ctrl+X then 1)
   useEffect(() => {
@@ -241,6 +256,8 @@ export default function App() {
     },
     [pathname, selectedCategory, selectedBrand, navigate]
   );
+
+
 
   const handleAdminAuthSuccess = useCallback((token: string, username: string) => {
     setAdminToken(token);
