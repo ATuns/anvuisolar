@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Calculator, ChevronDown, ChevronRight, Menu, ShoppingBag, X } from 'lucide-react';
 import { CategoryMenuBranch, ProductCategory, SolarProduct } from '../data/solarData';
-import { isProductsPath } from '../utils/router';
+import { isProductDetailPath, isProductsPath } from '../utils/router';
 
 interface HeaderProps {
   currentPath: string;
@@ -95,7 +95,7 @@ export function Header({
     dynamicCategoryTree.find((branch) => branch.id === hoveredCategoryId) ??
     dynamicCategoryTree[0];
 
-  const isProductsActive = isProductsPath(currentPath);
+  const isProductsActive = isProductsPath(currentPath) || isProductDetailPath(currentPath);
   const isEstimatorActive = currentPath === '/du-toan-chi-phi';
 
   const navLinkClass = (path: string) =>

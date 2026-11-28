@@ -2,23 +2,11 @@ import { useEffect, useMemo, useState } from 'react';
 import {
   Check,
   ChevronDown,
-  ChevronLeft,
-  ChevronRight,
   ChevronUp,
   Images,
-  Maximize2,
-  Minus,
-  Pencil,
-  Plus,
-  RotateCcw,
   Search,
-  ShieldCheck,
   ShoppingBag,
   Tags,
-  Trash2,
-  X,
-  ZoomIn,
-  ZoomOut,
 } from 'lucide-react';
 import {
   CategoryMenuBranch,
@@ -35,7 +23,7 @@ import {
 } from './InlineAdminControls';
 import { getGoogleDriveFallbackUrl, normalizeImageUrl } from '../utils/imageUrl';
 
-function getProductImages(product: SolarProduct): string[] {
+export function getProductImages(product: SolarProduct): string[] {
   const urls: string[] = [];
   if (product.image?.trim()) {
     const normalized = normalizeImageUrl(product.image);
@@ -52,7 +40,7 @@ function getProductImages(product: SolarProduct): string[] {
   return urls;
 }
 
-function getCategoryFallbackImage(category: string): string | null {
+export function getCategoryFallbackImage(category: string): string | null {
   if (category === 'solar-panel') return '/src/assets/images/product_solar_panel_1795829403681.jpg';
   if (category === 'inverter') return '/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg';
   if (category === 'energy-storage' || category === 'battery') {
@@ -75,6 +63,7 @@ interface ProductCatalogProps {
   onChangePage: (page: number) => void;
   onAddToCart: (product: SolarProduct, variant: ProductVariant, quantity: number) => void;
   onRequestProductConsult: (product: SolarProduct, variant: ProductVariant) => void;
+  onViewProductDetail: (product: SolarProduct) => void;
   adminActions?: StorefrontAdminActions;
 }
 
@@ -296,7 +285,7 @@ function MountingRailIllustration() {
   );
 }
 
-function ProductMedia({
+export function ProductMedia({
   product,
   srcOverride,
   className = '',
@@ -398,72 +387,17 @@ export function ProductCatalog({
   onChangePage,
   onAddToCart,
   onRequestProductConsult,
+  onViewProductDetail,
   adminActions,
 }: ProductCatalogProps) {
   const [searchQuery, setSearchQuery] = useState('');
   const [showAllBrands, setShowAllBrands] = useState(false);
-  const [selectedProduct, setSelectedProduct] = useState<SolarProduct | null>(null);
-  const [selectedVariantId, setSelectedVariantId] = useState<string>('');
-  const [modalQty, setModalQty] = useState<number>(1);
-  const [activeImageIndex, setActiveImageIndex] = useState<number>(0);
-  const [lightboxOpen, setLightboxOpen] = useState<boolean>(false);
-  const [zoomScale, setZoomScale] = useState<number>(1);
   const [recentlyAddedId, setRecentlyAddedId] = useState<string | null>(null);
-  const [confirmDeleteInModal, setConfirmDeleteInModal] = useState<boolean>(false);
 
   // Reset brand expansion when switching categories
   useEffect(() => {
     setShowAllBrands(false);
   }, [activeCategory]);
-
-  // Keep open detail modal in sync after inline Admin edits or deletes
-  useEffect(() => {
-    if (!selectedProduct) return;
-    const latest = products.find((p) => p.id === selectedProduct.id);
-    if (!latest) {
-      setSelectedProduct(null);
-      setLightboxOpen(false);
-      return;
-    }
-    if (latest !== selectedProduct) {
-      setSelectedProduct(latest);
-    }
-  }, [products, selectedProduct]);
-
-  const selectedGallery = useMemo(() => {
-    if (!selectedProduct) return [];
-    const urls = getProductImages(selectedProduct);
-    if (urls.length > 0) return urls;
-    const fallback = getCategoryFallbackImage(selectedProduct.category);
-    return fallback ? [fallback] : [];
-  }, [selectedProduct]);
-
-  useEffect(() => {
-    if (!lightboxOpen) return;
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') {
-        e.preventDefault();
-        setLightboxOpen(false);
-        setZoomScale(1);
-      } else if (e.key === 'ArrowRight' && selectedGallery.length > 1) {
-        e.preventDefault();
-        setActiveImageIndex((idx) => (idx + 1) % selectedGallery.length);
-        setZoomScale(1);
-      } else if (e.key === 'ArrowLeft' && selectedGallery.length > 1) {
-        e.preventDefault();
-        setActiveImageIndex((idx) => (idx - 1 + selectedGallery.length) % selectedGallery.length);
-        setZoomScale(1);
-      } else if (e.key === '+' || e.key === '=') {
-        e.preventDefault();
-        setZoomScale((z) => Math.min(3, Number((z + 0.5).toFixed(2))));
-      } else if (e.key === '-') {
-        e.preventDefault();
-        setZoomScale((z) => Math.max(1, Number((z - 0.5).toFixed(2))));
-      }
-    };
-    window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
-  }, [lightboxOpen, selectedGallery.length]);
 
   const categoryTabs = useMemo(
     () => [
@@ -546,21 +480,6 @@ export function ProductCatalog({
     }
   };
 
-  const openDetailModal = (product: SolarProduct) => {
-    setSelectedProduct(product);
-    setSelectedVariantId(product.variants[0].id);
-    setModalQty(1);
-    setActiveImageIndex(0);
-    setLightboxOpen(false);
-    setZoomScale(1);
-    setConfirmDeleteInModal(false);
-  };
-
-  const openLightbox = () => {
-    setZoomScale(1);
-    setLightboxOpen(true);
-  };
-
   const handleQuickAdd = (product: SolarProduct) => {
     const defaultVariant = product.variants[0];
     onAddToCart(product, defaultVariant, 1);
@@ -569,14 +488,6 @@ export function ProductCatalog({
       setRecentlyAddedId((prev) => (prev === product.id ? null : prev));
     }, 1500);
   };
-
-  const activeModalVariant = useMemo(() => {
-    if (!selectedProduct) return null;
-    return (
-      selectedProduct.variants.find((v) => v.id === selectedVariantId) ??
-      selectedProduct.variants[0]
-    );
-  }, [selectedProduct, selectedVariantId]);
 
   return (
     <section id="san-pham" className="bg-white py-16 lg:py-24 border-b border-[#E5EAF0]">
@@ -757,7 +668,7 @@ export function ProductCatalog({
                     {/* Spacious Uncropped 4:3 Product Showcase */}
                     <button
                       type="button"
-                      onClick={() => openDetailModal(product)}
+                      onClick={() => onViewProductDetail(product)}
                       className="relative block w-full aspect-[4/3] bg-white border-b border-[#EEF2F6] overflow-hidden cursor-pointer text-left focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-[#F5A600]"
                       aria-label={`Xem chi tiết ${product.name}`}
                     >
@@ -783,7 +694,7 @@ export function ProductCatalog({
                       <h3 className="mt-2 font-display font-bold text-lg text-[#0F223D] leading-snug">
                         <button
                           type="button"
-                          onClick={() => openDetailModal(product)}
+                          onClick={() => onViewProductDetail(product)}
                           className="text-left hover:text-[#1B365D] transition-colors cursor-pointer"
                         >
                           {product.name}
@@ -814,7 +725,7 @@ export function ProductCatalog({
                     <div className="flex items-center gap-2 shrink-0">
                       <button
                         type="button"
-                        onClick={() => openDetailModal(product)}
+                        onClick={() => onViewProductDetail(product)}
                         className="px-3 py-2 text-xs sm:text-sm font-semibold text-[#0F223D] hover:bg-[#F7F9FB] border border-[#E5EAF0] rounded-lg transition-colors whitespace-nowrap cursor-pointer min-h-[40px]"
                       >
                         Chi tiết
@@ -867,564 +778,6 @@ export function ProductCatalog({
           </>
         )}
       </div>
-
-      {/* Contiguous Product Detail Modal (PDP) */}
-      {selectedProduct && activeModalVariant && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#0F223D]/55 backdrop-blur-[2px] p-3 sm:p-5"
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="pdp-modal-title"
-          onClick={() => {
-            if (!lightboxOpen) setSelectedProduct(null);
-          }}
-        >
-          <div
-            className="bg-white w-full max-w-5xl max-h-[92vh] overflow-y-auto rounded-2xl border border-[#E5EAF0] shadow-2xl"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <div className="sticky top-0 z-10 bg-white/95 backdrop-blur-sm px-6 py-4 border-b border-[#E5EAF0] flex flex-wrap items-center justify-between gap-3">
-              <div className="flex items-center gap-2 text-xs text-[#5C6F87]">
-                <span className="font-semibold text-[#0F223D]">{selectedProduct.brand}</span>
-                <span aria-hidden="true">·</span>
-                <span>{selectedProduct.categoryLabel}</span>
-                <span aria-hidden="true">·</span>
-                <span>Mã: {selectedProduct.sku}</span>
-              </div>
-              <div className="flex items-center gap-2">
-                {adminActions?.isAdmin && (
-                  <>
-                    <button
-                      type="button"
-                      onClick={() => adminActions.onEdit('products', selectedProduct.id)}
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-[#0F223D] bg-[#FFF8E6] hover:bg-[#FDEFC7] border border-[#F5A600] rounded-lg transition-colors cursor-pointer"
-                    >
-                      <Pencil className="w-3.5 h-3.5 text-[#D48D00]" aria-hidden="true" />
-                      <span>Sửa sản phẩm</span>
-                    </button>
-                    {confirmDeleteInModal ? (
-                      <div className="inline-flex items-center gap-1.5">
-                        <button
-                          type="button"
-                          onClick={async () => {
-                            await adminActions.onDelete(
-                              'products',
-                              selectedProduct.id,
-                              selectedProduct.name
-                            );
-                            setConfirmDeleteInModal(false);
-                          }}
-                          className="px-2.5 py-1.5 text-xs font-bold text-white bg-red-600 hover:bg-red-700 rounded-lg cursor-pointer"
-                        >
-                          Xác nhận xóa
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => setConfirmDeleteInModal(false)}
-                          className="px-2 py-1.5 text-xs font-semibold text-[#334863] bg-[#F7F9FB] border border-[#D4DDE7] rounded-lg cursor-pointer"
-                        >
-                          Hủy
-                        </button>
-                      </div>
-                    ) : (
-                      <button
-                        type="button"
-                        onClick={() => setConfirmDeleteInModal(true)}
-                        className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-semibold text-red-700 bg-white hover:bg-red-50 border border-red-200 rounded-lg transition-colors cursor-pointer"
-                      >
-                        <Trash2 className="w-3.5 h-3.5" aria-hidden="true" />
-                        <span>Xóa</span>
-                      </button>
-                    )}
-                  </>
-                )}
-                <button
-                  type="button"
-                  onClick={() => setSelectedProduct(null)}
-                  className="w-9 h-9 inline-flex items-center justify-center rounded-lg text-[#334863] hover:bg-[#F7F9FB] cursor-pointer"
-                  aria-label="Đóng chi tiết sản phẩm"
-                >
-                  <X className="w-5 h-5" />
-                </button>
-              </div>
-            </div>
-
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 p-5 sm:p-8">
-              <div className="lg:col-span-7 space-y-5">
-                {/* Spacious Main Image Stage + Click-to-Zoom */}
-                <div className="relative group aspect-[4/3] sm:aspect-[16/11] rounded-xl overflow-hidden bg-white border border-[#E5EAF0]">
-                  <button
-                    type="button"
-                    onClick={openLightbox}
-                    className="w-full h-full block cursor-zoom-in focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-[#F5A600]"
-                    aria-label="Phóng to hình ảnh sản phẩm"
-                  >
-                    <ProductMedia
-                      product={selectedProduct}
-                      srcOverride={selectedGallery[activeImageIndex]}
-                      paddingClass="p-4 sm:p-6"
-                    />
-                  </button>
-
-                  {/* Zoom CTA Button */}
-                  <button
-                    type="button"
-                    onClick={openLightbox}
-                    className="absolute top-3 right-3 inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-[#0F223D] bg-white/95 hover:bg-[#FFF8E6] border border-[#E5EAF0] hover:border-[#F5A600] rounded-lg shadow-xs transition-colors cursor-pointer"
-                    aria-label="Phóng to xem chi tiết ảnh"
-                  >
-                    <Maximize2 className="w-3.5 h-3.5 text-[#D48D00]" aria-hidden="true" />
-                    <span>Phóng to</span>
-                  </button>
-
-                  {/* Image Counter */}
-                  {selectedGallery.length > 1 && (
-                    <span className="absolute bottom-3 left-3 px-2.5 py-1 text-xs font-semibold text-[#0F223D] bg-white/95 border border-[#E5EAF0] rounded-md shadow-xs tabular-nums">
-                      {activeImageIndex + 1} / {selectedGallery.length}
-                    </span>
-                  )}
-
-                  {/* Gallery Prev / Next Buttons */}
-                  {selectedGallery.length > 1 && (
-                    <>
-                      <button
-                        type="button"
-                        onClick={() =>
-                          setActiveImageIndex(
-                            (idx) => (idx - 1 + selectedGallery.length) % selectedGallery.length
-                          )
-                        }
-                        className="absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 inline-flex items-center justify-center rounded-lg bg-white/95 hover:bg-[#FFF8E6] text-[#0F223D] border border-[#E5EAF0] shadow-xs cursor-pointer transition-colors"
-                        aria-label="Ảnh trước"
-                      >
-                        <ChevronLeft className="w-4 h-4" />
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() =>
-                          setActiveImageIndex((idx) => (idx + 1) % selectedGallery.length)
-                        }
-                        className="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 inline-flex items-center justify-center rounded-lg bg-white/95 hover:bg-[#FFF8E6] text-[#0F223D] border border-[#E5EAF0] shadow-xs cursor-pointer transition-colors"
-                        aria-label="Ảnh tiếp theo"
-                      >
-                        <ChevronRight className="w-4 h-4" />
-                      </button>
-                    </>
-                  )}
-                </div>
-
-                {/* Thumbnail Strip when product has multiple images */}
-                {selectedGallery.length > 1 && (
-                  <div className="flex items-center gap-2.5 overflow-x-auto pb-1">
-                    {selectedGallery.map((imgUrl, idx) => {
-                      const isCurrent = idx === activeImageIndex;
-                      return (
-                        <button
-                          key={`${imgUrl}-${idx}`}
-                          type="button"
-                          onClick={() => setActiveImageIndex(idx)}
-                          className={`relative w-20 h-16 shrink-0 rounded-lg bg-white p-1.5 border overflow-hidden transition-all cursor-pointer ${
-                            isCurrent
-                              ? 'border-[#F5A600] ring-2 ring-[#F5A600]/40'
-                              : 'border-[#E5EAF0] hover:border-[#94A3B8]'
-                          }`}
-                          aria-label={`Xem ảnh ${idx + 1}`}
-                          aria-pressed={isCurrent}
-                        >
-                          <img
-                            src={imgUrl}
-                            alt={`${selectedProduct.name} - ảnh ${idx + 1}`}
-                            referrerPolicy="no-referrer"
-                            onError={(e) => {
-                              const driveFb = getGoogleDriveFallbackUrl(imgUrl);
-                              if (driveFb && e.currentTarget.dataset.driveTried !== '1') {
-                                e.currentTarget.dataset.driveTried = '1';
-                                e.currentTarget.src = driveFb;
-                                return;
-                              }
-                              const catFb = getCategoryFallbackImage(selectedProduct.category);
-                              if (catFb && e.currentTarget.dataset.catTried !== '1') {
-                                e.currentTarget.dataset.catTried = '1';
-                                e.currentTarget.src = catFb;
-                              }
-                            }}
-                            className="w-full h-full object-contain"
-                          />
-                        </button>
-                      );
-                    })}
-                  </div>
-                )}
-
-                <div>
-                  <h4 className="font-display font-bold text-sm text-[#0F223D] mb-3">
-                    Thông số kỹ thuật tiêu chuẩn
-                  </h4>
-                  <dl className="divide-y divide-[#E5EAF0] border-t border-b border-[#E5EAF0] text-sm">
-                    {selectedProduct.specs.map((spec) => (
-                      <div key={spec.label} className="py-2.5 flex items-center justify-between gap-4">
-                        <dt className="text-[#5C6F87]">{spec.label}</dt>
-                        <dd className="font-semibold text-[#0F223D] text-right tabular-nums">
-                          {spec.value}
-                        </dd>
-                      </div>
-                    ))}
-                  </dl>
-                </div>
-              </div>
-
-              <div className="lg:col-span-5 flex flex-col justify-between">
-                <div>
-                  <p className="text-xs font-semibold text-[#D48D00]">
-                    {selectedProduct.brand} · {selectedProduct.categoryLabel}
-                  </p>
-                  <h3
-                    id="pdp-modal-title"
-                    className="mt-1 font-display font-extrabold text-2xl sm:text-3xl text-[#0F223D] tracking-tight"
-                  >
-                    {selectedProduct.name}
-                  </h3>
-
-                  <div className="mt-4 flex items-baseline gap-2">
-                    <span className="font-display font-extrabold text-2xl sm:text-3xl text-[#0F223D] tabular-nums">
-                      {activeModalVariant.priceVnd > 0
-                        ? `${formatVnd(activeModalVariant.priceVnd)} đ`
-                        : 'Liên hệ báo giá'}
-                    </span>
-                    <span className="text-xs text-[#5C6F87]">
-                      {activeModalVariant.priceVnd > 0 ? 'Đã bao gồm VAT' : 'Giá ưu đãi theo dự án & số lượng'}
-                    </span>
-                  </div>
-
-                  <p className="mt-4 text-sm text-[#334863] leading-relaxed whitespace-pre-line">
-                    {selectedProduct.description}
-                  </p>
-
-                  <div className="mt-6">
-                    <span className="block text-sm font-semibold text-[#0F223D] mb-2.5">
-                      Phiên bản / Đơn vị cung cấp
-                    </span>
-                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
-                      {selectedProduct.variants.map((variant) => {
-                        const isSelected = variant.id === activeModalVariant.id;
-                        return (
-                          <button
-                            key={variant.id}
-                            type="button"
-                            onClick={() => setSelectedVariantId(variant.id)}
-                            className={`p-3 rounded-lg border text-left transition-colors cursor-pointer ${
-                              isSelected
-                                ? 'bg-[#FFF8E6] border-[#F5A600] text-[#0F223D]'
-                                : 'bg-white border-[#E5EAF0] text-[#334863] hover:border-[#CBD5E1]'
-                            }`}
-                          >
-                            <span className="block font-display font-bold text-sm text-[#0F223D]">
-                              {variant.label}
-                            </span>
-                            <span className="block text-xs text-[#5C6F87] mt-0.5 tabular-nums">
-                              {variant.priceVnd > 0 ? `${formatVnd(variant.priceVnd)} đ` : 'Liên hệ báo giá'}
-                            </span>
-                          </button>
-                        );
-                      })}
-                    </div>
-                    {activeModalVariant.specHighlight && (
-                      <p className="mt-2 text-xs text-[#5C6F87]">
-                        Xuất xứ / Ghi chú: {activeModalVariant.specHighlight}
-                      </p>
-                    )}
-                  </div>
-
-                  <div className="mt-6 pt-5 border-t border-[#E5EAF0] flex flex-wrap items-center justify-between gap-4">
-                    {activeModalVariant.priceVnd > 0 && (
-                      <div className="flex items-center gap-3">
-                        <span className="text-sm font-medium text-[#0F223D]">Số lượng:</span>
-                        <div className="inline-flex items-center border border-[#D4DDE7] rounded-lg">
-                          <button
-                            type="button"
-                            onClick={() => setModalQty((q) => Math.max(1, q - 1))}
-                            className="w-10 h-10 inline-flex items-center justify-center text-[#0F223D] hover:bg-[#F7F9FB] cursor-pointer"
-                            aria-label="Giảm số lượng"
-                          >
-                            <Minus className="w-4 h-4" />
-                          </button>
-                          <span className="w-10 text-center text-sm font-bold text-[#0F223D] tabular-nums">
-                            {modalQty}
-                          </span>
-                          <button
-                            type="button"
-                            onClick={() => setModalQty((q) => q + 1)}
-                            className="w-10 h-10 inline-flex items-center justify-center text-[#0F223D] hover:bg-[#F7F9FB] cursor-pointer"
-                            aria-label="Tăng số lượng"
-                          >
-                            <Plus className="w-4 h-4" />
-                          </button>
-                        </div>
-                      </div>
-                    )}
-
-                    <div className="flex items-center gap-1.5 text-xs font-medium text-[#334863]">
-                      <ShieldCheck className="w-4 h-4 text-[#F5A600] shrink-0" aria-hidden="true" />
-                      <span>{selectedProduct.warranty}</span>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="mt-8 space-y-3">
-                  {activeModalVariant.priceVnd > 0 ? (
-                    <>
-                      <button
-                        type="button"
-                        onClick={() => {
-                          onAddToCart(selectedProduct, activeModalVariant, modalQty);
-                          setSelectedProduct(null);
-                        }}
-                        className="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm sm:text-base font-semibold text-[#0F223D] bg-[#F5A600] hover:bg-[#DE9500] rounded-lg transition-colors cursor-pointer min-h-[48px]"
-                      >
-                        <ShoppingBag className="w-4 h-4" aria-hidden="true" />
-                        <span>
-                          Thêm vào giỏ hàng · {formatVnd(activeModalVariant.priceVnd * modalQty)} đ
-                        </span>
-                      </button>
-
-                      <button
-                        type="button"
-                        onClick={() => {
-                          const prod = selectedProduct;
-                          const variant = activeModalVariant;
-                          setSelectedProduct(null);
-                          onRequestProductConsult(prod, variant);
-                        }}
-                        className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-semibold text-[#0F223D] bg-[#F7F9FB] hover:bg-[#EDF2F7] border border-[#E5EAF0] rounded-lg transition-colors cursor-pointer min-h-[46px]"
-                      >
-                        Nhận tư vấn phối ghép cho công trình
-                      </button>
-                    </>
-                  ) : (
-                    <button
-                      type="button"
-                      onClick={() => {
-                        const prod = selectedProduct;
-                        const variant = activeModalVariant;
-                        setSelectedProduct(null);
-                        onRequestProductConsult(prod, variant);
-                      }}
-                      className="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm sm:text-base font-semibold text-[#0F223D] bg-[#F5A600] hover:bg-[#DE9500] rounded-lg transition-colors cursor-pointer min-h-[48px]"
-                    >
-                      Nhận báo giá nhanh &amp; tư vấn kỹ thuật
-                    </button>
-                  )}
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      )}
-
-      {/* Fullscreen Zoomable Image Lightbox */}
-      {selectedProduct && lightboxOpen && (
-        <div
-          className="fixed inset-0 z-[60] bg-[#0F223D]/95 backdrop-blur-sm flex flex-col"
-          role="dialog"
-          aria-modal="true"
-          aria-label={`Phóng to hình ảnh ${selectedProduct.name}`}
-          onClick={() => {
-            setLightboxOpen(false);
-            setZoomScale(1);
-          }}
-        >
-          {/* Top Lightbox Controls */}
-          <div
-            className="px-4 sm:px-6 py-3.5 border-b border-white/10 flex flex-wrap items-center justify-between gap-3 shrink-0"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <div className="min-w-0">
-              <p className="font-display font-bold text-sm sm:text-base text-white truncate">
-                {selectedProduct.name}
-              </p>
-              <p className="text-xs text-slate-300">
-                Nhấn vào ảnh hoặc dùng nút +/- để phóng to xem chi tiết
-                {selectedGallery.length > 1
-                  ? ` · Ảnh ${activeImageIndex + 1}/${selectedGallery.length}`
-                  : ''}
-              </p>
-            </div>
-
-            <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-              <button
-                type="button"
-                onClick={() => setZoomScale((z) => Math.max(1, Number((z - 0.5).toFixed(2))))}
-                disabled={zoomScale <= 1}
-                className="w-9 h-9 inline-flex items-center justify-center rounded-lg bg-white/10 hover:bg-white/20 disabled:opacity-40 text-white cursor-pointer disabled:cursor-not-allowed"
-                aria-label="Thu nhỏ ảnh"
-                title="Thu nhỏ (-)"
-              >
-                <ZoomOut className="w-4 h-4" />
-              </button>
-              <span className="min-w-[54px] text-center font-mono text-xs font-bold text-[#F5A600] tabular-nums">
-                {Math.round(zoomScale * 100)}%
-              </span>
-              <button
-                type="button"
-                onClick={() => setZoomScale((z) => Math.min(3, Number((z + 0.5).toFixed(2))))}
-                disabled={zoomScale >= 3}
-                className="w-9 h-9 inline-flex items-center justify-center rounded-lg bg-white/10 hover:bg-white/20 disabled:opacity-40 text-white cursor-pointer disabled:cursor-not-allowed"
-                aria-label="Phóng to ảnh"
-                title="Phóng to (+)"
-              >
-                <ZoomIn className="w-4 h-4" />
-              </button>
-              <button
-                type="button"
-                onClick={() => setZoomScale(1)}
-                disabled={zoomScale === 1}
-                className="w-9 h-9 inline-flex items-center justify-center rounded-lg bg-white/10 hover:bg-white/20 disabled:opacity-40 text-white cursor-pointer disabled:cursor-not-allowed"
-                aria-label="Đặt lại kích thước gốc"
-                title="Kích thước gốc (100%)"
-              >
-                <RotateCcw className="w-4 h-4" />
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  setLightboxOpen(false);
-                  setZoomScale(1);
-                }}
-                className="ml-1 inline-flex items-center gap-1.5 px-3 py-2 text-xs font-bold text-[#0F223D] bg-[#F5A600] hover:bg-[#DE9500] rounded-lg cursor-pointer"
-                aria-label="Đóng chế độ phóng to"
-              >
-                <X className="w-4 h-4" />
-                <span>Đóng</span>
-              </button>
-            </div>
-          </div>
-
-          {/* Center Zoomable Canvas */}
-          <div
-            className="relative flex-1 overflow-auto flex items-center justify-center p-4 sm:p-8"
-            onClick={(e) => e.stopPropagation()}
-            onWheel={(e) => {
-              if (e.ctrlKey || e.metaKey || Math.abs(e.deltaY) > 0) {
-                if (e.deltaY < 0) {
-                  setZoomScale((z) => Math.min(3, Number((z + 0.25).toFixed(2))));
-                } else {
-                  setZoomScale((z) => Math.max(1, Number((z - 0.25).toFixed(2))));
-                }
-              }
-            }}
-          >
-            {selectedGallery.length > 1 && (
-              <>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setActiveImageIndex(
-                      (idx) => (idx - 1 + selectedGallery.length) % selectedGallery.length
-                    );
-                    setZoomScale(1);
-                  }}
-                  className="fixed left-3 sm:left-6 top-1/2 -translate-y-1/2 z-10 w-11 h-11 inline-flex items-center justify-center rounded-xl bg-white/15 hover:bg-white/25 text-white border border-white/20 cursor-pointer transition-colors"
-                  aria-label="Ảnh trước"
-                >
-                  <ChevronLeft className="w-5 h-5" />
-                </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setActiveImageIndex((idx) => (idx + 1) % selectedGallery.length);
-                    setZoomScale(1);
-                  }}
-                  className="fixed right-3 sm:right-6 top-1/2 -translate-y-1/2 z-10 w-11 h-11 inline-flex items-center justify-center rounded-xl bg-white/15 hover:bg-white/25 text-white border border-white/20 cursor-pointer transition-colors"
-                  aria-label="Ảnh tiếp theo"
-                >
-                  <ChevronRight className="w-5 h-5" />
-                </button>
-              </>
-            )}
-
-            <div
-              onClick={() => setZoomScale((z) => (z > 1 ? 1 : 2))}
-              style={{
-                width: `${Math.round(zoomScale * 100)}%`,
-                maxWidth: zoomScale === 1 ? '960px' : 'none',
-              }}
-              className={`bg-white rounded-xl p-3 sm:p-5 shadow-2xl transition-all duration-200 flex items-center justify-center ${
-                zoomScale > 1 ? 'cursor-zoom-out' : 'cursor-zoom-in'
-              }`}
-            >
-              {selectedGallery[activeImageIndex] ? (
-                <img
-                  src={selectedGallery[activeImageIndex]}
-                  alt={`${selectedProduct.name} - ảnh chi tiết ${activeImageIndex + 1}`}
-                  referrerPolicy="no-referrer"
-                  onError={(e) => {
-                    const currentUrl = selectedGallery[activeImageIndex];
-                    const driveFb = currentUrl ? getGoogleDriveFallbackUrl(currentUrl) : null;
-                    if (driveFb && e.currentTarget.dataset.driveTried !== '1') {
-                      e.currentTarget.dataset.driveTried = '1';
-                      e.currentTarget.src = driveFb;
-                      return;
-                    }
-                    const fallback = getCategoryFallbackImage(selectedProduct.category);
-                    if (fallback && e.currentTarget.dataset.catTried !== '1') {
-                      e.currentTarget.dataset.catTried = '1';
-                      e.currentTarget.src = fallback;
-                    }
-                  }}
-                  className="w-full max-h-[75vh] object-contain select-none"
-                  style={zoomScale > 1 ? { maxHeight: 'none' } : undefined}
-                />
-              ) : (
-                <div className="w-full max-w-[520px] aspect-[4/3]">
-                  <ProductMedia product={selectedProduct} />
-                </div>
-              )}
-            </div>
-          </div>
-
-          {/* Bottom Thumbnail Switcher */}
-          {selectedGallery.length > 1 && (
-            <div
-              className="px-4 py-3 border-t border-white/10 flex items-center justify-center gap-2.5 overflow-x-auto shrink-0"
-              onClick={(e) => e.stopPropagation()}
-            >
-              {selectedGallery.map((imgUrl, idx) => {
-                const isCurrent = idx === activeImageIndex;
-                return (
-                  <button
-                    key={`${imgUrl}-lb-${idx}`}
-                    type="button"
-                    onClick={() => {
-                      setActiveImageIndex(idx);
-                      setZoomScale(1);
-                    }}
-                    className={`w-16 h-12 shrink-0 rounded-lg bg-white p-1 border overflow-hidden transition-all cursor-pointer ${
-                      isCurrent
-                        ? 'border-[#F5A600] ring-2 ring-[#F5A600]'
-                        : 'border-white/25 opacity-70 hover:opacity-100'
-                    }`}
-                    aria-label={`Chọn ảnh ${idx + 1}`}
-                  >
-                    <img
-                      src={imgUrl}
-                      alt={`${selectedProduct.name} - thu nhỏ ${idx + 1}`}
-                      referrerPolicy="no-referrer"
-                      onError={(e) => {
-                        const driveFb = getGoogleDriveFallbackUrl(imgUrl);
-                        if (driveFb && e.currentTarget.dataset.driveTried !== '1') {
-                          e.currentTarget.dataset.driveTried = '1';
-                          e.currentTarget.src = driveFb;
-                        }
-                      }}
-                      className="w-full h-full object-contain"
-                    />
-                  </button>
-                );
-              })}
-            </div>
-          )}
-        </div>
-      )}
     </section>
   );
 }

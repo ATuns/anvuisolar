@@ -16,6 +16,7 @@ import {
 } from './components/InlineAdminControls';
 import { PackagesAndProof } from './components/PackagesAndProof';
 import { ProductCatalog } from './components/ProductCatalog';
+import { ProductDetailPage } from './components/ProductDetailPage';
 import { QuoteContext, QuoteModal } from './components/QuoteModal';
 import {
   AboutPage,
@@ -45,8 +46,11 @@ import {
   formatVnd,
 } from './data/solarData';
 import {
+  buildProductDetailUrl,
   buildProductPageUrl,
+  isProductDetailPath,
   isProductsPath,
+  parseProductDetailRoute,
   parseProductsRoute,
   useRouter,
 } from './utils/router';
@@ -263,6 +267,13 @@ export default function App() {
       }
     },
     [pathname, selectedCategory, selectedBrand, navigate]
+  );
+
+  const handleViewProductDetail = useCallback(
+    (product: SolarProduct) => {
+      navigate(buildProductDetailUrl(product.id));
+    },
+    [navigate]
   );
 
 
@@ -505,6 +516,28 @@ export default function App() {
   const totalCartCount = cartItems.reduce((sum, item) => sum + item.quantity, 0);
 
   const renderPage = () => {
+    if (isProductDetailPath(pathname)) {
+      const detailProductId = parseProductDetailRoute(pathname);
+      const matchedProduct =
+        cmsData.products.find(
+          (p) => p.id === detailProductId || p.sku.toLowerCase() === detailProductId?.toLowerCase()
+        ) ?? null;
+
+      return (
+        <ProductDetailPage
+          product={matchedProduct}
+          products={cmsData.products}
+          categories={cmsData.categories}
+          onNavigate={navigate}
+          onSelectCategoryBrand={handleSelectProductFilter}
+          onViewProductDetail={handleViewProductDetail}
+          onAddToCart={handleAddProductToCart}
+          onRequestProductConsult={handleOpenProductConsult}
+          adminActions={storefrontAdminActions}
+        />
+      );
+    }
+
     if (isProductsPath(pathname)) {
       return (
         <div>
@@ -520,6 +553,7 @@ export default function App() {
             onChangePage={handleChangeProductPage}
             onAddToCart={handleAddProductToCart}
             onRequestProductConsult={handleOpenProductConsult}
+            onViewProductDetail={handleViewProductDetail}
             adminActions={storefrontAdminActions}
           />
         </div>
@@ -612,6 +646,7 @@ export default function App() {
               onChangePage={handleChangeProductPage}
               onAddToCart={handleAddProductToCart}
               onRequestProductConsult={handleOpenProductConsult}
+              onViewProductDetail={handleViewProductDetail}
               adminActions={storefrontAdminActions}
             />
 

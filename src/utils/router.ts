@@ -14,6 +14,24 @@ export function isProductsPath(pathname: string): boolean {
   return pathname === '/san-pham' || /^\/san-pham\/\d+$/.test(pathname);
 }
 
+export function isProductDetailPath(pathname: string): boolean {
+  return /^\/san-pham\/chi-tiet\/[^/]+$/.test(pathname);
+}
+
+export function parseProductDetailRoute(pathname: string): string | null {
+  const match = pathname.match(/^\/san-pham\/chi-tiet\/([^/]+)$/);
+  if (!match) return null;
+  try {
+    return decodeURIComponent(match[1]);
+  } catch {
+    return match[1];
+  }
+}
+
+export function buildProductDetailUrl(productId: string): string {
+  return `/san-pham/chi-tiet/${encodeURIComponent(productId)}`;
+}
+
 export function parseProductsRoute(
   pathname: string,
   search: string
