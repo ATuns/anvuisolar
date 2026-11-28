@@ -205,6 +205,17 @@ export default function App() {
     };
   }, []);
 
+  const scrollToTopImmediate = useCallback(() => {
+    window.scrollTo(0, 0);
+    document.documentElement.scrollTop = 0;
+    document.body.scrollTop = 0;
+  }, []);
+
+  // Always jump to top of page immediately on any route or query change
+  useEffect(() => {
+    scrollToTopImmediate();
+  }, [pathname, search, scrollToTopImmediate]);
+
   // Sync URL sub-pages (/san-pham/1, /san-pham?loai=...&hang=.../1) with catalog filters & page
   useEffect(() => {
     if (!isProductsPath(pathname)) return;
@@ -231,8 +242,9 @@ export default function App() {
       setSelectedBrand(brand);
       setProductPage(1);
       navigate(buildProductPageUrl(category, brand, 1));
+      scrollToTopImmediate();
     },
-    [navigate]
+    [navigate, scrollToTopImmediate]
   );
 
   const handleChangeCategoryInCatalog = useCallback(
@@ -242,9 +254,10 @@ export default function App() {
       setProductPage(1);
       if (isProductsPath(pathname)) {
         navigate(buildProductPageUrl(category, null, 1));
+        scrollToTopImmediate();
       }
     },
-    [pathname, navigate]
+    [pathname, navigate, scrollToTopImmediate]
   );
 
   const handleChangeBrandInCatalog = useCallback(
@@ -253,9 +266,10 @@ export default function App() {
       setProductPage(1);
       if (isProductsPath(pathname)) {
         navigate(buildProductPageUrl(selectedCategory, brand, 1));
+        scrollToTopImmediate();
       }
     },
-    [pathname, selectedCategory, navigate]
+    [pathname, selectedCategory, navigate, scrollToTopImmediate]
   );
 
   const handleChangeProductPage = useCallback(
@@ -264,16 +278,18 @@ export default function App() {
       setProductPage(safePage);
       if (isProductsPath(pathname)) {
         navigate(buildProductPageUrl(selectedCategory, selectedBrand, safePage));
+        scrollToTopImmediate();
       }
     },
-    [pathname, selectedCategory, selectedBrand, navigate]
+    [pathname, selectedCategory, selectedBrand, navigate, scrollToTopImmediate]
   );
 
   const handleViewProductDetail = useCallback(
     (product: SolarProduct) => {
       navigate(buildProductDetailUrl(product.id));
+      scrollToTopImmediate();
     },
-    [navigate]
+    [navigate, scrollToTopImmediate]
   );
 
 
