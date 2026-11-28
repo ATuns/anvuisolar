@@ -87,6 +87,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Solax Power một trong những nhà sản xuất Inverter năng lượng mặt trời lớn nhất thế giới vừa giới thiệu đến thị trường Việt Nam, biến tần Hybrid Solax 6kW. Đây là thiết bị thuộc dòn",
     "description": "Solax Power một trong những nhà sản xuất Inverter năng lượng mặt trời lớn nhất thế giới vừa giới thiệu đến thị trường Việt Nam, biến tần Hybrid Solax 6kW. Đây là thiết bị thuộc dòng X1 nổi tiếng, với nhiều cải tiến về thông số, chức năng bảo vệ, hứa hẹn đây là một sự lựa chọn đáng giá cho các hệ thống điện mặt trời có lưu trữ mà không thể bỏ qua.",
     "image": "https://vn.solaxpower.com/uploadfile/30/202505/f59a886c21.png",
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/f59a886c21.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/e1978f6700.png"
+    ],
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -150,6 +154,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Pin lưu trữ SolaX Power TSYS-LD160 16kWh (khả dụng 15.2kWh @ 95% DoD), công nghệ Cell-to-Pack, tích hợp bình dập lửa Aerosol + cảm biến CO, bảo hành 10 năm.",
     "description": "SolaX T-BAT-SYS-LV LD160 (16.0kWh) sử dụng công nghệ Cell-to-Pack (CTP) giúp tối ưu không gian, trang bị sẵn bánh xe chịu lực và màn hình trực quan. Điểm vượt trội của SolaX là hệ thống bảo vệ đa tầng gồm bình dập lửa khí dung Aerosol, cảm biến phát hiện khí CO sớm và cầu dao DC phản hồi nhanh.",
     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkAmiB44tRK1ZpfL5OqCnx8_LawxojBSscOCi9VFhvy7dLQ3SsOufzA2Y&s=10",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkAmiB44tRK1ZpfL5OqCnx8_LawxojBSscOCi9VFhvy7dLQ3SsOufzA2Y&s=10"
+    ],
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -217,6 +224,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Pin lưu trữ SolaX LD16-S-IP65 16kWh (51.2V - 95% DoD) phiên bản vỏ kín IP65 lắp đặt ngoài trời, bình dập lửa Aerosol + cảm biến CO, bảo hành 10 năm.",
     "description": "SolaX LD16-S-IP65 là biến thể cao cấp chuẩn chống nước bụi IP65 của dòng LD160 16kWh, cho phép lắp đặt bền bỉ cả trong nhà lẫn ngoài trời. Sở hữu 95% DoD (15.2kWh khả dụng), dòng xả tối đa 210A, tích hợp màn hình LCD cảm ứng tùy chọn, Aerosol dập lửa tự động và mở rộng song song tới 16 thiết bị (256kWh).",
     "image": "https://solarmienbac.vn/wp-content/uploads/2026/10/LD16-2-700x700.png",
+    "images": [
+      "https://solarmienbac.vn/wp-content/uploads/2026/10/LD16-2-700x700.png"
+    ],
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -283,7 +293,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha 5kW hỗ trợ PV 200% (10kWp), 2 MPPT, chuẩn IP65, kèm Wifi & CT bám tải.",
     "description": "SolaX X1-HYB-5.0-LV thuộc thế hệ biến tần Hybrid áp thấp 1 pha mới nhất đạt chuẩn Châu Âu của SolaX Power. Hỗ trợ tỷ lệ quá tải PV tới 200% (10.000W PV đầu vào & chuyển đổi), Backup AC 5.500W, tích hợp sẵn DC Switch, chống sét SPD AC/DC và CT bám tải + Pocket Wifi. Bảo hành lên đến 10 năm khi lắp đồng bộ pin lưu trữ SolaX.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/f59a886c21.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -323,6 +333,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/f59a886c21.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/e1978f6700.png"
     ]
   },
   {
@@ -334,7 +348,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Phiên bản chuẩn Châu Âu 6kW nhiều tùy chọn màu sắc, PV tối đa 12kWp, Backup 6.6kW, IP65.",
     "description": "SolaX X1-HYB-6.0-LV-EU là biến tần Hybrid áp thấp 1 pha phiên bản tiêu chuẩn EU với nhiều tùy chọn màu sắc thẩm mỹ cao. Đạt công suất hòa lưới 6.000W, Backup AC 6.600W, hỗ trợ tối đa 12.000W PV đầu vào và chuyển đổi, tích hợp sẵn DC Switch, SPD AC/DC, Wifi và CT bám tải.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/e1978f6700.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -374,6 +388,11 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/e1978f6700.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/a0f5d0f285.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/f59a886c21.png"
     ]
   },
   {
@@ -385,7 +404,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Model thế hệ mới 8kW AC, PV tối đa 16kWp (2 MPPT / 4 String, 600V), Backup 8.8kW, chạy song song đến 5 máy.",
     "description": "SolaX X1-RENO-8.0-LV là dòng Inverter Hybrid 1 pha áp thấp thế hệ mới (NEW), hỗ trợ tối đa 5 máy hoạt động song song cho cả chế độ nối lưới và độc lập. Hỗ trợ 16.000W PV đầu vào (2 MPPT / 4 String, 600V), công suất hòa lưới 8.000W và Backup 8.800W.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202508/cc1dae493e.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -425,6 +444,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202508/cc1dae493e.png",
+      "https://vn.solaxpower.com/uploadfile/30/202508/3991a2f176.png"
     ]
   },
   {
@@ -436,7 +459,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Hybrid 1 pha 10kW, PV 20kWp (2 MPPT / 4 String, 600V), Backup 11kW, tích hợp DC Switch & SPD.",
     "description": "SolaX X1-LITE-10-LV mang lại giải pháp Hybrid 1 pha công suất lớn 10kW AC (Backup 11kW), hỗ trợ hệ PV lên đến 20.000Wp với 2 MPPT / 4 String, dải điện áp PV lên đến 600V. Phù hợp các hộ gia đình và cơ sở kinh doanh dùng điện 1 pha công suất cao.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/2656fff320.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -472,6 +495,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/2656fff320.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/e3a1b8240e.png"
     ]
   },
   {
@@ -483,7 +510,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Hybrid 1 pha đỉnh cao 12kW, 3 MPPT / 6 String (PV tối đa 24kWp), Backup 13.2kW.",
     "description": "SolaX X1-LITE-12-LV là model đầu bảng dòng Hybrid 1 pha áp thấp với 3 MPPT độc lập (6 String), đáp ứng hệ PV lên tới 24.000Wp cho mái phức tạp đa hướng. Công suất hòa lưới 12.000W, Backup AC 13.200W, đi kèm DC Switch, Wifi + CT bám tải và SPD AC/DC.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/2656fff320.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -519,6 +546,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/2656fff320.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/e3a1b8240e.png"
     ]
   },
   {
@@ -530,7 +561,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Hybrid 3 pha áp thấp 10kW xuất pha không cân bằng 100%, PV tối đa 20kWp (1000V), kèm Wifi & CT.",
     "description": "SolaX X3-NEO-10K-LV là biến tần Hybrid 3 pha sử dụng pin lưu trữ áp thấp (48V/51.2V), hỗ trợ xuất công suất không cân bằng 3 pha 100%. Hỗ trợ 20.000W PV đầu vào (2 MPPT / 3 String, Max PV 1000V), hòa lưới AC 10.000W và Backup 11.000W.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/6d4741df1c.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -566,6 +597,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/6d4741df1c.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/efebec5638.png"
     ]
   },
   {
@@ -577,7 +612,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Hybrid 3 pha áp thấp 12kW không cân bằng pha 100%, PV 24kWp (2 MPPT / 4 String, 1000V), Backup 13kW.",
     "description": "SolaX X3-NEO-12K-LV công suất 12kW 3 pha áp thấp (Backup 13.000W), trang bị 2 MPPT / 4 String cho phép đấu nối tới 24.000Wp PV (tối đa 1000V). Khả năng cấp tải lệch pha 100% giúp tận dụng tối đa năng lượng lưu trữ trên từng pha.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/6d4741df1c.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -613,6 +648,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/6d4741df1c.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/efebec5638.png"
     ]
   },
   {
@@ -624,7 +663,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Hybrid 3 pha áp thấp 15kW không cân bằng pha 100%, PV 30kWp (2 MPPT / 4 String, 1000V), Backup 16.5kW.",
     "description": "SolaX X3-NEO-15K-LV đáp ứng nhu cầu điện 3 pha thương mại vừa và biệt thự cao cấp với 15.000W AC hòa lưới, 16.500W Backup và 30.000W PV tối đa (1000V). Tương thích hoàn hảo pin lưu trữ áp thấp dung lượng lớn.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/6d4741df1c.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -660,6 +699,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/6d4741df1c.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/efebec5638.png"
     ]
   },
   {
@@ -671,7 +714,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Hybrid 3 pha áp thấp công suất lớn 20kW, PV 40kWp (2 MPPT / 4 String, 1000V), Backup 24.2kW.",
     "description": "SolaX X3-NEO-20K-LV là mẫu biến tần Hybrid 3 pha áp thấp công suất mạnh nhất dòng NEO: 20.000W hòa lưới AC, Backup đỉnh 24.200W, hỗ trợ tối đa 40.000Wp tấm pin mặt trời (1000V) và xuất pha không cân bằng 100%.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/6d4741df1c.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -707,6 +750,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/6d4741df1c.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/efebec5638.png"
     ]
   },
   {
@@ -718,7 +765,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Hybrid 3 pha áp cao 49.9kW không cân bằng 100%, Max DC 100kWp (5 MPPT 40A), sạc/xả 160A.",
     "description": "Inverter Hybrid 3 pha áp cao công suất công nghiệp 49.9kW của SolaX Power (dòng X3-AELIO / HV). Trang bị 5 MPPT (10 String, 40A/MPPT) nhận tới 100kWp DC, Backup 49.9kW không cân bằng 100%, ghép hoàn hảo với hệ pin Rack áp cao TB-HR140 (180–820V, sạc xả 160A).",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/5e14b1bce8.png",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -758,6 +805,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/5e14b1bce8.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/0f6fbcbaff.png"
     ]
   },
   {
@@ -769,7 +820,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Hybrid 3 pha áp cao 60kW không cân bằng 100%, Max DC 120kWp (6 MPPT 40A), sạc/xả 160A.",
     "description": "Inverter Hybrid 3 pha áp cao 60kW (X3-AELIO) chuyên dụng cho hệ thống lưu trữ C&I công suất lớn. Hỗ trợ tới 120kWp PV (6 MPPT × 2 String, 40A/MPPT), Backup 60kW không cân bằng pha 100%, 2 kênh pin áp cao 180–820V dòng 160A (80A×2).",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/5e14b1bce8.png",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -809,6 +860,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/5e14b1bce8.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/0f6fbcbaff.png"
     ]
   },
   {
@@ -820,7 +875,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Hòa lưới 1 pha 5kW siêu gọn nhẹ 11.5kg, Max DC 10kWp (2 MPPT 16A), dải 35–600V, IP66.",
     "description": "Inverter hòa lưới 1 pha SolaX X1-BOOST G4 5kW thiết kế gọn nhẹ chỉ 11.5kg với chuẩn chống nước bụi IP66. Hỗ trợ 2 MPPT (1:1) dòng tối đa 16A/MPPT, quá tải PV đầu vào tới 10kWp và điện áp khởi động siêu thấp chỉ 35V giúp phát điện sớm hơn.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/941872ee6a.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -860,6 +915,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/941872ee6a.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/d122560795.png"
     ]
   },
   {
@@ -871,7 +930,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Hòa lưới 1 pha 6kW Max DC 12kWp (2 MPPT 16A), dải MPPT 35–600V, chuẩn IP66, 11.5kg.",
     "description": "Inverter hòa lưới 1 pha SolaX X1-BOOST G4 6kW tối ưu chi phí đầu tư cho hộ gia đình lắp bám tải ban ngày. Công suất 6kW AC, nhận tới 12kWp PV qua 2 MPPT độc lập 16A, dải MPPT rộng 35–600V và bảo vệ ngoài trời IP66.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/941872ee6a.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -911,6 +970,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/941872ee6a.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/d122560795.png"
     ]
   },
   {
@@ -922,7 +985,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Hòa lưới 1 pha 8kW Max DC 16kWp, trang bị 3 MPPT dòng 20A/MPPT, IP66, 19.5kg.",
     "description": "Inverter hòa lưới 1 pha công suất 8kW của SolaX Power (X1-SMART G2 / BOOST-8K) trang bị tới 3 MPPT độc lập dòng lớn 20A mỗi MPPT, hỗ trợ nhận tới 16kWp DC. Đạt chuẩn chống nước bụi IP66, hoạt động ổn định trong môi trường khí hậu nóng ẩm.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/4c008824c2.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -962,6 +1025,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/4c008824c2.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/9a9825c278.png"
     ]
   },
   {
@@ -973,7 +1040,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Hòa lưới 1 pha 10kW Max DC 20kWp, 3 MPPT dòng 20A/MPPT, IP66, 19.5kg, BH 5 năm.",
     "description": "Inverter hòa lưới 1 pha công suất 10kW SolaX mang lại khả năng đấu nối đến 20kWp DC qua 3 MPPT độc lập (20A/MPPT), dải điện áp MPPT rộng 35–600V. Giải pháp hoàn hảo cho hệ 1 pha tải ban ngày lớn.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/4c008824c2.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -1013,6 +1080,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/4c008824c2.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/9a9825c278.png"
     ]
   },
   {
@@ -1024,7 +1095,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter 3 pha String 8kW, 2 MPPT, hiệu suất max 98.3%, kèm Wifi, IP66, BH 5 năm.",
     "description": "SolaX X3-MIC-8K-G2 thuộc dòng biến tần hòa lưới 3 pha dân dụng và thương mại nhỏ. Trang bị 2 MPPT độc lập, hiệu suất chuyển đổi tới 98.3%, chuẩn IP66 ngoài trời, nhỏ gọn ~17kg kèm Pocket Wifi giám sát.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/2be9504a62.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -1064,6 +1135,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/2be9504a62.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/d384bbedde.png"
     ]
   },
   {
@@ -1075,7 +1150,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter 3 pha String 10kW, 2 MPPT, quá tải AC 110%, kèm Wifi, IP66, BH 5 năm.",
     "description": "SolaX X3-MIC-10K-G2 công suất 10kW 3 pha, hỗ trợ 2 MPPT độc lập với điện áp PV tối đa 1000V (quá tải PV tới 20kWp), tích hợp sẵn Wifi giám sát và hỗ trợ bám tải Zero Export 3 pha qua Meter/CT.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/2be9504a62.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -1115,6 +1190,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/2be9504a62.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/d384bbedde.png"
     ]
   },
   {
@@ -1126,7 +1205,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter 3 pha String 15kW, 2 MPPT 3 String (32A/16A), kèm Wifi, IP66, 18kg.",
     "description": "SolaX X3-MIC-15K-G2 công suất 15kW 3 pha được nâng cấp 2 MPPT với 3 String đầu vào (32A / 16A), cho phép gắn tối đa tới 30kWp PV. Tích hợp sẵn Wifi giám sát và bảo vệ IP66 ngoài trời.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/2be9504a62.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -1166,6 +1245,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/2be9504a62.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/d384bbedde.png"
     ]
   },
   {
@@ -1177,7 +1260,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần 3 pha 20kW (2 MPPT 4 String, 32A/MPPT), Max PV 1100V, hiệu suất 98.5%, Wifi, IP66.",
     "description": "SolaX X3-PRO-20K-G2 là dòng inverter hòa lưới 3 pha chuyên nghiệp cho áp mái thương mại vừa và nhà xưởng. Trang bị 2 MPPT / 4 String dòng lớn 32A mỗi MPPT, dải PV tối đa 1100V, hiệu suất 98.5% kèm sẵn Wifi & SPD.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/1476b1a49a.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -1217,6 +1300,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/1476b1a49a.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/461e9932e1.png"
     ]
   },
   {
@@ -1228,7 +1315,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần 3 pha 30kW (3 MPPT 6 String, 32A/MPPT), Max PV 45kWp, hiệu suất 98.5%, IP66.",
     "description": "SolaX X3-PRO-30K-G2 công suất 30kW 3 pha trang bị 3 MPPT / 6 String (32A mỗi MPPT), hỗ trợ lắp tới 45kWp pin mặt trời. Hiệu suất đỉnh 98.5%, vỏ IP66, trọng lượng gọn nhẹ 28kg kèm sẵn Pocket Wifi.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/1476b1a49a.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -1268,6 +1355,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/1476b1a49a.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/461e9932e1.png"
     ]
   },
   {
@@ -1279,7 +1370,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter C&I 3 pha 50kW, 5 MPPT 10 String (32A/MPPT), Max PV 75kWp, kèm Wifi, IP66.",
     "description": "SolaX X3-MEGA-50K-G2 là biến tần chuỗi 3 pha công suất 50kW chuyên cho dự án C&I. Sở hữu 5 MPPT (10 String), hiệu suất 98.4%, làm mát khí thông minh và chống nước bụi IP66. Kèm sẵn Wifi và hỗ trợ RS485 nối DataHub.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/dec865e588.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -1319,6 +1410,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/dec865e588.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/2c8cfa8878.png"
     ]
   },
   {
@@ -1330,7 +1425,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter C&I 3 pha 60kW, 6 MPPT 12 String (32A/MPPT), Max PV 90kWp, Wifi, IP66.",
     "description": "SolaX X3-MEGA-G2-60 công suất 60kW AC (66kVA Max) với 6 MPPT / 12 String, đáp ứng hệ thống áp mái doanh nghiệp quy mô từ 60kW tới hàng MWp. Trang bị chuẩn bảo vệ IP66, SPD Type II AC/DC và giám sát từng chuỗi.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/dec865e588.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -1370,6 +1465,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/dec865e588.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/2c8cfa8878.png"
     ]
   },
   {
@@ -1381,7 +1480,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter C&I 80kW (8 MPPT, hiệu suất 98.6%), Max PV 1100V, IP66, kèm Wifi.",
     "description": "SolaX X3-FORTH-G2-80 công suất 80kW 3 pha, trang bị 8 MPPT độc lập, hiệu suất chuyển đổi đỉnh 98.6% và cấp bảo vệ IP66. Thiết kế tối ưu chi phí BOS cho các dự án điện mặt trời nhà xưởng và trang trại quy mô vừa và lớn.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/138c458005.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -1421,6 +1520,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/138c458005.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/2bbbf6cba0.png"
     ]
   },
   {
@@ -1432,7 +1535,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter C&I 99.9kW (9 MPPT, hiệu suất 98.6%), Max PV 150kWp, kèm Wifi (Hàng đang về).",
     "description": "SolaX X3-FORTH-99.9 được thiết kế tối ưu cho giới hạn công suất 100kW trạm biến áp và dự án mái nhà xưởng C&I. Sở hữu 9 MPPT, hiệu suất 98.6%, chuẩn chống bụi nước IP66 và hỗ trợ quét lỗi chuỗi thông minh.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/138c458005.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Đặt hàng trước",
     "specs": [
@@ -1472,6 +1575,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/138c458005.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/2bbbf6cba0.png"
     ]
   },
   {
@@ -1483,7 +1590,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter C&I 110kW (9 MPPT, 121kVA Max, hiệu suất 98.6%), chuẩn IP66, kèm Wifi.",
     "description": "SolaX X3-FORTH-110 công suất 110kW (121kVA Max) với 9 MPPT (18 String), hỗ trợ quá tải DC 165kWp, hiệu suất chuyển đổi 98.6% và bảo vệ ngoài trời IP66.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/138c458005.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Đặt hàng trước",
     "specs": [
@@ -1523,6 +1630,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/138c458005.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/2bbbf6cba0.png"
     ]
   },
   {
@@ -1534,7 +1645,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Phiên bản Plus 125kW, Max DC 188kWp, 12 MPPT × 2 String (32A/MPPT), IP66, 87kg.",
     "description": "SolaX X3-FTH-125K-P (Plus) là biến tần C&I thế hệ mới công suất 125kW, nâng cấp mạnh mẽ lên 12 MPPT độc lập (24 String, 32A/MPPT), công suất DC đầu vào tới 188kWp. Kích thước gọn 985×660×327.5mm, trọng lượng 87kg, chuẩn IP66.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/3e92eb9e9e.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -1574,6 +1685,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/3e92eb9e9e.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/9ec252bff6.png"
     ]
   },
   {
@@ -1585,7 +1700,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter C&I 150kW bản Plus, Max DC 300kWp, 6 MPPT 65A (4 String/MPPT), IP66, 99.8kg.",
     "description": "SolaX X3-FTH-150K-P (Plus) công suất 150kW sở hữu khả năng tiếp nhận PV kỷ lục lên tới 300kWp DC nhờ 6 MPPT chịu dòng 65A mỗi MPPT (4 String/MPPT). Phù hợp hoàn hảo cho các tổ hợp nhà máy tiêu thụ điện lớn ban ngày.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/3e92eb9e9e.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -1625,6 +1740,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/3e92eb9e9e.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/9ec252bff6.png"
     ]
   },
   {
@@ -1636,7 +1755,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Utility 350kW, Max DC 525kWp, 6 MPPT 75A (1500Vdc), chuẩn IP66, 130kg.",
     "description": "SolaX X3-FORTH-350 là biến tần hòa lưới công suất siêu lớn 350kW chuẩn 1500Vdc cho nhà máy điện mặt trời quy mô lớn (Utility & Mega C&I). Hỗ trợ đầu vào DC lên đến 525kWp qua 6 MPPT × 4 String dòng 75A/MPPT.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/138c458005.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Đặt hàng trước",
     "specs": [
@@ -1676,6 +1795,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/138c458005.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/2bbbf6cba0.png"
     ]
   },
   {
@@ -1687,7 +1810,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Pin LiFePO4 không Coban 5.3kWh chuẩn IP65, 6000 cycles, bảo hành 10 năm + Bảo hiểm PVI 10 năm.",
     "description": "Pin lưu trữ Lithium SolaX T-BAT TSYS-D53 (Triple Power LD53) dung lượng 5.3kWh công nghệ LiFePO4 không Coban an toàn tuyệt đối. Đạt chuẩn chống nước bụi IP65 lắp được ngoài trời, tuổi thọ 6000 chu kỳ, bảo hành 10 năm kèm Bảo hiểm cháy nổ PVI 10 năm.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/432f39464c.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -1727,6 +1850,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/432f39464c.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/9ba8de5079.png"
     ]
   },
   {
@@ -1738,7 +1865,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Pin lưu trữ 15kWh áp thấp IP65 treo tường/đặt sàn, DOD 90%, mở rộng 16 bộ/dãy, Bảo hiểm PVI 10 năm.",
     "description": "SolaX T-BAT-SYS-LV D150 Pro dung lượng lớn 15kWh thiết kế linh hoạt treo tường hoặc đặt dưới sàn với chuẩn bảo vệ ngoài trời IP65. Hỗ trợ xả sâu DOD 90%, tốc độ sạc/xả 0.5C, mở rộng tới 16 bộ song song cùng Bảo hiểm cháy nổ PVI 10 năm.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/bd98612e40.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -1778,6 +1905,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/bd98612e40.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/1054f2912c.png"
     ]
   },
   {
@@ -1789,7 +1920,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Module pin Rack áp cao 14.3kWh IP20, mở rộng đến 14 bộ/dãy (tối thiểu 7 module), DOD 90%, BH 10 năm.",
     "description": "Bộ pin lưu trữ công nghiệp áp cao SolaX TB-HR140 dung lượng 14.3kWh dạng rack chuẩn công nghiệp. Cho phép mở rộng từ 7 đến 14 bộ pin trên một dãy (100kWh – 200kWh/tủ), độ xả sâu DOD 90%, tốc độ sạc xả 0.5C, đồng bộ trực tiếp với Inverter Hybrid 49.9kW / 60kW SolaX.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202506/5daecbf25f.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -1829,6 +1960,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202506/5daecbf25f.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/be6deef723.png"
     ]
   },
   {
@@ -1840,7 +1975,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Bộ điều khiển trung tâm BMS gắn rack cho chuỗi pin TB-HR140 14.3kWh IP20.",
     "description": "Bộ quản lý pin BMS chuyên dụng (TBMS-R15) dành cho hệ thống pin lưu trữ dạng Rack TB-HR140 14.3kWh của SolaX Power. Đảm nhiệm giám sát điện áp, nhiệt độ từng cell, cân bằng chuỗi và giao tiếp tốc độ cao với Inverter Hybrid 49.9kW / 60kW SolaX.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/be6deef723.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -1872,6 +2007,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/be6deef723.png",
+      "https://vn.solaxpower.com/uploadfile/30/202506/5daecbf25f.png"
     ]
   },
   {
@@ -1883,7 +2022,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Hệ ESS công nghiệp 125kW / 261kWh hiệu suất 98%, sạc xả 202A, quá tải 120%, IP66 ngoài trời.",
     "description": "SolaX ESS-TRENE 125kW/261kWh là hệ thống tủ lưu trữ năng lượng công nghiệp All-in-One ngoài trời đạt chuẩn chống bụi nước IP66. Công suất 125kW, hiệu suất 98%, dải pin 650–936V, dòng sạc xả 202A và chịu quá tải 120% trong 1 phút.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202602/6bb9edbe4d.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Đặt hàng trước",
     "specs": [
@@ -1923,6 +2062,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202602/6bb9edbe4d.png",
+      "https://vn.solaxpower.com/uploadfile/30/202606/1d4fb0e2e0.png"
     ]
   },
   {
@@ -1934,7 +2077,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Tủ AC-couple C&I 100kW PCS + 215kWh (280Ah), tích hợp EMS, chống cháy 4 cấp, làm mát khí.",
     "description": "SolaX TRENE-P100B215-I thuộc hệ thống tủ lưu trữ AC-couple cho C&I gồm 100kW PCS và 215kWh pin LFP 280Ah. Tích hợp sẵn bộ điều khiển EMS thông minh, hệ thống phòng cháy chữa cháy 4 cấp độ đạt chuẩn lắp đặt ngoài trời, làm mát bằng khí cưỡng bức.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/7dc9868b3d.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Đặt hàng trước",
     "specs": [
@@ -1970,6 +2113,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/7dc9868b3d.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/8bb25ad9d9.png"
     ]
   },
   {
@@ -1981,7 +2128,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Tủ AC-couple C&I 125kW PCS + 261kWh (314Ah), EMS tích hợp, chống cháy 4 cấp, làm mát chất lỏng.",
     "description": "SolaX TRENE-P125B261L sử dụng công nghệ làm mát bằng chất lỏng (Liquid Cooling) tiên tiến kết hợp cell LFP 314Ah cho mật độ năng lượng 261kWh và PCS 125kW. Tích hợp sẵn EMS, chống cháy 4 cấp độ, giữ đồng đều nhiệt độ cell giúp kéo dài tối đa tuổi thọ pin.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202607/fde3fb8148.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Đặt hàng trước",
     "specs": [
@@ -2017,6 +2164,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202607/fde3fb8148.png",
+      "https://vn.solaxpower.com/uploadfile/30/202607/f01f29f366.png"
     ]
   },
   {
@@ -2028,7 +2179,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Tủ Hybrid C&I All-in-One 50kW Hybrid + 100kWh LFP (280Ah), tích hợp EMS, chống cháy 4 cấp.",
     "description": "SolaX AELIO P50B100 tích hợp sẵn Inverter Hybrid 50kW cùng khối pin lưu trữ LFP 100kWh (Cell 280Ah) và bộ điều khiển EMS trong một tủ ngoài trời chống cháy 4 cấp độ. Đấu nối trực tiếp tấm pin PV không cần Inverter rời.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/01964b504a.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Đặt hàng trước",
     "specs": [
@@ -2060,6 +2211,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/01964b504a.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/169eea1e11.png"
     ]
   },
   {
@@ -2071,7 +2226,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Tủ Hybrid C&I 50kW Hybrid + 200kWh LFP (280Ah), EMS tích hợp, chống cháy 4 cấp.",
     "description": "SolaX AELIO P50B200 kết hợp Inverter Hybrid 50kW với dung lượng lưu trữ lớn 200kWh LFP (Cell 280Ah) cho thời gian dự phòng và phát điện giờ cao điểm lên tới 4 giờ liên tục. Tích hợp EMS & chống cháy 4 cấp ngoài trời.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/01964b504a.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Đặt hàng trước",
     "specs": [
@@ -2103,6 +2258,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/01964b504a.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/169eea1e11.png"
     ]
   },
   {
@@ -2114,7 +2273,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Tủ Hybrid C&I 60kW Hybrid + 100kWh LFP (280Ah), tích hợp EMS, chuẩn ngoài trời.",
     "description": "SolaX AELIO P60B100 nâng cấp công suất Hybrid lên 60kW đi kèm 100kWh pin LFP 280Ah và bộ EMS tích hợp. Giải pháp trọn gói cho doanh nghiệp lắp mới hệ mặt trời có lưu trữ C&I.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/01964b504a.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Đặt hàng trước",
     "specs": [
@@ -2142,6 +2301,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/01964b504a.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/169eea1e11.png"
     ]
   },
   {
@@ -2153,7 +2316,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Tủ Hybrid C&I đỉnh cao 60kW Hybrid + 200kWh LFP (280Ah), EMS tích hợp, chống cháy 4 cấp.",
     "description": "SolaX AELIO P60B200 là phiên bản cấu hình tối đa của dòng AELIO: Hybrid 60kW kết hợp 200kWh pin LFP 280Ah, EMS tích hợp và hệ thống phòng cháy 4 cấp độ chuẩn ngoài trời.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://vn.solaxpower.com/uploadfile/30/202505/01964b504a.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Đặt hàng trước",
     "specs": [
@@ -2185,6 +2348,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202505/01964b504a.png",
+      "https://vn.solaxpower.com/uploadfile/30/202505/169eea1e11.png"
     ]
   },
   {
@@ -2224,6 +2391,11 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "image": "https://vn.solaxpower.com/uploadfile/30/202506/8016137930.png",
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202506/8016137930.png",
+      "https://vn.solaxpower.com/uploadfile/30/202506/5daecbf25f.png"
     ]
   },
   {
@@ -2263,6 +2435,11 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "image": "https://vn.solaxpower.com/uploadfile/30/202506/7f7c6b7803.png",
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202506/7f7c6b7803.png",
+      "https://vn.solaxpower.com/uploadfile/30/202506/adddb9033a.png"
     ]
   },
   {
@@ -2302,6 +2479,11 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "image": "https://vn.solaxpower.com/uploadfile/30/202506/adddb9033a.png",
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202506/adddb9033a.png",
+      "https://vn.solaxpower.com/uploadfile/30/202506/a3b220a442.png"
     ]
   },
   {
@@ -2341,6 +2523,11 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "image": "https://vn.solaxpower.com/uploadfile/30/202506/a3b220a442.png",
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202506/a3b220a442.png",
+      "https://vn.solaxpower.com/uploadfile/30/202506/adddb9033a.png"
     ]
   },
   {
@@ -2384,6 +2571,11 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Trung Quốc / Chuẩn Châu Âu (SolaX Power)"
       }
+    ],
+    "image": "https://vn.solaxpower.com/uploadfile/30/202506/2beb847408.png",
+    "images": [
+      "https://vn.solaxpower.com/uploadfile/30/202506/2beb847408.png",
+      "https://vn.solaxpower.com/uploadfile/30/202506/8914f1f3e4.png"
     ]
   },
   {
@@ -2396,6 +2588,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Senergy, thuộc tập đoàn APD danh tiếng, là chuyên gia hàng đầu về Inverter Hybrid với hơn 400 kỹ sư R&D đẳng cấp quốc tế. Các sản phẩm của Senergy đạt chuẩn công nghiệp châu Âu, tối ưu hiệu suất và rút ngắn thời gian hoàn vốn cho hệ thống điện mặt trời.",
     "description": "Senergy, thuộc tập đoàn APD danh tiếng, là chuyên gia hàng đầu về Inverter Hybrid với hơn 400 kỹ sư R&D đẳng cấp quốc tế. Các sản phẩm của Senergy đạt chuẩn công nghiệp châu Âu, tối ưu hiệu suất và rút ngắn thời gian hoàn vốn cho hệ thống điện mặt trời. AN VUI SOLAR hân hạnh giới thiệu Inverter 12kW 1 pha Hybrid Senergy 12K PRO G2 12kW – siêu phẩm hội tụ công nghệ vượt trội, hiệu quả đầu tư cao và độ bền ấn tượng. Dải điện áp rộng.\nHiệu suất tối đa 97.6%\nDòng sạc/xả pin lưu trữ tối đa 250A.\nDòng điện PV lớn, tương thích với các tấm pin mặt trời công suất cao.\nBiến tần 12kW 1 pha này tương thích pin Lithium/Lead-acid hoặc các loại pin lưu trữ khác.",
     "image": "https://thienhasolar.com/anh/sp/senergy-se-12k-pro-g2-1.jpg",
+    "images": [
+      "https://thienhasolar.com/anh/sp/senergy-se-12k-pro-g2-1.jpg",
+      "https://gwsolar.vn/wp-content/uploads/2026/01/Inverter-hybrid-12kW-1-pha-Senergy-SE-12K-PRO-G2-768x768.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -2467,6 +2663,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Tấm pin năng lượng mặt trời AE Solar 580W bảo hành 15 năm vật lý và bảo hành 30 năm hiệu suất trên 87.4% theo chính sánh từ nhà sản xuất AE Solar và AN VUI SOLAR. Pin AE Solar có thể quét mã vạch trên tấm pin để kiểm tra thời gian bảo hành cũng như check hàng giả, hàng nhá",
     "description": "Tấm pin AE 580W – AE CMD-144BDS-580W đến từ thương hiệu AE Solar cùng công nghệ N-type TOPCon tiên tiến, hai mặt kính cường lực, công suất 580W mạnh mẽ. Một lựa chọn tối ưu cho các dự án năng lượng mặt trời dân dụng và công nghiệp nhỏ, mang lại hiệu quả kinh tế vượt trội. Pin AE 580W là tấm pin mặt trời được sử dụng phổ biến hiện nay cho Điện mặt trời dân dụng và công nghiệp. AN VUI SOLAR là nhà phân phối chính hãng tấm pin AE Solar tại Việt Nam",
     "image": "https://dmtsolar.com/uploads/102tech/images/lap_dien_nang_luong_mat_troi/tam-pin-panel/aesolar/580w/Tam-pin-nang-luong-mat-troi-ae-580w-h1.jpg",
+    "images": [
+      "https://dmtsolar.com/uploads/102tech/images/lap_dien_nang_luong_mat_troi/tam-pin-panel/aesolar/580w/Tam-pin-nang-luong-mat-troi-ae-580w-h1.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 15 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -2522,6 +2721,11 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Canadian Solar là 1 trong 5 nhà sản xuất tấm pin năng lượng mặt trời lớn nhất thế giới, tấm pin Canadian 710W, 715W TOPBiHiKu 7",
     "description": "Canadian Solar là 1 trong 5 nhà sản xuất tấm pin năng lượng mặt trời lớn nhất thế giới, tấm pin Canadian 710W, 715W TOPBiHiKu 7 mang đến cho khách hàng những đỉnh cao công nghệ PV nhất như cell pin N-type, 2 mặt kính tăng hiệu suất và sản lượng điện thêm 30%. Tấm pin Canadian 710W, 715W công suất lớn phù hợp cho các công trình áp mái dân dụng và công nghiệp, giúp tiết kiệm chi phí vật tư và nhân công.",
     "image": "https://japangreenpower.com.vn/wp-content/uploads/2025/02/22-768x768.png",
+    "images": [
+      "https://japangreenpower.com.vn/wp-content/uploads/2025/02/22-768x768.png",
+      "https://japangreenpower.com.vn/wp-content/uploads/2025/02/24-768x768.png",
+      "https://japangreenpower.com.vn/wp-content/uploads/2025/02/12-2-768x768.png"
+    ],
     "warranty": "Bảo hành chính hãng 12 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -2577,6 +2781,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Tấm Pin Năng Lượng Mặt Trời Astronergy 625W 2 Mặt Kính thuộc dòng CHSM66RN(DG)/F-BH – Bifacial Series, ứng dụng công nghệ N-type TOPCon 4.0 thế hệ mới.",
     "description": "Tấm Pin Năng Lượng Mặt Trời Astronergy 625W 2 Mặt Kính thuộc dòng CHSM66RN(DG)/F-BH – Bifacial Series, ứng dụng công nghệ N-type TOPCon 4.0 thế hệ mới. Thiết kế 2 mặt kính (Bifacial Double-Glass) giúp khai thác thêm điện năng từ mặt sau, gia tăng sản lượng điện thực tế lên đến 5–25% tùy điều kiện lắp đặt.Với công suất 625W, hiệu suất cao và suy hao thấp, sản phẩm phù hợp cho các dự án điện mặt trời công nghiệp và trang trại quy mô lớn.",
     "image": "https://prosolar.vn/storage/uploads/2026-04-21/img804.jpg",
+    "images": [
+      "https://prosolar.vn/storage/uploads/2026-04-21/img804.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 15 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -2628,6 +2835,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Tấm Pin Năng Lượng Mặt Trời Astronergy 620W 2 Mặt Kính N-Type TOPCon – CHSM66RN(DG)/F-BH là dòng module thế hệ mới thuộc series N7 của Astronergy, ứng dụng công nghệ n-type TOPCon 4.0 kết hợp thiết kế 2 mặt kính Bifacial Double Glass, mang lại hiệu suất chuyển đổi lên tới 23.0% và khả năng tăng sản lượng điện từ mặt sau lên đến 25%",
     "description": "Tấm Pin Năng Lượng Mặt Trời Astronergy 620W 2 Mặt Kính N-Type TOPCon – CHSM66RN(DG)/F-BH là dòng module thế hệ mới thuộc series N7 của Astronergy, ứng dụng công nghệ n-type TOPCon 4.0 kết hợp thiết kế 2 mặt kính Bifacial Double Glass, mang lại hiệu suất chuyển đổi lên tới 23.0% và khả năng tăng sản lượng điện từ mặt sau lên đến 25%. Sản phẩm được tối ưu cho các dự án điện mặt trời dân dụng, thương mại và công nghiệp quy mô lớn, giúp giảm chi phí BOS nhờ thiết kế điện áp thấp (Low Voc Design), đồng thời tăng số lượng tấm pin năng lượng mặt trời trên mỗi chuỗi, từ đó tối ưu hóa chi phí đầu tư hệ thống. Với công nghệ TOPCon thế hệ mới, khả năng chống PID vượt trội, độ suy giảm thấp cùng chế độ bảo hành lên đến 30 năm, đây là một trong những dòng tấm pin mặt trời hiệu suất cao được nhiều chủ đầu tư lựa chọn hiện nay.",
     "image": "https://solarmienbac.vn/wp-content/uploads/2025/11/1-2025-11-03T100631.691.png",
+    "images": [
+      "https://solarmienbac.vn/wp-content/uploads/2025/11/1-2025-11-03T100631.691.png"
+    ],
     "warranty": "Bảo hành chính hãng 15 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -2683,6 +2893,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Tấm Pin Năng Lượng Mặt Trời Astronergy Solar 610W 2 Mặt Kính (ASTRO N7 610W) thuộc dòng Bifacial Series, ứng dụng công nghệ N-Type TOPCon 4.0 tiên tiến. Với thiết kế Double-Glass, sản phẩm đạt hiệu suất module đến 22.6%, suy hao công suất thấp ≤0.4%/năm và bảo hành hiệu suất 30 năm. Đây là lựa chọn lý tưởng cho các dự án thương mại, công nghiệp và trang trại điện mặt trời cần sản lượng điện ổn định, lâu dài.",
     "description": "Tấm Pin Năng Lượng Mặt Trời Astronergy Solar 610W 2 Mặt Kính mang đến giải pháp điện mặt trời hiện đại\nvới công nghệ TOPCon 4.0, hiệu suất 22.6% và thiết kế Double-Glass. Đây là lựa chọn lý tưởng cho\ncác dự án cần sản lượng ổn định, độ bền vượt trội và chi phí đầu tư hiệu quả.\nTấm Pin Năng Lượng Mặt Trời Astronergy Solar 610W 2 Mặt Kính (ASTRO N7 610W) thuộc dòng Bifacial Series, ứng dụng công nghệ N-Type TOPCon 4.0 tiên tiến. Với thiết kế Double-Glass, sản phẩm đạt hiệu suất module đến 22.6%, suy hao công suất thấp ≤0.4%/năm và bảo hành hiệu suất 30 năm. Đây là lựa chọn lý tưởng cho các dự án thương mại, công nghiệp và trang trại điện mặt trời cần sản lượng điện ổn định, lâu dài.",
     "image": "https://prosolar.vn/storage///uploads/2025-12-17/1-2025-11-19T144006.439-2048x2048.png",
+    "images": [
+      "https://prosolar.vn/storage///uploads/2025-12-17/1-2025-11-19T144006.439-2048x2048.png"
+    ],
     "warranty": "Bảo hành chính hãng 15 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -2738,6 +2951,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Tấm Pin Năng Lượng Mặt Trời Astronergy 595W 2 Mặt Kính N-Type TOPCon – CHSM72N(DG)/F-BH là dòng module công suất cao thuộc thế hệ N5 mới nhất của Astronergy, được phát triển trên nền tảng công nghệ n-type TOPCon 4.0.",
     "description": "Tấm Pin Năng Lượng Mặt Trời Astronergy 595W 2 Mặt Kính N-Type TOPCon – CHSM72N(DG)/F-BH là dòng module công suất cao thuộc thế hệ N5 mới nhất của Astronergy, được phát triển trên nền tảng công nghệ n-type TOPCon 4.0. Sản phẩm sở hữu công suất danh định lên đến 595W, hiệu suất chuyển đổi đạt 23.0%, kết hợp thiết kế 2 mặt kính (Bifacial Double Glass) giúp tăng sản lượng điện từ 5% đến 25% nhờ khả năng hấp thụ bức xạ phản xạ từ mặt sau. Với cấu trúc kính kép bền bỉ, khả năng chống suy giảm PID, hiệu suất ổn định trong môi trường nhiệt độ cao và bảo hành hiệu suất lên đến 30 năm, đây là lựa chọn lý tưởng cho các hệ thống tấm pin năng lượng mặt trời dân dụng, thương mại và điện mặt trời công nghiệp quy mô lớn. Sản phẩm được thiết kế nhằm tối ưu hóa chi phí đầu tư trên mỗi kWp, giảm số lượng module cần lắp đặt và gia tăng sản lượng điện trong suốt vòng đời hệ thống. Đây là một trong những dòng tấm pin mặt trời hiệu suất cao đang được ứng dụng rộng rãi trong các dự án điện mặt trời mái nhà và điện mặt trời trang trại.",
     "image": "https://hacuco.com/wp-content/uploads/2026/03/Ta%CC%82%CC%81m-pin-na%CC%86ng-lu%CC%9Bo%CC%9B%CC%A3ng-ma%CC%A3%CC%86t-tro%CC%9B%CC%80i-Astronergy-595W-N5.webp",
+    "images": [
+      "https://hacuco.com/wp-content/uploads/2026/03/Ta%CC%82%CC%81m-pin-na%CC%86ng-lu%CC%9Bo%CC%9B%CC%A3ng-ma%CC%A3%CC%86t-tro%CC%9B%CC%80i-Astronergy-595W-N5.webp"
+    ],
     "warranty": "Bảo hành chính hãng 15 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -2793,6 +3009,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Công nghệ mới đến từ AIKO mang đến hiệu suất cao hơn 2 – 3% so với tấm pin PERC và TOPCon, tạo ra sản lượng điện lớn hơn. Hoạt động hiểu qua ngay cả những khoảng thời gian sáng sớm và chiều muộn.",
     "description": "Tấm pin năng lượng mặt trời AIKO 640W thuộc seri COMET phân khúc PV cao cấp cho hệ thống dân dụng và công nghiệp. Tấm pin AIKO 640W sở hữu các công nghệ độc quyền hàng đầu hiện nay N-Type ABC (All-Back-Contact), mang đến hiệu suất vượt trội 23.7%, tạo ra nhiều điện hơn, tối ưu chi phí và lợi ích lâu dài cho người dùng.",
     "image": "https://powertech.vn/upload/product/aiko-seo-9815-2954-2515.png",
+    "images": [
+      "https://powertech.vn/upload/product/aiko-seo-9815-2954-2515.png",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3Lqm3L1MoPj9kFHxRhf3zSkT8T8M_PUK80fyrwT5T-rgXD8kug1qe2jL1&s=10"
+    ],
     "warranty": "Bảo hành chính hãng 3 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -2852,6 +3072,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Tấm pin năng lượng mặt trời GCL 625W là một trong những dòng module công suất lớn được nhiều chủ đầu tư lựa chọn cho các hệ thống điện mặt trời dân dụng và thương mại quy mô nhỏ. Sản phẩm được áp dụng công nghệ N-Type TOPCon mới, mang đến hiệu suất chuyển đổi cao trên 23%, khả năng vận hành ổn định và tuổi thọ dài lâu",
     "description": "Tấm pin năng lượng mặt trời GCL 625W là một trong những dòng module công suất lớn được nhiều chủ đầu tư lựa chọn cho các hệ thống điện mặt trời dân dụng và thương mại quy mô nhỏ. Sản phẩm được áp dụng công nghệ N-Type TOPCon mới, mang đến hiệu suất chuyển đổi cao trên 23%, khả năng vận hành ổn định và tuổi thọ dài lâu. Với thiết kế hai mặt kính (Dual Glass) kết hợp khung nhôm anodized cao cấp, GCL 625W không chỉ giúp tăng độ bền mà còn nâng cao khả năng chống chịu trước các điều kiện môi trường khắc nghiệt như nhiệt độ cao, độ ẩm lớn và môi trường ven biển. Tấm pin GCL NT12R/66GDF625W hoàn toàn là một lựa chọn đáng giá cho hộ gia đình mong muốn lắp điện mặt trời hiện nay.",
     "image": "https://pv.market/_next/image?url=https%3A%2F%2Fpub-c46f51510b1244d48727848c45cd8ceb.r2.dev%2Fproduct-listings%2F3b455183-5e0f-4fcc-a099-011e1367534a.webp&w=640&q=75",
+    "images": [
+      "https://pv.market/_next/image?url=https%3A%2F%2Fpub-c46f51510b1244d48727848c45cd8ceb.r2.dev%2Fproduct-listings%2F3b455183-5e0f-4fcc-a099-011e1367534a.webp&w=640&q=75"
+    ],
     "warranty": "Bảo hành chính hãng 15 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -2903,6 +3126,11 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Tấm pin năng lượng mặt trời JA Solar 625W 2 mặt kính là module bifacial sử dụng tế bào quang điện Mono n-type Bycium+, cấu hình MBB Half-Cell 16BB. Sản phẩm có công suất danh định 625W, hiệu suất module 22.4%, kính đôi 2.0 mm và độ song mặt 80% ±5%.",
     "description": "Tấm pin năng lượng mặt trời JA Solar 625W 2 mặt kính là module bifacial sử dụng tế bào quang điện Mono n-type Bycium+, cấu hình MBB Half-Cell 16BB. Sản phẩm có công suất danh định 625W, hiệu suất module 22.4%, kính đôi 2.0 mm và độ song mặt 80% ±5%. Nếu bạn đang tìm tấm pin năng lượng mặt trời cho dự án dân dụng, thương mại hoặc công nghiệp, JA Solar 625W là lựa chọn công suất cao để cân nhắc. Khi thiết kế hệ thống, cần kiểm tra điện áp và dòng điện của chuỗi pin theo điều kiện nhiệt độ thực tế và giới hạn đầu vào inverter.",
     "image": "https://japangreenpower.com.vn/wp-content/uploads/2026/01/89-4-768x768.png",
+    "images": [
+      "https://japangreenpower.com.vn/wp-content/uploads/2026/01/89-4-768x768.png",
+      "https://japangreenpower.com.vn/wp-content/uploads/2026/01/90-4-768x768.png",
+      "https://japangreenpower.com.vn/wp-content/uploads/2026/01/91-4-768x768.png"
+    ],
     "warranty": "Bảo hành chính hãng 15 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -2946,6 +3174,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Tấm pin năng lượng mặt trời LONGi Hi-MO X10 Scientist LR8-66HVD-650M công suất 650W, hiệu suất 24,06%, sử dụng công nghệ N-type TaiRay, HPBC2.0+ 0BB, thiết kế hai mặt kính và khả năng phát điện hai mặt. Sản phẩm phù hợp cho hệ thống điện mặt trời dân dụng, thương mại và nhà xưởng cần tối ưu diện tích mái, tăng sản lượng và vận hành ổn định lâu dài.",
     "description": "Trong thiết kế một hệ thống điện mặt trời LONGi, tấm pin chính là thành phần then chốt trực tiếp chuyển đổi quang năng thành điện năng. Việc chọn đúng module có công suất cao, suy giảm công suất thấp và độ bền vượt trội sẽ quyết định trực tiếp đến sản lượng điện thu được cũng như thời gian hoàn vốn (ROI) của chủ đầu tư. Nổi bật trong phân khúc công suất lớn hiện nay, tấm pin năng lượng mặt trời LONGi 650W thuộc dòng LONGi Hi-MO X10 Scientist (Mã sản phẩm: LONGi LR8-66HVD 650M) đang là giải pháp được nhiều kỹ sư ưu tiên cho các dự án đòi hỏi khắt khe về hiệu suất và diện tích.",
     "image": "https://bizweb.dktcdn.net/thumb/grande/100/506/403/products/x10-lr8-66hvd-640-2.png?v=1767773600100",
+    "images": [
+      "https://bizweb.dktcdn.net/thumb/grande/100/506/403/products/x10-lr8-66hvd-640-2.png?v=1767773600100",
+      "https://bizweb.dktcdn.net/thumb/large/100/506/403/products/tam-pin-longi-hi-mo-x10-1.png?v=1754384908020"
+    ],
     "warranty": "Bảo hành chính hãng 15 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -3017,6 +3249,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Pin lưu trữ Lithium LiFePO4 áp thấp Pylontech 16.07kWh (51.2V - 314Ah) chuẩn IP65 chống bụi nước, dòng xả mạnh mẽ 200A, tích hợp dập lửa Aerosol, bảo hành chính hãng 10 năm.",
     "description": "Pin lưu trữ năng lượng mặt trời Pylontech 16kWh (Fidus Plus FB-L-16 / 51.2V - 314Ah) là dòng pin áp thấp cao cấp sử dụng cell LFP 314Ah thế hệ mới, đạt tuổi thọ trên 8.000 chu kỳ sạc/xả (DoD 95–100%). Vỏ máy đạt chuẩn IP65 chống ăn mòn C5-M giúp lắp đặt linh hoạt trong nhà và ngoài trời có mái che, tích hợp hệ thống chữa cháy tự động Aerosol an toàn tuyệt đối và giao tiếp CAN/RS485 tương thích hầu hết biến tần Hybrid.",
     "image": "https://prosolar.vn/storage/uploads/2026-03-17/Untitled.png",
+    "images": [
+      "https://prosolar.vn/storage/uploads/2026-03-17/Untitled.png"
+    ],
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -3084,6 +3319,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Pin lưu trữ điện mặt trời Dyness PowerBrick 16.07kWh (51.2V - 314Ah) chuẩn LFP, dòng xả max 200A, tích hợp WiFi giám sát và dập lửa Aerosol, bảo hành 7 năm.",
     "description": "Dyness PowerBrick 16kWh (51.2V - 314Ah) là dòng pin lưu trữ điện áp thấp dung lượng lớn nổi bật với thiết kế gọn gàng, mật độ năng lượng cao (15.27kWh khả dụng ở 95% DoD). Tích hợp BMS thông minh hỗ trợ ghép song song lên đến 50 bộ, giám sát qua WiFi/App điện thoại và tích hợp dập lửa khí dung Aerosol bảo vệ toàn diện.",
     "image": "https://codienhaiau.com/wp-content/uploads/2026/05/pin-luu-tru-lithium-Dyness-16kwh-Power-Brick-SC.jpg",
+    "images": [
+      "https://codienhaiau.com/wp-content/uploads/2026/05/pin-luu-tru-lithium-Dyness-16kwh-Power-Brick-SC.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -3151,6 +3389,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Pin lưu trữ YJC Power 20.07kWh (51.2V - 392Ah) chuẩn chống nước IP65 cao cấp, tuổi thọ ≥ 8.000 chu kỳ, tối ưu chi phí/kWh, bảo hành chính hãng 10 năm.",
     "description": "Pin lưu trữ YJC Power 20kWh (20.07kWh - 51.2V 392Ah) phiên bản IP65 chống nước bụi được trang bị cell LiFePO4 dung lượng cao, cho phép lưu trữ lượng điện lớn trong một tủ đơn nhỏ gọn có bánh xe di chuyển. Giải pháp lý tưởng cho biệt thự, nhà xưởng nhỏ hoặc hộ gia đình sử dụng điều hòa nhiều vào ban đêm.",
     "image": "https://prosolar.vn/storage/uploads/2026-03-27/abcxyz.png",
+    "images": [
+      "https://prosolar.vn/storage/uploads/2026-03-27/abcxyz.png"
+    ],
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -3214,6 +3455,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Pin lưu trữ YJC Power 16.08kWh (51.2V - 314Ah) bản cao cấp IP65 chống nước, có màn hình LCD, cell REPT 314Ah, bảo hành 10 năm.",
     "description": "Phiên bản YJC Power 16kWh IP65 (YJC-HES-L-S-16.08KWH) sử dụng cell LiFePO4 314Ah chất lượng cao, thiết kế vỏ kín chuẩn IP65 chống ẩm, chống bụi và tia nước phun. Trang bị màn hình LCD hiển thị thông số trực quan, dòng xả mạnh mẽ đáp ứng tốt tải khởi động cao và tương thích mượt mà với mọi inverter hybrid phổ biến.",
     "image": "https://prosolar.vn/storage/uploads/2026-03-27/abcxyz.png",
+    "images": [
+      "https://prosolar.vn/storage/uploads/2026-03-27/abcxyz.png"
+    ],
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -3281,6 +3525,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Pin lưu trữ YJC Power 16.08kWh (51.2V - 314Ah) chuẩn IP20 lắp trong nhà, có màn hình LCD và bánh xe di chuyển, bảo hành 7 năm.",
     "description": "YJC Power 16kWh IP20 (bản bảo hành 7 năm) trang bị cell LiFePO4 314Ah đồng đều, mạch BMS dòng xả cao ổn định và màn hình LCD trực quan. Thiết kế tủ đứng kèm bánh xe giúp tối ưu chi phí đầu tư cho các hệ thống lắp đặt trong phòng kỹ thuật hoặc không gian trong nhà khô ráo.",
     "image": "https://solarmienbac.vn/wp-content/uploads/2025/07/1-73-700x700.png",
+    "images": [
+      "https://solarmienbac.vn/wp-content/uploads/2025/07/1-73-700x700.png"
+    ],
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -3348,6 +3595,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Pin lưu trữ YJC Power 16.08kWh (51.2V - 314Ah) bản kinh tế SE chuẩn IP20 lắp trong nhà, cell LFP 314Ah, tối ưu chi phí đầu tư, bảo hành 5 năm.",
     "description": "Phiên bản YJC Power 16kWh IP20 SE (bảo hành 5 năm) giữ nguyên lõi cell LiFePO4 314Ah chất lượng cao và BMS thông minh chuẩn giao tiếp CAN/RS485 nhưng tối ưu cấu trúc vỏ để mang lại mức giá dễ tiếp cận nhất trong phân khúc lưu trữ 16kWh.",
     "image": "https://prosolar.vn/storage/uploads/2026-03-27/abcxyz.png",
+    "images": [
+      "https://prosolar.vn/storage/uploads/2026-03-27/abcxyz.png"
+    ],
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -3411,6 +3661,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Pin lưu trữ YJC Power / ElecEnergy 12.8kWh (51.2V - 250Ah) chuẩn IP20 có bánh xe, thiết kế gọn gàng cho hệ Hybrid 5-8kW, bảo hành 5 năm.",
     "description": "Pin lưu trữ YJC Power 12kWh (12.8kWh - 51.2V 250Ah) là lựa chọn cân bằng giữa dung lượng và chi phí cho hộ gia đình sử dụng 2-3 máy lạnh vào ban đêm. Thiết kế dạng khối đứng kèm bánh xe linh hoạt, tích hợp BMS bảo vệ đa lớp và giao tiếp CAN/RS485 ổn định.",
     "image": "https://prosolar.vn/storage/product/pin-luu-tru/pin-luu-tru-12.8kw.jpg",
+    "images": [
+      "https://prosolar.vn/storage/product/pin-luu-tru/pin-luu-tru-12.8kw.jpg",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcCkqO4taNCQXXYUgJdQGvTos3lxJ0Njuqs-G3foDbECmkq-BqbfHTyE7j&s=10"
+    ],
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -3474,6 +3728,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Pin lưu trữ treo tường YJC Power 5.12kWh (51.2V - 100Ah) chuẩn IP20 nhỏ gọn, dòng xả 100A, tuổi thọ ≥ 6.000 chu kỳ, bảo hành 5 năm.",
     "description": "YJC Power 5.12kWh (YJC-HES-L-W-51.2V100Ah-SE) là bộ pin lưu trữ LiFePO4 thiết kế treo tường siêu gọn nhẹ, trọng lượng chỉ khoảng 45kg. Phù hợp lắp đặt cho các hệ điện mặt trời hybrid quy mô nhỏ hoặc backup thiết bị thiết yếu (đèn, quạt, tủ lạnh, camera, wifi) khi mất điện.",
     "image": "https://prosolar.vn/storage/uploads/yjc/1788509131465_5068331104268961877_5068331104268961877_6b43e036044d0a93b2fe7cca2635b3e6.jpg",
+    "images": [
+      "https://prosolar.vn/storage/uploads/yjc/1788509131465_5068331104268961877_5068331104268961877_6b43e036044d0a93b2fe7cca2635b3e6.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -3540,7 +3797,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Pin lưu trữ Voris 16.08kWh (VR-B16Plus-LV, 51.2V - 314Ah) chuẩn chống nước IP65 ngoài trời, tuổi thọ ≥ 10.000 chu kỳ, bảo hành 10 năm.",
     "description": "Voris VR-B16Plus-LV là dòng pin lưu trữ LiFePO4 51.2V 314Ah (16.08kWh) thế hệ mới đạt chuẩn bảo vệ IP65 chống bụi và chống nước vượt trội. Sở hữu tuổi thọ ấn tượng ≥ 10.000 chu kỳ, dòng xả tối đa 200A cùng đầy đủ cổng kết nối CAN, RS485, WiFi/LAN giúp đồng bộ mượt mà với đa số Inverter Hybrid trên thị trường.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://posotec.vn/wp-content/uploads/2026/05/Pin-luu-tru-VORIS-VR-B16Plus-LV.webp",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -3592,6 +3849,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng (Có CO/CQ)"
       }
+    ],
+    "images": [
+      "https://posotec.vn/wp-content/uploads/2026/05/Pin-luu-tru-VORIS-VR-B16Plus-LV.webp"
     ]
   },
   {
@@ -3603,7 +3863,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha BEVE POWER MEGA 6kW ECO chuẩn IP65, 2 MPPT hỗ trợ PV 9.000Wp, sạc/xả pin 48V tới 135A, màn hình cảm ứng LCD & WiFi.",
     "description": "Inverter Hybrid BEVE 6kW (MEGA-6KW-L1PE-ECO) là dòng biến tần hybrid 1 pha áp thấp tối ưu chi phí nhưng đầy đủ tính năng: 2 kênh MPPT độc lập nhận tối đa 9.000Wp pin mặt trời, sạc xả pin lưu trữ 48V/51.2V lên tới 135A, chuyển mạch UPS tự động khi mất điện, hỗ trợ Dual Load và ghép song song tối đa 6-9 máy.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://www.bevepower.com/wp-content/uploads/2025/05/MEGA-6KW-L1PE-ECO.747_adjusted.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -3659,6 +3919,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng (Có CO/CQ)"
       }
+    ],
+    "images": [
+      "https://www.bevepower.com/wp-content/uploads/2025/05/MEGA-6KW-L1PE-ECO.747_adjusted.png"
     ]
   },
   {
@@ -3671,6 +3934,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Biến tần Hybrid Senergy 6kW Eco 2 (SE-6K-ECO II) nâng cấp PV đầu vào tới 12.000Wp, 2 MPPT 20A/20A, sạc/xả 140A, IP66 chống nước, chuyển mạch EPS <10ms.",
     "description": "Inverter Hybrid Senergy 6kW Eco 2 (còn gọi Sennergy SE-6K-ECO II) là phiên bản nâng cấp mạnh mẽ hỗ trợ công suất PV lên đến 12kWp với dòng mỗi MPPT đạt 20A, tương thích hoàn hảo các tấm pin công suất lớn 580W–730W. Máy đạt chuẩn chống bụi nước IP66 cao cấp, chuyển mạch EPS <10ms và hỗ trợ ghép song song tới 9 máy.",
     "image": "https://gwsolar.vn/wp-content/uploads/2025/05/Inverter-Hybrid-Senergy-6K-ECO-II-nhan-12kWp.webp",
+    "images": [
+      "https://gwsolar.vn/wp-content/uploads/2025/05/Inverter-Hybrid-Senergy-6K-ECO-II-nhan-12kWp.webp"
+    ],
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -3737,7 +4003,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid Luxpower SNA PRO 6.5kW bản IP65 thế hệ mới, hỗ trợ PV tới 15kWp (2 MPPT 20A), sạc xả 140A, quá tải 13kW/5s, bảo hành 6 năm.",
     "description": "Luxpower SNA PRO 6.5kW (SNA PRO-EU 6.5K) là dòng biến tần hybrid thế hệ mới trang bị chuẩn IP65 lắp được ngoài trời. Máy cho phép lắp đặt dàn pin lên đến 15kWp (12kW chuyển đổi DC liên tục), 2 kênh MPPT 20A/20A, dòng sạc/xả 140A, chịu xung quá tải lên tới 13.000W trong 5 giây và hỗ trợ ghép song song tối đa 16 máy.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://khanganh.com.vn/wp-content/uploads/2026/06/sna-pro-6-1.jpg",
     "warranty": "Bảo hành chính hãng 6 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -3793,6 +4059,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng (Có CO/CQ)"
       }
+    ],
+    "images": [
+      "https://khanganh.com.vn/wp-content/uploads/2026/06/sna-pro-6-1.jpg"
     ]
   },
   {
@@ -3805,6 +4074,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Tấm pin AE Solar 630Wp 2 mặt kính công nghệ N-Type TOPCon (Meteor Series), hiệu suất 23.34%, bảo hành 15 năm vật lý và 30 năm hiệu suất.",
     "description": "Tấm pin năng lượng mặt trời AE Solar 630W (Model AE CMER-132BDS-630W) đến từ thương hiệu Đức, sử dụng 132 cell N-Type TOPCon Half-cut kết hợp 2 mặt kính cường lực 2.0mm cho hiệu suất đạt 23.34%. Khả năng chống suy hao PID/LID, kháng muối biển, amoniac và phát điện mặt sau thêm 5-25%.",
     "image": "https://prosolar.vn/storage/uploads/2026-06-18/09_46_58_2026.png",
+    "images": [
+      "https://prosolar.vn/storage/uploads/2026-06-18/09_46_58_2026.png"
+    ],
     "warranty": "Bảo hành chính hãng 15 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -3864,6 +4136,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Tấm pin công suất siêu lớn AE Solar 720Wp 2 mặt kính N-Type TOPCon, hiệu suất 23.21%, tối ưu chi phí khung giá đỡ, bảo hành 15/30 năm.",
     "description": "AE Solar 720W (AE CME-132BDS-720W) là dòng tấm pin công suất siêu lớn thuộc Meteor Series dành cho nhà xưởng, trang trại điện mặt trời và dự án C&I. Sử dụng 132 cell N-Type kích thước lớn với kính cường lực kép 2.0mm, giúp giảm đáng kể chi phí nhân công và kết cấu khung giàn trên mỗi kWp.",
     "image": "https://prosolar.vn/storage/uploads/2026-06-18/09_46_58_2026.png",
+    "images": [
+      "https://prosolar.vn/storage/uploads/2026-06-18/09_46_58_2026.png"
+    ],
     "warranty": "Bảo hành chính hãng 15 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -3923,6 +4198,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Tấm pin flagship AE Solar 730Wp 2 mặt kính N-Type TOPCon (CME-132BDS), hiệu suất lên tới 23.53%, bảo hành 15 năm vật lý & 30 năm hiệu suất.",
     "description": "AE Solar 730W (AE CME-132BDS-730W) là mức công suất hàng đầu trong dòng Meteor Series với hiệu suất module lên tới 23.53%. Kết cấu 2 mặt kính cường lực 2.0mm + khung nhôm Anodized 30mm chuẩn IP68, hệ số nhiệt độ tối ưu -0.29%/°C, tối đa hóa sản lượng điện trên cùng diện tích mái.",
     "image": "https://prosolar.vn/storage/uploads/2026-06-18/09_46_58_2026.png",
+    "images": [
+      "https://prosolar.vn/storage/uploads/2026-06-18/09_46_58_2026.png"
+    ],
     "warranty": "Bảo hành chính hãng 15 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -3982,6 +4260,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Tấm pin TCL Solar 625Wp 2 mặt kính (HSM-ND66-GR625) công nghệ N-Type TOPCon hiệu suất 23.1%, bảo hành 15 năm vật lý & 30 năm hiệu suất.",
     "description": "Tấm pin năng lượng mặt trời TCL 625W (Model HSM-ND66-GR625) đến từ tập đoàn công nghệ TCL Solar, sử dụng 132 cell N-Type TOPCon kết hợp thiết kế 2 mặt kính cường lực giúp tăng thêm 5–25% sản lượng từ ánh sáng phản xạ mặt sau. Vận hành bền bỉ trong điều kiện nắng nóng với hệ số nhiệt độ thấp.",
     "image": "https://bizweb.dktcdn.net/thumb/grande/100/506/403/products/tam-pin-tcl-hsm-nd66-gr610-635-hai-mat-kinh.png?v=1774838356540",
+    "images": [
+      "https://bizweb.dktcdn.net/thumb/grande/100/506/403/products/tam-pin-tcl-hsm-nd66-gr610-635-hai-mat-kinh.png?v=1774838356540"
+    ],
     "warranty": "Bảo hành chính hãng 15 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -4040,7 +4321,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Tấm Pin Mặt Trời",
     "shortDesc": "Tấm pin TCL Solar 630Wp 2 mặt kính công nghệ G12R N-Type TOPCon, hiệu suất ~23.3%, kính cường lực kép bền bỉ, bảo hành 15/30 năm.",
     "description": "Tấm pin TCL 630W thế hệ mới ứng dụng cell G12R N-Type TOPCon tiên tiến cùng kết cấu 2 mặt kính cường lực chống ẩm, chống sương muối và amoniac hiệu quả. Đạt hiệu suất ~23.3%, điện áp ổn định 41.40V phù hợp tối ưu chuỗi string cho cả inverter hybrid dân dụng và hòa lưới 3 pha.",
-    "image": "/src/assets/images/product_solar_panel_1795829403681.jpg",
+    "image": "https://cdn.tcenergy.vn/wp-content/uploads/solar-panel/TCL/Tam-Pin-Nang-Luong-Mat-Troi-TCL-630W-2-Mat-Kinh.png",
     "warranty": "Bảo hành chính hãng 15 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -4088,6 +4369,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng (Có CO/CQ)"
       }
+    ],
+    "images": [
+      "https://cdn.tcenergy.vn/wp-content/uploads/solar-panel/TCL/Tam-Pin-Nang-Luong-Mat-Troi-TCL-630W-2-Mat-Kinh.png"
     ]
   },
   {
@@ -4100,6 +4384,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Tấm pin công suất lớn TCL Solar 720Wp 2 mặt kính (HSM-ND66-GK720) wafer 210mm N-Type TOPCon, hiệu suất 23.2%, bảo hành 15/30 năm.",
     "description": "TCL 720W (HSM-ND66-GK720) sử dụng tấm wafer kích thước lớn 210mm (G12-66P) với 132 cell N-Type TOPCon và kính cường lực kép 2 mặt, mang lại công suất 720Wp và hiệu suất 23.2%. Giải pháp tối ưu chi phí đầu tư trên mỗi kWp cho hệ thống thương mại, nhà xưởng và solar farm.",
     "image": "https://bizweb.dktcdn.net/thumb/grande/100/506/403/products/tam-pin-tcl-hsm-nd66-gr610-635-hai-mat-kinh.png?v=1774838356540",
+    "images": [
+      "https://bizweb.dktcdn.net/thumb/grande/100/506/403/products/tam-pin-tcl-hsm-nd66-gr610-635-hai-mat-kinh.png?v=1774838356540"
+    ],
     "warranty": "Bảo hành chính hãng 15 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -4158,7 +4445,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Tấm Pin Mặt Trời",
     "shortDesc": "Tấm pin LONGi Hi-MO 7 615Wp 2 mặt kính công nghệ HPDC N-Type (Tier 1 hàng đầu thế giới), hiệu suất 22.8%, bảo hành hiệu suất 30 năm.",
     "description": "LONGi Hi-MO 7 615W (LR8-66HGD-615M / LR7-72HGD-615M) ứng dụng công nghệ tế bào HPDC N-Type độc quyền của LONGi cùng kết cấu 2 mặt kính cường lực. Sản phẩm nổi tiếng với độ suy hao năm đầu cực thấp (<1%), khả năng vận hành bền bỉ dưới bức xạ nhiệt cao và hiệu suất hấp thụ mặt sau vượt trội.",
-    "image": "/src/assets/images/product_solar_panel_1795829403681.jpg",
+    "image": "https://vietnamsolar.vn/wp-content/uploads/2025/12/Tam-Pin-Nang-Luong-Mat-Troi-Longi-Solar-625Wp-himo-7-2-mat-kinh-1.png",
     "warranty": "Bảo hành chính hãng 15 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -4206,6 +4493,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng (Có CO/CQ)"
       }
+    ],
+    "images": [
+      "https://vietnamsolar.vn/wp-content/uploads/2025/12/Tam-Pin-Nang-Luong-Mat-Troi-Longi-Solar-625Wp-himo-7-2-mat-kinh-1.png"
     ]
   },
   {
@@ -4218,6 +4508,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Tấm pin LONGi Hi-MO 7 620Wp 2 mặt kính công nghệ HPDC N-Type, hiệu suất 23.0%, kính cường lực kép bền bỉ, bảo hành 30 năm hiệu suất.",
     "description": "LONGi Hi-MO 7 620W (LR8-66HGD-620M) là phiên bản hiệu suất cao 23.0% thuộc thế hệ Hi-MO 7 chuyên dụng cho các công trình dân dụng cao cấp và nhà xưởng công nghiệp. Sử dụng công nghệ HPDC kết hợp wafer chuẩn chất lượng cao giúp sản lượng điện ổn định vượt trội qua 30 năm khai thác.",
     "image": "https://solarmienbac.vn/wp-content/uploads/2025/09/1-2025-10-27T141721.617.png",
+    "images": [
+      "https://solarmienbac.vn/wp-content/uploads/2025/09/1-2025-10-27T141721.617.png"
+    ],
     "warranty": "Bảo hành chính hãng 15 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -4277,6 +4570,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Tấm pin LONGi Hi-MO X10 650Wp 1 mặt kính tràn viền (LR7-72HVH-650M), công nghệ HPBC 2.0 không thanh cái mặt trước, hiệu suất 24.1%, chống đọng bụi.",
     "description": "LONGi Hi-MO X10 650W bản 1 mặt kính tràn viền (LR7-72HVH-650M) sử dụng công nghệ HPBC 2.0 trên nền silicon TaiRay siêu tinh khiết, mặt trước hoàn toàn không có đường hàn (0BB) đạt thẩm mỹ đen tuyền sang trọng và hiệu suất lên tới 24.1%. Thiết kế khung tràn viền giúp nước mưa dễ dàng rửa trôi bụi bẩn ở mép dưới tấm pin, đặc biệt hiệu quả cho mái độ dốc thấp.",
     "image": "https://solarmienbac.vn/wp-content/uploads/2025/10/1-2025-10-27T140507.732.png",
+    "images": [
+      "https://solarmienbac.vn/wp-content/uploads/2025/10/1-2025-10-27T140507.732.png"
+    ],
     "warranty": "Bảo hành chính hãng 15 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -4339,7 +4635,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Tấm Pin Mặt Trời",
     "shortDesc": "Tấm pin siêu nhẹ LONGi Hi-MO X10 Light Design 540Wp (LR7-60HVHL-540M) chỉ nặng 16.3kg (~7.2kg/m²), công nghệ HPBC 2.0 hiệu suất 23.9%, bảo hành 15/30 năm.",
     "description": "LONGi Hi-MO X10 Light Design 540W (LR7-60HVHL-540M) được thiết kế chuyên biệt cho mái tôn nhà xưởng kết cấu yếu hoặc mái nhà dân dụng hạn chế tải trọng. Nhờ ứng dụng kính cường lực siêu mỏng kết hợp cell HPBC 2.0, tấm pin chỉ nặng vỏn vẹn 16.3kg (giảm ~40% trọng lượng so với pin thông thường) nhưng vẫn đạt hiệu suất cao 23.9% và tải trọng bền bỉ.",
-    "image": "/src/assets/images/product_solar_panel_1795829403681.jpg",
+    "image": "https://vietnamsolar.vn/wp-content/uploads/2025/12/Tam-Pin-Nang-Luong-Mat-Troi-Longi-Solar-640Wp-himo-x10-1-mat-kinh-1.png",
     "warranty": "Bảo hành chính hãng 15 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -4391,6 +4687,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng (Có CO/CQ)"
       }
+    ],
+    "images": [
+      "https://vietnamsolar.vn/wp-content/uploads/2025/12/Tam-Pin-Nang-Luong-Mat-Troi-Longi-Solar-640Wp-himo-x10-1-mat-kinh-1.png"
     ]
   },
   {
@@ -4402,7 +4701,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Pin lưu trữ áp thấp 51.2V-628Ah dung lượng lớn 32.15kWh, chuẩn IP65 bánh xe đẩy, >8.000-10.000 chu kỳ, Wifi & App, bảo hành 10 năm.",
     "description": "YJC-HES-L-R-32.15KWH sử dụng cell LiFePO4 314Ah (2P16S) cho dung lượng danh định 32.15kWh trên hệ 51.2V. Trang bị BMS dòng xả liên tục 300A (15.36kW), vỏ chống bụi nước IP65 gắn bánh xe di động, kết nối Wifi/App giám sát từ xa và giao tiếp CAN/RS485 tương thích Deye, SolaX, LuxPower, Solis, Growatt.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://mtsolar.vn/assets/images/san-pham-mts/902.webp?v=1792056370",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -4450,6 +4749,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "YJC Power (Chính hãng)"
       }
+    ],
+    "images": [
+      "https://mtsolar.vn/assets/images/san-pham-mts/902.webp?v=1792056370"
     ]
   },
   {
@@ -4461,7 +4763,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Pin lưu trữ áp thấp 51.2V-206Ah (10.5kWh) dáng đứng gọn gàng, chuẩn IP65, DoD 95%, >6.000 chu kỳ, Wifi & App, bảo hành 7 năm.",
     "description": "Pin lưu trữ YJC-HES-L-R-10.24KWH-SE (phiên bản YJC-LV10.5) thiết kế dáng tủ đứng siêu mỏng 350×860×233mm nặng ~75kg có bánh xe tiện lợi. Sử dụng cell LFP 206Ah, độ xả sâu DoD 95%, dòng xả tối đa 150A, chuẩn chống nước bụi IP65 và kết nối Wifi theo dõi qua App.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/YJC-HES-L-R-10.24KWH-SE.png",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -4509,6 +4811,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "YJC Power (Chính hãng)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/YJC-HES-L-R-10.24KWH-SE.png"
     ]
   },
   {
@@ -4520,7 +4825,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Hệ thống tích hợp Inverter Hybrid 6kW và Pin lưu trữ LFP 16kWh (314Ah), chuẩn IP65, >8.000 chu kỳ, Wifi & App, bảo hành 7 năm.",
     "description": "YJC-HES-L-A-6kW/16kWh là hệ lưu trữ All-in-One thế hệ mới kết hợp sẵn Inverter Hybrid 6kW (hỗ trợ tối đa 9.000Wp PV qua 2 kênh MPPT 100~500VDC) và khối pin LFP 51.2V-314Ah (16.07kWh) trong một thân vỏ đồng bộ chuẩn IP65. Rút ngắn tối đa thời gian thi công và dây dẫn DC.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/YJC-HES-L-A-6kW-16kWh-01.jpg",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -4564,6 +4869,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "YJC Power (Chính hãng)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/YJC-HES-L-A-6kW-16kWh-01.jpg",
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/YJC-HES-L-A-6kW-16kWh.jpg"
     ]
   },
   {
@@ -4575,7 +4884,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Hệ pin lưu trữ áp cao 204.8V-314Ah (64.3kWh) gồm 4 module 16kWh xếp tầng, >8.000 chu kỳ, Wifi & App, bảo hành 7 năm.",
     "description": "YJC-HES-H-S-64.3kWh ghép nối 4 module pin LFP 51.2V-314Ah thành khối áp cao 204.8V danh định, giúp giảm dòng dây dẫn và tăng hiệu suất chu trình. Đấu sẵn tủ rack pre-wired, hỗ trợ tương thích Inverter Hybrid áp cao 30-50kW (Deye, Solis, Growatt), giám sát Wifi/App.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/YJC-HES-H-S-64.3kWh-2.jpg",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -4623,6 +4932,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "YJC Power (Chính hãng)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/YJC-HES-H-S-64.3kWh-2.jpg"
     ]
   },
   {
@@ -4634,7 +4946,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Hệ pin lưu trữ áp cao 256V-314Ah (80.3kWh) gồm 5 module 16kWh xếp tầng, >8.000 chu kỳ, Wifi & App, bảo hành 7 năm.",
     "description": "YJC-HES-H-S-80.3kWh ghép nối 5 module LFP 314Ah cho điện áp danh định 256V và tổng dung lượng 80.3kWh. Thiết kế dạng tủ ghép tầng pre-wired giúp rút ngắn thời gian đấu nối tại công trình, vận hành ổn định cùng Inverter áp cao 30-50kW.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/YJC-HES-H-S-64.3kWh-1.jpg",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -4682,6 +4994,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "YJC Power (Chính hãng)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/YJC-HES-H-S-64.3kWh-1.jpg"
     ]
   },
   {
@@ -4693,7 +5008,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Hệ pin lưu trữ áp cao 307.2V-314Ah (96.4kWh) gồm 6 module 16kWh xếp tầng, >8.000 chu kỳ, Wifi & App, bảo hành 7 năm.",
     "description": "YJC-HES-H-S-96.4kWh sử dụng 6 module LFP 314Ah tạo điện áp danh định 307.2V với năng lượng tích trữ 96.4kWh. Tích hợp BMS thông minh cân bằng cell và hỗ trợ chuyển đổi giá điện cao điểm/thấp điểm hiệu quả cho doanh nghiệp.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/YJC-HES-H-S-64.3kWh.jpg",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -4741,6 +5056,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "YJC Power (Chính hãng)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/YJC-HES-H-S-64.3kWh.jpg"
     ]
   },
   {
@@ -4752,7 +5070,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Hệ pin lưu trữ áp cao 358.4V-314Ah (112.53kWh) gồm 7 module 16kWh xếp tầng, >8.000 chu kỳ, Wifi & App, bảo hành 7 năm.",
     "description": "YJC-HES-H-S-112.5kWh cấu thành từ 7 module LFP 314Ah cho mức áp danh định 358.4V và dung lượng lưu trữ 112.53kWh. Đáp ứng tốt các dự án C&I cần dung lượng >100kWh với dòng xả ổn định 157A và tuổi thọ thiết kế 10 năm.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/YJC-HES-H-S-64.3kWh.jpg",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -4800,6 +5118,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "YJC Power (Chính hãng)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/YJC-HES-H-S-64.3kWh.jpg"
     ]
   },
   {
@@ -4811,7 +5132,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Hệ thống pin lưu trữ áp cao C&I 384V-314Ah (120.576kWh) dòng YJC-HES-HV-S-120.5kWh, >8.000 chu kỳ, bảo hành 7 năm.",
     "description": "YJC-HES-HV-S-60120 (YJC-HES-HV-S-120.5kWh) sử dụng cell LFP 314Ah thế hệ mới với điện áp hệ thống 384V (120S) mang lại dung lượng 120.576kWh. Thiết kế dạng tháp module xếp tầng kết hợp hộp điều khiển HV BMS chuyên dụng cho các hệ Hybrid/ESS thương mại.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/YJC-HES-H-S-64.3kWh-1.jpg",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Đặt hàng trước",
     "specs": [
@@ -4851,6 +5172,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "YJC Power (Chính hãng)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/YJC-HES-H-S-64.3kWh-1.jpg"
     ]
   },
   {
@@ -4862,7 +5186,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Hệ thống pin lưu trữ áp cao C&I 460.8V-314Ah (144.7kWh / 129kWh) dòng YJC-HES-HV-S-144.7kWh, >8.000 chu kỳ, bảo hành 7 năm.",
     "description": "YJC-HES-HV-S-70144 (YJC-HES-HV-S-144.7kWh) đạt mức điện áp danh định 460.8V với cell LFP 314Ah dung lượng danh định đến 144.7kWh (cấu hình thực dụng 129kWh C&I). Phù hợp triển khai hệ lưu trữ công nghiệp kết hợp Inverter áp cao công suất 60kW - 100kW.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/YJC-HES-H-S-64.3kWh-2.jpg",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Đặt hàng trước",
     "specs": [
@@ -4902,6 +5226,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "YJC Power (Chính hãng)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/YJC-HES-H-S-64.3kWh-2.jpg"
     ]
   },
   {
@@ -4913,7 +5240,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Tủ lưu trữ All-in-One C&I tích hợp PCS 125kW + Pin 261kWh (832V-314Ah), làm mát dung dịch chênh lệch ≤3°C, >8.000 chu kỳ, BH 5 năm.",
     "description": "YJC-HES-HV-S-80261 (mã hãng YJC-EES-H-A-125kW/261kWh) là tủ lưu trữ năng lượng công nghiệp All-in-One tích hợp sẵn PCS 125kW (tối đa 137.5kW), pin LFP 314Ah (832V - 261kWh), hệ thống làm mát bằng dung dịch giữ chênh lệch nhiệt độ giữa các cell ≤3°C cùng hệ thống chữa cháy 3 cấp Perfluorohexanone.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://image.made-in-china.com/202f0j00ZJKhWQsAcwYF/125kw-PCS-261kwh-Liquid-Cooling-Lithium-Batterie-C-I-Ess-Cabinet.webp",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Đặt hàng trước",
     "specs": [
@@ -4961,6 +5288,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "YJC Power (Chính hãng)"
       }
+    ],
+    "images": [
+      "https://image.made-in-china.com/202f0j00ZJKhWQsAcwYF/125kw-PCS-261kwh-Liquid-Cooling-Lithium-Batterie-C-I-Ess-Cabinet.webp"
     ]
   },
   {
@@ -4972,7 +5302,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid 1 pha áp thấp 48V/51.2V công suất 6kW, 2 MPPT hỗ trợ PV tối đa 12kWp (200%), chuyển mạch dự phòng < 4ms, tích hợp DC Switch & Wi-Fi.",
     "description": "Sungrow MG6RL là dòng biến tần lưu trữ Hybrid 1 pha áp thấp (LV 40V–60V) thế hệ mới của Sungrow, thiết kế tối ưu cho hộ gia đình và biệt thự sử dụng pin Lithium 48V/51.2V. Thiết bị sở hữu 2 MPPT độc lập với dòng vào lên tới 20A/chuỗi tương thích tấm pin công suất lớn, khả năng vượt công suất PV lên tới 200% (12kWp), chuyển mạch Backup siêu nhanh dưới 4ms cùng màn hình LCD 4.3 inch trực quan, chuẩn chống bụi nước IP65 và bảo hành chính hãng 10 năm.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://khanganh.com.vn/wp-content/uploads/2026/08/INVERTER-SUNGROW-6KW-MG6RL-1.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -5032,6 +5362,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng Sungrow (Tier 1)"
       }
+    ],
+    "images": [
+      "https://khanganh.com.vn/wp-content/uploads/2026/08/INVERTER-SUNGROW-6KW-MG6RL-1.png",
+      "https://japangreenpower.com.vn/wp-content/uploads/2026/01/85-1.png"
     ]
   },
   {
@@ -5043,7 +5377,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid 1 pha áp thấp 48V/51.2V công suất 8kW, 3 MPPT hỗ trợ PV tối đa 16kWp (200%), Backup tối đa 8.5kW, tích hợp DC Switch & Wi-Fi.",
     "description": "Sungrow MG8RL là biến tần Hybrid 1 pha áp thấp công suất 8kW với 3 MPPT độc lập, cho phép lắp đặt tấm pin trên nhiều hướng mái phức tạp với công suất PV đầu vào lên đến 16kWp (200%). Máy hỗ trợ dòng sạc/xả lớn với pin Lithium 48V/51.2V, ngõ ra AC tối đa 8.8kW và cổng Backup tối đa 8.5kW chuyển mạch dưới 4ms, tích hợp cổng Smart Load / máy phát điện cùng bảo hành chính hãng 10 năm.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://khanganh.com.vn/wp-content/uploads/2026/08/INVERTER-SUNGROW-8KW-MG8RL-1.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -5103,6 +5437,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng Sungrow (Tier 1)"
       }
+    ],
+    "images": [
+      "https://khanganh.com.vn/wp-content/uploads/2026/08/INVERTER-SUNGROW-8KW-MG8RL-1.png",
+      "https://japangreenpower.com.vn/wp-content/uploads/2026/01/85-2.png"
     ]
   },
   {
@@ -5114,7 +5452,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid 1 pha áp thấp 48V/51.2V công suất 10kW, 3 MPPT hỗ trợ PV tối đa 20kWp (200%), Backup 10kW, tích hợp DC Switch & Wi-Fi.",
     "description": "Sungrow MG10RL là giải pháp biến tần lưu trữ Hybrid 1 pha áp thấp công suất lớn 10kW dành cho biệt thự, nhà vườn hoặc cơ sở kinh doanh sử dụng lưới điện 1 pha. Với 3 MPPT chịu dòng 20A/chuỗi, tổng PV đầu vào hỗ trợ tối đa 20kWp (200%), công suất phát AC tối đa 10.5kW và Backup lên tới 10kW chuyển mạch < 4ms, MG10RL đảm bảo vận hành êm ái mọi tải nặng ngay cả khi mất điện lưới.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://khanganh.com.vn/wp-content/uploads/2026/08/INVERTER-SUNGROW-10KW-MG10RL-1.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -5174,6 +5512,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng Sungrow (Tier 1)"
       }
+    ],
+    "images": [
+      "https://khanganh.com.vn/wp-content/uploads/2026/08/INVERTER-SUNGROW-10KW-MG10RL-1.png",
+      "https://japangreenpower.com.vn/wp-content/uploads/2026/01/85-3.png"
     ]
   },
   {
@@ -5185,7 +5527,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid 1 pha áp thấp công suất cực đại 12kW, 3 MPPT hỗ trợ PV 24kWp (200%), AC max 12.5kW, Backup 12kW, sạc/xả pin tới 240A.",
     "description": "Sungrow MG12RL là model công suất đầu bảng 12kW thuộc dòng Hybrid 1 pha áp thấp MG-RL của Sungrow. Sở hữu 3 MPPT hỗ trợ công suất PV tối đa tới 24kWp (200%), công suất AC tối đa 12.5kW (54.5A), Backup 12kW với khả năng sạc/xả pin áp thấp lên tới 240A và công tắc bypass 63A tích hợp, MG12RL mang lại sức mạnh vượt trội cho các công trình 1 pha đòi hỏi công suất dự phòng và lưu trữ cực đại.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://khanganh.com.vn/wp-content/uploads/2026/08/INVERTER-SUNGROW-12KW-MG12RL-1.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -5245,6 +5587,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng Sungrow (Tier 1)"
       }
+    ],
+    "images": [
+      "https://khanganh.com.vn/wp-content/uploads/2026/08/INVERTER-SUNGROW-12KW-MG12RL-1.png",
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/SUNGROW-1-1.png"
     ]
   },
   {
@@ -5292,6 +5638,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Hãng Leader"
       }
+    ],
+    "image": "https://vietnamsolar.vn/wp-content/uploads/2023/08/Day-Cap-Dien-Solar-4mm2-1500VDC-Do-Den-.png",
+    "images": [
+      "https://vietnamsolar.vn/wp-content/uploads/2023/08/Day-Cap-Dien-Solar-4mm2-1500VDC-Do-Den-.png"
     ]
   },
   {
@@ -5335,6 +5685,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Hãng Leader"
       }
+    ],
+    "image": "https://vietnamsolar.vn/wp-content/uploads/2023/08/Day-Cap-Dien-Solar-4mm2-1500VDC-Do-Den-.png",
+    "images": [
+      "https://vietnamsolar.vn/wp-content/uploads/2023/08/Day-Cap-Dien-Solar-4mm2-1500VDC-Do-Den-.png"
     ]
   },
   {
@@ -5378,6 +5732,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Hãng Leader"
       }
+    ],
+    "image": "https://vietnamsolar.vn/wp-content/uploads/2023/08/Day-Cap-Dien-Solar-4mm2-1500VDC-Do-Den-.png",
+    "images": [
+      "https://vietnamsolar.vn/wp-content/uploads/2023/08/Day-Cap-Dien-Solar-4mm2-1500VDC-Do-Den-.png"
     ]
   },
   {
@@ -5421,6 +5779,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Hãng Leader"
       }
+    ],
+    "image": "https://vietnamsolar.vn/wp-content/uploads/2023/08/Jack-MC-4-Dien-Ap-1500VDC-SY-MC4-15.png",
+    "images": [
+      "https://vietnamsolar.vn/wp-content/uploads/2023/08/Jack-MC-4-Dien-Ap-1500VDC-SY-MC4-15.png"
     ]
   },
   {
@@ -5464,6 +5826,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Hãng Leader"
       }
+    ],
+    "image": "https://vietnamsolar.vn/wp-content/uploads/2023/08/Day-Cap-Dien-Solar-4mm2-1500VDC-Do-Den-.png",
+    "images": [
+      "https://vietnamsolar.vn/wp-content/uploads/2023/08/Day-Cap-Dien-Solar-4mm2-1500VDC-Do-Den-.png"
     ]
   },
   {
@@ -5507,6 +5873,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Hãng Leader"
       }
+    ],
+    "image": "https://vietnamsolar.vn/wp-content/uploads/2023/08/Day-Cap-Dien-Solar-4mm2-1500VDC-Do-Den-.png",
+    "images": [
+      "https://vietnamsolar.vn/wp-content/uploads/2023/08/Day-Cap-Dien-Solar-4mm2-1500VDC-Do-Den-.png"
     ]
   },
   {
@@ -5550,6 +5920,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Hãng Leader"
       }
+    ],
+    "image": "https://vietnamsolar.vn/wp-content/uploads/2023/08/Day-Cap-Dien-Solar-4mm2-1500VDC-Do-Den-.png",
+    "images": [
+      "https://vietnamsolar.vn/wp-content/uploads/2023/08/Day-Cap-Dien-Solar-4mm2-1500VDC-Do-Den-.png"
     ]
   },
   {
@@ -5593,6 +5967,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Hãng Leader"
       }
+    ],
+    "image": "https://vietnamsolar.vn/wp-content/uploads/2023/08/Day-Cap-Dien-Solar-4mm2-1500VDC-Do-Den-.png",
+    "images": [
+      "https://vietnamsolar.vn/wp-content/uploads/2023/08/Day-Cap-Dien-Solar-4mm2-1500VDC-Do-Den-.png"
     ]
   },
   {
@@ -5636,6 +6014,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Hàng Nhập Khẩu"
       }
+    ],
+    "image": "https://www.sieuthivienthong.com/imgs/artnew/38768/p_38768_rs-485-24awg-2-pair-altek-kabel.jpg",
+    "images": [
+      "https://www.sieuthivienthong.com/imgs/artnew/38768/p_38768_rs-485-24awg-2-pair-altek-kabel.jpg"
     ]
   },
   {
@@ -5648,6 +6030,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Bộ kẹp giữa (Mid Clamp) mẫu lõm đã lắp sẵn bulông inox, long đền và con chạy.",
     "description": "Kẹp giữa tấm pin năng lượng mặt trời dạng lõm bằng hợp kim nhôm Anode 6005-T5 chống ăn mòn, đi kèm đầy đủ bulông lục giác inox 304, long đền vênh và con chạy cài rail lắp sẵn tiện lợi.",
     "image": "https://khanganh.com.vn/wp-content/uploads/2023/02/kep-giua-tam-pin-mat-troi-khanganh.com_.vn_.png",
+    "images": [
+      "https://khanganh.com.vn/wp-content/uploads/2023/02/kep-giua-tam-pin-mat-troi-khanganh.com_.vn_.png"
+    ],
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -5687,6 +6072,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Kẹp giữa chữ T bản đặc dày dặn kèm sẵn bulông, long đền & con chạy nhập khẩu.",
     "description": "Bộ kẹp giữa tấm pin mặt trời mẫu đặc chữ T gia công dày chắc chắn, lực ép đều lên khung nhôm tấm pin, lắp sẵn bulông inox 304, long đền và con chạy chuẩn rail nhôm.",
     "image": "https://pvshine.com/wp-content/uploads/2020/05/kep-giua.jpg",
+    "images": [
+      "https://pvshine.com/wp-content/uploads/2020/05/kep-giua.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -5753,6 +6141,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Hàng Nhập Khẩu"
       }
+    ],
+    "image": "https://www.dhcsolar.com/wp-content/uploads/2020/07/kep-bien-tam-pin-nang-luong-mat-troi-e1596187546867.jpg",
+    "images": [
+      "https://www.dhcsolar.com/wp-content/uploads/2020/07/kep-bien-tam-pin-nang-luong-mat-troi-e1596187546867.jpg"
     ]
   },
   {
@@ -5792,6 +6184,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Hàng Nhập Khẩu"
       }
+    ],
+    "image": "https://cdn.tcenergy.vn/wp-content/uploads/accessories/rail4200/thanh-rail-nhom-lap-pin-mat-troi-4200mm-26x50-1.png",
+    "images": [
+      "https://cdn.tcenergy.vn/wp-content/uploads/accessories/rail4200/thanh-rail-nhom-lap-pin-mat-troi-4200mm-26x50-1.png"
     ]
   },
   {
@@ -5804,6 +6200,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Bộ chân L nhôm 80x40 gắn mái tôn kèm đầy đủ bulông, long đền và con chạy sẵn sàng lắp.",
     "description": "Chân L kích thước tiêu chuẩn 80x40mm bằng nhôm AL6005-T5 Anode hóa có gân chống trượt, đã vào sẵn bulông inox + long đền + con chạy giúp bắt nhanh thanh rail lên sóng tôn.",
     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX_TDOZzDQ8JWZ4Ytg8HPjAeb4KDX39jkGAiXZTCXRFLbZ_K3HZC_pQrw&s=10",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX_TDOZzDQ8JWZ4Ytg8HPjAeb4KDX39jkGAiXZTCXRFLbZ_K3HZC_pQrw&s=10"
+    ],
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -5843,6 +6242,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Chân L bản cao 125x40mm giúp nâng khoảng hở thông gió dưới pin cho mái tôn nóng hoặc sóng cao.",
     "description": "Bộ chân L kích thước lớn 125x40mm dành cho các công trình cần nâng cao khoảng hở giải nhiệt tấm pin hoặc vượt sóng tôn cao, đi kèm sẵn bulông inox + long đền + con chạy.",
     "image": "https://quangdien.com.vn/wp-content/uploads/2021/11/Chan-L-co-dinh-vao-mai-ton-01.jpg",
+    "images": [
+      "https://quangdien.com.vn/wp-content/uploads/2021/11/Chan-L-co-dinh-vao-mai-ton-01.jpg",
+      "https://bizweb.dktcdn.net/thumb/grande/100/341/995/products/chan-ga-l-001-167d9bc7-b8ab-44d3-a0d7-f24519e8bd06-1aa67bac-24eb-4787-a115-4e6ffa183608-384716d6-7282-4b73-a234-74ce466accfc.jpg?v=1613922245023"
+    ],
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -5881,6 +6284,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Vật tư Solar",
     "shortDesc": "Bộ chân L 80x40 kèm sẵn bulông, con chạy và vít bắn gỗ chuyên dụng dài 15cm cho mái ngói.",
     "description": "Combo phụ kiện lắp mái ngói xà gồ gỗ gồm chân L 80x40 đã vào ốc + con chạy đi kèm vít bắn gỗ ren thô dài 15cm kèm ron EPDM chống dột hiệu quả.",
+    "image": "https://scontent.fsgn8-3.fna.fbcdn.net/v/t39.30808-6/893187485_1662792532014833_9086531942709166350_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=s1536x2048&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeF0P-Ymxgo2lkkIF4PtBFsFuNGHpiw5SrS40YemLDlKtNJpSdVHHDivaOYzQiWlDZ6nMhI-hYiEAeMOFoPWr0EZ&_nc_ohc=N9JY0hTxy3cQ7kNvwFB1ySB&_nc_oc=AdoybqAF75Q5NId79zvtklJFd1SVjD2rbSM7XvXz6vswYy5mzKT6iMG5nhA5vsi5vLg&_nc_zt=23&_nc_ht=scontent.fsgn8-3.fna&_nc_gid=MPVgmDTCinulwq3Iar5iNw&_nc_ss=7b2a8&oh=00_AQQK-4g3yNTHG3hNixAHtQGHDy7oCqmwtoHclbOfipXQZA&oe=6B01E524",
+    "images": [
+      "https://scontent.fsgn8-3.fna.fbcdn.net/v/t39.30808-6/893187485_1662792532014833_9086531942709166350_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=s1536x2048&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeF0P-Ymxgo2lkkIF4PtBFsFuNGHpiw5SrS40YemLDlKtNJpSdVHHDivaOYzQiWlDZ6nMhI-hYiEAeMOFoPWr0EZ&_nc_ohc=N9JY0hTxy3cQ7kNvwFB1ySB&_nc_oc=AdoybqAF75Q5NId79zvtklJFd1SVjD2rbSM7XvXz6vswYy5mzKT6iMG5nhA5vsi5vLg&_nc_zt=23&_nc_ht=scontent.fsgn8-3.fna&_nc_gid=MPVgmDTCinulwq3Iar5iNw&_nc_ss=7b2a8&oh=00_AQQK-4g3yNTHG3hNixAHtQGHDy7oCqmwtoHclbOfipXQZA&oe=6B01E524"
+    ],
     "customIllustration": "mounting-rail",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
@@ -5921,6 +6328,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Bộ kẹp giữa bắt trực tiếp tấm pin lên thanh xà gồ thép hộp 30x60 không cần rail nhôm.",
     "description": "Giải pháp tiết kiệm chi phí không dùng rail nhôm: kẹp giữa thiết kế kẹp thẳng vào hộp thép xà gồ 30x60, kèm bulông inox giữ chắc khoảng giữa hai tấm pin.",
     "image": "https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mett3yz56g3o70",
+    "images": [
+      "https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mett3yz56g3o70"
+    ],
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -5960,6 +6370,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Bộ kẹp biên khóa mép ngoài tấm pin bắt trực tiếp lên xà gồ hộp 30x60.",
     "description": "Kẹp biên dùng đồng bộ với hệ xà gồ thép hộp 30x60, giữ cố định đầu ngoài hàng tấm pin chắc chắn mà không cần thanh rail trung gian.",
     "image": "https://solardh.com.vn/upload/filemanager/files/kep-xa-go-cum-u-kep-bien%20(6).jpg",
+    "images": [
+      "https://solardh.com.vn/upload/filemanager/files/kep-xa-go-cum-u-kep-bien%20(6).jpg"
+    ],
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -5999,6 +6412,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Bộ kẹp giữa bắt trực tiếp tấm pin lên xà gồ thép hộp 40x80 chịu lực lớn.",
     "description": "Bộ kẹp giữa chuyên dùng cho hệ xà gồ khung thép hộp 40x80 thường gặp ở giàn pergola, bãi xe, mái nhà xưởng dùng hộp 40x80 không cần rail.",
     "image": "https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mett3yz56g3o70",
+    "images": [
+      "https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mett3yz56g3o70"
+    ],
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -6038,6 +6454,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Bộ kẹp biên cố định mép cuối tấm pin trực tiếp lên xà gồ thép hộp 40x80.",
     "description": "Kẹp biên đồng bộ xà gồ 40x80 hoàn thiện điểm chốt cuối mỗi dãy pin trên kết cấu khung thép hộp 40x80.",
     "image": "https://solardh.com.vn/upload/filemanager/files/kep-xa-go-cum-u-kep-bien%20(6).jpg",
+    "images": [
+      "https://solardh.com.vn/upload/filemanager/files/kep-xa-go-cum-u-kep-bien%20(6).jpg"
+    ],
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -6077,6 +6496,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Cùm kẹp U30x60 ôm xà gồ hộp 30x60 đã vào sẵn bulông và tán ốc lắp nhanh.",
     "description": "Kẹp chữ U kích thước 30x60mm kèm đầy đủ đai ốc, tán khóa giúp kẹp chặt bát hoặc rail lên xà gồ hộp 30x60 mà không cần khoan thủng thép hộp.",
     "image": "https://prosolar.vn/storage/uploads/2026-07-28/14_24_19%2029_2026.png",
+    "images": [
+      "https://prosolar.vn/storage/uploads/2026-07-28/14_24_19%2029_2026.png"
+    ],
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -6116,6 +6538,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Cùm kẹp U40x80 ôm xà gồ hộp 40x80 đã vào sẵn bulông và đai ốc.",
     "description": "Bộ cùm U40x80 bằng thép mạ chống rỉ / inox đi kèm sẵn ốc vít để bắt liên kết thanh rail hoặc phụ kiện vào xà gồ 40x80.",
     "image": "https://prosolar.vn/storage/uploads/2026-07-28/14_24_19%2029_2026.png",
+    "images": [
+      "https://prosolar.vn/storage/uploads/2026-07-28/14_24_19%2029_2026.png"
+    ],
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -6155,6 +6580,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Thanh nối rail nhôm đặc dài 20cm cầm nặng tay chắc chắn, kèm sẵn 2 bulông định vị.",
     "description": "Phụ kiện nối dài hai thanh rail nhôm 4.2m chuẩn xác, phôi nhôm đặc đúc dày 20cm cầm cực đầm tay giúp mối nối thẳng hàng và chịu lực ngang như thanh liền, đã lắp sẵn ốc.",
     "image": "https://cdn.tcenergy.vn/wp-content/uploads/accessories/Thietbidien/noi-rail-20cm-nhom-kem-oc-phu-kien-day-du.jpg",
+    "images": [
+      "https://cdn.tcenergy.vn/wp-content/uploads/accessories/Thietbidien/noi-rail-20cm-nhom-kem-oc-phu-kien-day-du.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 12 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -6194,6 +6622,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Kẹp tiếp địa rail nhôm và khung pin bằng inox/nhôm đã vào sẵn ốc kẹp dây đồng tiếp địa.",
     "description": "Bộ kẹp tiếp địa dùng bắt vào rãnh thanh rail nhôm để thu dây đồng tiếp địa 4mm–6mm toàn hệ thống giàn pin xuống cọc tiếp địa, đã lắp sẵn toàn bộ ốc inox 304.",
     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAX3OHehQU9G5yHS5XNkkMLeirmPaQ04MCuWjVGY1MAf-aX6JgcEF3om0O&s=10",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAX3OHehQU9G5yHS5XNkkMLeirmPaQ04MCuWjVGY1MAf-aX6JgcEF3om0O&s=10"
+    ],
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -6233,6 +6664,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Thanh Mini Rail chữ U dài 20cm bản trần (không kèm vít bắn tôn và đệm cao su).",
     "description": "Thanh nhôm Mini Rail U dài 20cm gắn trực tiếp trên sóng tôn dương thay thế thanh rail dài giúp tối ưu chi phí cho mái tôn phẳng đẹp, tùy chọn tự phối ốc và keo theo nhu cầu thợ.",
     "image": "https://vietsunsolar.com/data/uploads/2025/140820250934-1755138844-2-thanh-mini-rail-u45-20cm.jpg",
+    "images": [
+      "https://vietsunsolar.com/data/uploads/2025/140820250934-1755138844-2-thanh-mini-rail-u45-20cm.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -6272,6 +6706,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Bộ Mini Rail U 20cm trọn bộ gồm lớp đệm cao su EPDM dán sẵn đáy và vít bắn tôn chống dột.",
     "description": "Bộ Mini Rail U dài 20cm sẵn sàng thi công gồm thanh nhôm định hình Anode, lớp đệm cao su EPDM chống thấm nước dưới đáy và bộ 4 vít bắn tôn có long đền cao su.",
     "image": "https://vietsunsolar.com/data/uploads/2025/140820250934-1755138844-2-thanh-mini-rail-u45-20cm.jpg",
+    "images": [
+      "https://vietsunsolar.com/data/uploads/2025/140820250934-1755138844-2-thanh-mini-rail-u45-20cm.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -6311,6 +6748,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Bát Z thép phủ hợp kim ZAM không rỉ dài 200mm độ bền vượt trội bảo hành 15 năm.",
     "description": "Bát đỡ chữ Z chiều dài 200mm chế tạo từ thép hợp kim ZAM (Kẽm-Nhôm-Magie) có khả năng tự phục hồi lớp bảo vệ vết cắt, chống ăn mòn gấp 10 lần thép mạ kẽm thường, bảo hành 15 năm.",
     "image": "https://halesenergy.vn/watermark/product/566x540x1/upload/product/bat-z-8-scaled-1493.jpg",
+    "images": [
+      "https://halesenergy.vn/watermark/product/566x540x1/upload/product/bat-z-8-scaled-1493.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 15 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -6354,6 +6794,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Bát chữ Z thép mạ kẽm bản dài 300mm tăng khoảng hở nâng nghiêng hoặc vượt xà gồ cao.",
     "description": "Bát Z chiều dài 300mm bằng thép mạ kẽm dày chắc chắn, phù hợp kê nâng cao hệ khung pin, vượt chướng ngại vật trên mái hoặc cân độ dốc.",
     "image": "https://daigiaphat.com.vn/upload/files/sanpham/bat-z-100x200.jpg",
+    "images": [
+      "https://daigiaphat.com.vn/upload/files/sanpham/bat-z-100x200.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -6393,6 +6836,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Bát kẹp xà gồ kích thước 100x30mm thép dày 1.2mm cứng cáp bắt giữ liên kết mái.",
     "description": "Bát xà gồ thép kích thước chuẩn 100x30mm độ dày 1.2 ly dập chính xác các lỗ chờ bắt bulông, giúp liên kết thanh đỡ và xà gồ nhanh gọn.",
     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQylDqxAA0wjX0v__gX_l-IcIYmu4NmddOEOu5aaOAY_58n2FBUrXhklKM&s=10",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQylDqxAA0wjX0v__gX_l-IcIYmu4NmddOEOu5aaOAY_58n2FBUrXhklKM&s=10"
+    ],
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -6432,6 +6878,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Lá tiếp địa Inox 304 có răng cưa xuyên lớp Anode kết nối đồng bộ khung pin xuống rail.",
     "description": "Lá tiếp địa (Grounding Clip) bằng Inox 304 dập răng nhọn giúp xuyên thấu lớp sơn Anode cách điện của khung nhôm tấm pin khi siết kẹp giữa, liên thông toàn bộ dãy pin về thanh rail và kẹp tiếp địa.",
     "image": "https://cdn.tcenergy.vn/wp-content/uploads/accessories/Thietbidien/la-tiep-dia-tam-pin-2.jpg",
+    "images": [
+      "https://cdn.tcenergy.vn/wp-content/uploads/accessories/Thietbidien/la-tiep-dia-tam-pin-2.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -6471,6 +6920,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Kẹp thoát nước cạnh dưới tấm pin chống đọng nước bẩn & bùn đất gây suy giảm hiệu suất.",
     "description": "Kẹp dẫn thoát nước đọng gắn trực tiếp vào cạnh dưới khung tấm pin (khung 30mm / 35mm), dẫn dòng nước mưa & sương đọng chảy hết ra khỏi mép dưới, ngăn ngừa đóng rêu bụi làm che bóng pin (hotspot).",
     "image": "https://lapdienmattroi.com/wp-content/uploads/2024/07/Kep-thoat-nuoc-pin-mat-troi-800x800.jpg",
+    "images": [
+      "https://lapdienmattroi.com/wp-content/uploads/2024/07/Kep-thoat-nuoc-pin-mat-troi-800x800.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -6510,6 +6962,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Bộ kẹp sóng tôn Cliplock không khoan tôn kèm sẵn bulông & con chạy cài rail.",
     "description": "Bộ kẹp sóng Cliplock (Klip-Lok 406 / 700) kẹp ôm chặt sóng tôn không cần khoan đục bề mặt tôn, chống dột tuyệt đối 100%, phù hợp mái tôn nhà xưởng hiện đại.",
     "image": "https://cdn.tcenergy.vn/wp-content/uploads/accessories/Thietbidien/kep-song-ton-cliplock2.png",
+    "images": [
+      "https://cdn.tcenergy.vn/wp-content/uploads/accessories/Thietbidien/kep-song-ton-cliplock2.png"
+    ],
     "warranty": "Bảo hành chính hãng 12 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -6549,6 +7004,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Kẹp Kliplok mái tôn hợp kim nhôm phay CNC chính xác ôm khít sóng tôn.",
     "description": "Chân kẹp Kliplok chuyên dụng mái tôn công nghiệp không bắn vít, lực siết bám cực chắc chắn giúp lắp đặt trực tiếp rail hoặc tấm pin an toàn trước gió bão.",
     "image": "https://cdn.tcenergy.vn/wp-content/uploads/accessories/Thietbidien/kep-song-ton-cliplock2.png",
+    "images": [
+      "https://cdn.tcenergy.vn/wp-content/uploads/accessories/Thietbidien/kep-song-ton-cliplock2.png"
+    ],
     "warranty": "Bảo hành chính hãng 12 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -6588,6 +7046,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Kẹp sóng tôn Seamlock / Standing Seam giữ rail không khoan tôn kèm bulông Inox 304.",
     "description": "Kẹp sóng Seamlock chuyên dùng cho mái tôn mí đứng (Standing Seam) ở khu công nghiệp, nhà thép tiền chế cao cấp. Cơ chế kẹp ma sát 2 má nhôm dày ép chặt gờ tôn không gây rách mí hay rò nước.",
     "image": "https://cdn.tcenergy.vn/wp-content/uploads/accessories/Thietbidien/kep-song-ton-cliplock2.png",
+    "images": [
+      "https://cdn.tcenergy.vn/wp-content/uploads/accessories/Thietbidien/kep-song-ton-cliplock2.png"
+    ],
     "warranty": "Bảo hành chính hãng 12 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -6627,6 +7088,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Bát móc chữ L/J Inox 304 nguyên khối luồn dưới ngói không cắt phá ngói lợp.",
     "description": "Chân móc mái ngói làm bằng thép không rỉ Inox 304 nhập khẩu, thiết kế dẹt luồn êm dưới khe ngói bắt thẳng vào xà gồ, hạn chế tối đa việc cắt gọt ngói và chống thấm lâu dài 25 năm.",
     "image": "https://khanganh.com.vn/wp-content/uploads/2023/02/image7-400x377-1.jpeg",
+    "images": [
+      "https://khanganh.com.vn/wp-content/uploads/2023/02/image7-400x377-1.jpeg"
+    ],
     "warranty": "Bảo hành chính hãng 15 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -6666,6 +7130,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Chân L móc mái ngói thép dày mạ kẽm nhúng nóng chịu lực nặng, giá kinh tế.",
     "description": "Bộ móc đỡ rail cho mái ngói thép cường lực mạ kẽm nhúng nóng chống gỉ, kèm sẵn lỗ điều chỉnh độ cao và phụ kiện bắt rail đồng bộ.",
     "image": "https://khanganh.com.vn/wp-content/uploads/2023/02/image7-400x377-1.jpeg",
+    "images": [
+      "https://khanganh.com.vn/wp-content/uploads/2023/02/image7-400x377-1.jpeg"
+    ],
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -6732,6 +7199,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Hãng Leader"
       }
+    ],
+    "image": "https://vietnamsolar.vn/wp-content/uploads/2023/08/Bo-Dung-Cu-Dau-Noi-Cap-Dien-Solar-Loai-TS002.png",
+    "images": [
+      "https://vietnamsolar.vn/wp-content/uploads/2023/08/Bo-Dung-Cu-Dau-Noi-Cap-Dien-Solar-Loai-TS002.png"
     ]
   },
   {
@@ -6744,6 +7215,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Miếng đệm cao su EPDM chịu UV chèn dưới chân L và Mini Rail chống dột mái tôn.",
     "description": "Đệm cao su EPDM chuyên dụng ngoài trời không bị chai cứng hay nứt nẻ dưới nắng nóng, lót dưới chân L hoặc đáy Mini Rail để bịt kín hoàn toàn lỗ vít trên tôn.",
     "image": "https://cdn.tcenergy.vn/wp-content/uploads/accessories/demcaosu/dem-cao-su-2.jpg",
+    "images": [
+      "https://cdn.tcenergy.vn/wp-content/uploads/accessories/demcaosu/dem-cao-su-2.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -6783,6 +7257,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Vít bắn tôn tự khoan dài 7.5cm mũi khoan sắc kèm long đền EPDM chống thấm.",
     "description": "Ốc bắn tôn chuyên dụng dài 7.5cm (75mm) có thể xuyên qua sóng tôn dương và xà gồ thép dày, đi kèm vòng đệm cao su EPDM chống dột hiệu quả.",
     "image": "https://fdc-vn.com/wp-content/uploads/sh-class-roofing12-14-110-1-600x-1.webp",
+    "images": [
+      "https://fdc-vn.com/wp-content/uploads/sh-class-roofing12-14-110-1-600x-1.webp"
+    ],
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -6822,6 +7299,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Dây cáp đồng nối đất sọc vàng xanh chính hãng Cadivi đa dạng tiết diện 4mm², 6mm², 16mm².",
     "description": "Dây cáp tiếp địa bọc PVC sọc vàng xanh tiêu chuẩn an toàn điện Việt Nam của thương hiệu Cadivi, lõi đồng 99.99% dẫn truyền dòng sét và dòng rò xuống hệ thống tiếp địa cực nhanh.",
     "image": "https://img.vietmro.com/wp-content/uploads/product/c14/bl038900-day-cap-tiep-dia-cv-16mm2-0-6-1kv-te-cadivi-430x430.webp",
+    "images": [
+      "https://img.vietmro.com/wp-content/uploads/product/c14/bl038900-day-cap-tiep-dia-cv-16mm2-0-6-1kv-te-cadivi-430x430.webp"
+    ],
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -6888,6 +7368,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Việt Nam (Cadivi Chính Hãng)"
       }
+    ],
+    "image": "https://codienhaiau.com/wp-content/uploads/2021/10/Cap-dien-Cadivi-CVV-4.jpg",
+    "images": [
+      "https://codienhaiau.com/wp-content/uploads/2021/10/Cap-dien-Cadivi-CVV-4.jpg"
     ]
   },
   {
@@ -6900,6 +7384,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Cọc tiếp địa dài 2.5m kèm sẵn cóc/nhẫn kẹp đồng siết dây nối đất chắc chắn.",
     "description": "Bộ cọc tiếp địa dài 2.5m mạ đồng chống ăn mòn trong lòng đất đi kèm nhẫn kẹp dây đồng nguyên khối giúp bắt chặt dây tiếp địa Cadivi đạt điện trở đất < 4 Ohm.",
     "image": "https://banhay.com/image/coc-tiep-dia-ma-dong-d20-1393.gif",
+    "images": [
+      "https://banhay.com/image/coc-tiep-dia-ma-dong-d20-1393.gif"
+    ],
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -6939,6 +7426,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Máng/nẹp vuông nhựa PVC trắng Tiến Phát 50x100mm dài 2m chống cháy đi dây gọn gàng.",
     "description": "Nẹp/máng vuông nhựa PVC nguyên sinh hãng Tiến Phát tiết diện lớn 50x100mm dài 2m có nắp gài khít, đi gọn toàn bộ dây cáp DC, cáp AC và dây tín hiệu từ mái xuống tủ điện thẩm mỹ.",
     "image": "https://npower.com.vn/cdn/shop/files/NEPVUONG_TIENPHAT.jpg?v=1789694869&width=800",
+    "images": [
+      "https://npower.com.vn/cdn/shop/files/NEPVUONG_TIENPHAT.jpg?v=1789694869&width=800"
+    ],
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -7009,6 +7499,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Lắp ráp hoàn thiện AN VUI SOLAR"
       }
+    ],
+    "image": "https://inverterdeye.vn/wp-content/uploads/2025/10/tu-dien-hybrid-20kw-3-pha-nang-luong-mat-troi-2.jpg",
+    "images": [
+      "https://inverterdeye.vn/wp-content/uploads/2025/10/tu-dien-hybrid-20kw-3-pha-nang-luong-mat-troi-2.jpg"
     ]
   },
   {
@@ -7052,6 +7546,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Lắp ráp hoàn thiện AN VUI SOLAR"
       }
+    ],
+    "image": "https://inverterdeye.vn/wp-content/uploads/2025/10/tu-dien-hybrid-20kw-3-pha-nang-luong-mat-troi-2.jpg",
+    "images": [
+      "https://inverterdeye.vn/wp-content/uploads/2025/10/tu-dien-hybrid-20kw-3-pha-nang-luong-mat-troi-2.jpg"
     ]
   },
   {
@@ -7095,6 +7593,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Lắp ráp hoàn thiện AN VUI SOLAR"
       }
+    ],
+    "image": "https://inverterdeye.vn/wp-content/uploads/2025/10/tu-dien-hybrid-20kw-3-pha-nang-luong-mat-troi-2.jpg",
+    "images": [
+      "https://inverterdeye.vn/wp-content/uploads/2025/10/tu-dien-hybrid-20kw-3-pha-nang-luong-mat-troi-2.jpg"
     ]
   },
   {
@@ -7107,6 +7609,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "ATS chuyển nguồn tự động 4 pha (4P) dòng định mức 250A thương hiệu KINEE chuyển mạch siêu nhanh.",
     "description": "Bộ chuyển nguồn tự động ATS 4P dòng tải lớn 250A hãng KINEE chuyển mạch mượt mà giữa nguồn điện lưới và nguồn dự phòng Hybrid/máy phát, tiếp điểm chịu dòng cao bền bỉ cho tủ tổng 3 pha.",
     "image": "https://sc04.alicdn.com/kf/Hc6bcd92f14ee46de93a39c93a4358c05E.jpg",
+    "images": [
+      "https://sc04.alicdn.com/kf/Hc6bcd92f14ee46de93a39c93a4358c05E.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -7146,6 +7651,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "ATS tự động 4P 160A hãng KINEE đáp ứng chuyển nguồn tải vừa & lớn ổn định.",
     "description": "Bộ chuyển nguồn tự động ATS 4P-160A thương hiệu KINEE bảo vệ mất pha/chuyển nguồn linh hoạt cho hệ thống điện mặt trời 3 pha có lưu trữ hoặc kết hợp máy phát điện.",
     "image": "https://sc04.alicdn.com/kf/Hc6bcd92f14ee46de93a39c93a4358c05E.jpg",
+    "images": [
+      "https://sc04.alicdn.com/kf/Hc6bcd92f14ee46de93a39c93a4358c05E.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -7185,6 +7693,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "ATS DIN rail 4P-100A hãng SOL-ES nhỏ gọn gắn trực tiếp thanh DIN tủ solar 3 pha.",
     "description": "Bộ chuyển mạch nguồn tự động ATS 4P dòng định mức 100A hãng SOL-ES thiết kế dạng module cài thanh DIN tiện lợi trong tủ điện gia đình và thương mại 3 pha.",
     "image": "https://vattudienpower.com/upload/images_product/full_images/na111_20251105094254.jpg",
+    "images": [
+      "https://vattudienpower.com/upload/images_product/full_images/na111_20251105094254.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -7228,6 +7739,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "ATS 4P-125A SOL-ES dòng chuyển tải lớn lắp gọn thanh DIN chuyên dùng cho tủ Hybrid.",
     "description": "Bộ chuyển nguồn tự động 4 pha 125A hãng SOL-ES chịu dòng tải liên tục cao đến 125A, chuyển đổi êm ái giữa cổng Grid và Backup Inverter Hybrid.",
     "image": "https://vattudienpower.com/upload/images_product/full_images/na111_20251105094254.jpg",
+    "images": [
+      "https://vattudienpower.com/upload/images_product/full_images/na111_20251105094254.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -7267,6 +7781,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "ATS 4P-63A SOL-ES gắn thanh DIN kinh tế cho hệ Hybrid 3 pha công suất vừa.",
     "description": "Bộ chuyển nguồn tự động ATS 4P-63A thương hiệu SOL-ES đảm bảo chuyển tải tức thời cho nhánh phụ tải ưu tiên 3 pha dưới 63A.",
     "image": "https://vattudienpower.com/upload/images_product/full_images/na111_20251105094254.jpg",
+    "images": [
+      "https://vattudienpower.com/upload/images_product/full_images/na111_20251105094254.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -7306,6 +7823,12 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "ATS 1 pha (2P) dòng lớn 125A chuyên dùng cho tủ điện Solar Hybrid 1 pha.",
     "description": "Bộ chuyển nguồn tự động 2 cực (1P+N) dòng tải cực lớn 125A thiết kế lắp thanh DIN, giúp bypass hoặc chuyển nguồn tự động an toàn cho hệ Inverter Hybrid 1 pha 5kW–12kW.",
     "image": "https://lh3.googleusercontent.com/d/1gPHT5DQwgXp5l-q38hwuCeiVLSIRvVq_=w1600",
+    "images": [
+      "https://lh3.googleusercontent.com/d/1gPHT5DQwgXp5l-q38hwuCeiVLSIRvVq_=w1600",
+      "https://lh3.googleusercontent.com/d/1u5XrDhunCZr6shc0u8AbJUY_1tplgn0Q=w1600",
+      "https://lh3.googleusercontent.com/d/1MwXXBxo_U8SXCcN6lNgvUTLlrJvEL6p6=w1600",
+      "https://lh3.googleusercontent.com/d/1nftbcN7QWGGuzNVQKo4vuZHiFvxL3Irs=w1600"
+    ],
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -7349,6 +7872,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Aptomat DC 2 cực dòng 32A điện áp 500VDC hãng Leader bảo vệ string tấm pin áp trung bình.",
     "description": "CB bảo vệ quá tải & ngắn mạch dòng một chiều DC 2P-32A điện áp 500VDC chính hãng Leader, buồng dập hồ quang DC chuyên dụng đảm bảo an toàn đóng cắt nhánh pin.",
     "image": "https://image.made-in-china.com/2f0j00rliklAncZVgE/Leader-2p-10A-63A-500V-DC-Mini-Circuit-Breaker-MCB-for-House-Electric-Solar-System.jpg",
+    "images": [
+      "https://image.made-in-china.com/2f0j00rliklAncZVgE/Leader-2p-10A-63A-500V-DC-Mini-Circuit-Breaker-MCB-for-House-Electric-Solar-System.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -7388,6 +7914,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "CB DC 4P-63A áp cao 1000VDC hãng Leader cho hệ Inverter 3 pha & combiner string dòng lớn.",
     "description": "Aptomat một chiều DC 4 cực dòng lớn 63A điện áp cách điện đến 1000VDC thương hiệu Leader, đáp ứng yêu cầu đóng cắt an toàn cho 1 hoặc 2 string DC điện áp cao trên hệ 3 pha.",
     "image": "https://image.made-in-china.com/2f0j00MnOhvWPyEzYQ/4p-1000V-MCB-DC-Mini-Circuit-Breaker-Solar-Energy-Photovoltaic.webp",
+    "images": [
+      "https://image.made-in-china.com/2f0j00MnOhvWPyEzYQ/4p-1000V-MCB-DC-Mini-Circuit-Breaker-Solar-Energy-Photovoltaic.webp"
+    ],
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -7427,6 +7956,12 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Aptomat khối MCCB 4 cực 3 pha hãng CHINT dòng 100A / 125A đóng cắt tổng cực bền.",
     "description": "CB khối MCCB 4P (3 Pha + N) chính hãng CHINT dòng định mức 100A / 125A khả năng cắt ngắn mạch cao Icu 25kA–36kA, làm cầu dao tổng đầu ra AC bảo vệ hệ thống điện mặt trời 3 pha.",
     "image": "https://lh3.googleusercontent.com/d/1GLpcYG9pT-BPVr4XWFKooSWoOeI6OB7h=w1600",
+    "images": [
+      "https://lh3.googleusercontent.com/d/1GLpcYG9pT-BPVr4XWFKooSWoOeI6OB7h=w1600",
+      "https://lh3.googleusercontent.com/d/1-o5YBXUrJydQg4zlUJTZaSO2lDJcM0PN=w1600",
+      "https://lh3.googleusercontent.com/d/1WZ5GOOPxQKlpapl9LZdcEm1oV2I40ULS=w1600",
+      "https://lh3.googleusercontent.com/d/1V4q48CJw_FcOnWrT4j_n_3BXOA85hAA5=w1600"
+    ],
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -7466,6 +8001,13 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "CB khối MCCB 3P 63A hãng CHINT chuyên dùng cho tủ phân phối hòa lưới 3 pha 20–30kW.",
     "description": "Aptomat khối MCCB 3P dòng 63A chính hãng CHINT thiết kế nhỏ gọn, khả năng chịu dòng sự cố cao hơn hẳn MCB thông thường, phù hợp làm CB tổng 3 pha vừa.",
     "image": "https://lh3.googleusercontent.com/d/1oa990krTJ08IAyJwftQZ-CQL2hK5vWYh=w1600",
+    "images": [
+      "https://lh3.googleusercontent.com/d/1oa990krTJ08IAyJwftQZ-CQL2hK5vWYh=w1600",
+      "https://lh3.googleusercontent.com/d/1aSqFzeOfIKHsZ7aShfw-VQFpU7pyldln=w1600",
+      "https://lh3.googleusercontent.com/d/1Y-j--_MjnU2o2QMG_4xxhSN3lRIGOGMh=w1600",
+      "https://lh3.googleusercontent.com/d/1O5kMn9WoECc_wYEW9uwTScGipoK76jFd=w1600",
+      "https://lh3.googleusercontent.com/d/1gVBY8vdQY5INXCN19IvjApmcipFkAvtg=w1600"
+    ],
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -7505,6 +8047,12 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "CB khối MCCB 3P 100A chính hãng CHINT bảo vệ đầu ra AC công suất 40–50kW.",
     "description": "MCCB 3P dòng 100A CHINT NXM chịu nhiệt tốt khi hoạt động liên tục ban ngày ở hệ thống điện mặt trời áp mái nhà xưởng công suất lớn.",
     "image": "https://lh3.googleusercontent.com/d/1q2ulW4_ai86j7IVaSPz3QNwuyCY3MDGD=w1600",
+    "images": [
+      "https://lh3.googleusercontent.com/d/1q2ulW4_ai86j7IVaSPz3QNwuyCY3MDGD=w1600",
+      "https://lh3.googleusercontent.com/d/1AQhIiOdTv4u-eQuzbXrlDorv2PmQPrc3=w1600",
+      "https://lh3.googleusercontent.com/d/1zVNE_UdGnT5-lt-aJAQhhdKpH85JpieU=w1600",
+      "https://lh3.googleusercontent.com/d/19A7v3OXXaJ__DhayIDcN6kJ9vQHYBOOa=w1600"
+    ],
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -7544,6 +8092,12 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Aptomat tép MCB AC 2P CHINT dòng lớn 100A / 125A (NXB-125) cài DIN tiện lợi.",
     "description": "CB tép dòng cao NXB-125 2P (100A / 125A) hãng CHINT vừa đảm bảo dòng chịu tải cực lớn lên tới 125A vừa gắn gọn trên thanh DIN thông thường trong tủ điện Solar 1 pha.",
     "image": "https://lh3.googleusercontent.com/d/1tmdkH16RBvLpUzIdwbL3YWCwvS9t12ye=w1600",
+    "images": [
+      "https://lh3.googleusercontent.com/d/1tmdkH16RBvLpUzIdwbL3YWCwvS9t12ye=w1600",
+      "https://lh3.googleusercontent.com/d/1gHssPMx2GMImT15un9Q0l2ubtP7lDF5d=w1600",
+      "https://lh3.googleusercontent.com/d/1ySR6vEXpYrkOnIisKBMFEOorKzY2swdh=w1600",
+      "https://lh3.googleusercontent.com/d/1gX0A2M9MY64UoiuTdvB1Sd0cFLOfxbrN=w1600"
+    ],
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -7587,6 +8141,13 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Aptomat tép MCB 2P 63A chính hãng CHINT (NXB-63) đóng cắt tải AC 1 pha phổ thông.",
     "description": "MCB 2P 63A hãng CHINT NXB-63 đạt chuẩn IEC 60898-1 với độ bền và độ chính xác cao, bảo vệ nhánh hòa lưới và phụ tải backup 1 pha 3kW–10kW.",
     "image": "https://lh3.googleusercontent.com/d/1hghyLe4BAHDPUlLXTrFX1_g7WAzPK3YI=w1600",
+    "images": [
+      "https://lh3.googleusercontent.com/d/1hghyLe4BAHDPUlLXTrFX1_g7WAzPK3YI=w1600",
+      "https://lh3.googleusercontent.com/d/1hNRBm52m0gRjkDjHrSC7roKmnv9n3cFs=w1600",
+      "https://lh3.googleusercontent.com/d/1xSCtGMFePPijw_bElDrm5fl81mewbJhg=w1600",
+      "https://lh3.googleusercontent.com/d/1wWZO2gKskmbUAiwjk9--9SecGEpvve-0=w1600",
+      "https://lh3.googleusercontent.com/d/1xPgI5qROTtmUUSo7LA074hGINDW3j1Um=w1600"
+    ],
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -7653,6 +8214,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Hãng Leader"
       }
+    ],
+    "image": "https://down-vn.img.susercontent.com/file/vn-11134216-81ztc-mp3fgsdven7m9c",
+    "images": [
+      "https://down-vn.img.susercontent.com/file/vn-11134216-81ztc-mp3fgsdven7m9c"
     ]
   },
   {
@@ -7665,6 +8230,12 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Aptomat DC 2P-32A điện áp cao 1000VDC hãng SOL-ES bảo vệ string pin áp cao.",
     "description": "CB bảo vệ mạch điện một chiều DC 2P-32A chịu điện áp lên tới 1000VDC hãng SOL-ES, phù hợp cho chuỗi pin nối tiếp áp cao (800–1000VDC) trên các biến tần hòa lưới & hybrid thế hệ mới.",
     "image": "https://lh3.googleusercontent.com/d/1Wocg8u8S43J_LYkaaNuG3Is7NILDZYCg=w1600",
+    "images": [
+      "https://lh3.googleusercontent.com/d/1Wocg8u8S43J_LYkaaNuG3Is7NILDZYCg=w1600",
+      "https://lh3.googleusercontent.com/d/1_VBTKj4QnG6NmoPa9oSWOatfxlpz5ndL=w1600",
+      "https://lh3.googleusercontent.com/d/1FeaE51pto5LKDEfJKC8VkQO1mTIZlUQ7=w1600",
+      "https://lh3.googleusercontent.com/d/1mW_3MBoWvY39TUgufB2_PpjMZCyjLJB0=w1600"
+    ],
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -7704,6 +8275,12 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Thiết bị chống sét lan truyền DC 2P 1000VDC hãng SOL-ES bảo vệ MPPT Inverter.",
     "description": "Thiết bị cắt lọc sét lan truyền một chiều DC 2P 1000VDC (Ucpv 1000V, Imax 40kA) có cửa sổ hiển thị trạng thái lõi chống sét dạng cartridge rút thay thế nhanh.",
     "image": "https://lh3.googleusercontent.com/d/16d3bWl0NLYxKbZzFeRJ2vA4VkW8aLelB=w1600",
+    "images": [
+      "https://lh3.googleusercontent.com/d/16d3bWl0NLYxKbZzFeRJ2vA4VkW8aLelB=w1600",
+      "https://lh3.googleusercontent.com/d/1eYzffqr4gt7BA-SODijd-fbjqggTVm6v=w1600",
+      "https://lh3.googleusercontent.com/d/10tbKZeosrMzoAxaiFlfpSZyv3GwqSWor=w1600",
+      "https://lh3.googleusercontent.com/d/1H2q3WBcLn5vzpYVs50uEhUtAKPKPwpRv=w1600"
+    ],
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -7747,6 +8324,12 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Chống sét DC 2P dòng xả cực đại 60kA áp 1000VDC chính hãng Leader.",
     "description": "Thiết bị chống sét lan truyền DC Leader 2P điện áp 1000VDC với khả năng cắt xung sét lên đến 60kA (In 20kA/30kA), phản ứng siêu nhanh nano-giây bảo vệ an toàn tuyệt đối cho hệ PV.",
     "image": "https://lh3.googleusercontent.com/d/1pdh0b9IByJnQ9Qng5cs-_qZ5La8P6sZc=w1600",
+    "images": [
+      "https://lh3.googleusercontent.com/d/1pdh0b9IByJnQ9Qng5cs-_qZ5La8P6sZc=w1600",
+      "https://lh3.googleusercontent.com/d/1F8INYx3jtQAfMnTlW1_fP2ssJfcZbhc9=w1600",
+      "https://lh3.googleusercontent.com/d/1F6EBqlp4dK7TM5Bum31Mq41tRtuzAV04=w1600",
+      "https://lh3.googleusercontent.com/d/1J7MptLB-P1bKZ4UltfPkf6gSIhBL-idx=w1600"
+    ],
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -7786,6 +8369,12 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "SPD chống sét lan truyền xoay chiều 3 pha 4P 385V 60kA hãng LW bảo vệ tủ tổng AC.",
     "description": "Thiết bị chống sét lan truyền nguồn AC 3 pha 4 cực (L1-L2-L3-N / PE) điện áp Uc 385VAC dòng cắt sét 60kA hãng LW, ngăn xung sét từ lưới điện đánh ngược làm hỏng biến tần & tải trong nhà.",
     "image": "https://lh3.googleusercontent.com/d/1c47CA_p8R0p3oJgghs4cLvr-7dWEIkPM=w1600",
+    "images": [
+      "https://lh3.googleusercontent.com/d/1c47CA_p8R0p3oJgghs4cLvr-7dWEIkPM=w1600",
+      "https://lh3.googleusercontent.com/d/1IQK45vDMjZQBus2Tuf8xSC2yoPNhRqfW=w1600",
+      "https://lh3.googleusercontent.com/d/1y_xN31-4y8XYLbydTjDP5VYaETRC3mAY=w1600",
+      "https://lh3.googleusercontent.com/d/1N6dv3Mof9SuguYMw8PABLz9p-h12WXGV=w1600"
+    ],
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -7852,6 +8441,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Mitsubishi Electric"
       }
+    ],
+    "image": "https://mitsubishi-electric-eshop.mee.com/medias/4914aaf4-b0eb-4f70-bb5e-4cb87ccdb30e-productDetailsImage?context=bWFzdGVyfHJvb3R8MTUwNTExfGltYWdlL2pwZWd8YURCa0wyaGtOQzg0T0Rrek9USTJPVGs0TURRMkxtcHdad3xiYjNlYjAyYTYyYjkwOGE1NDJjMTllZmMwYmJjYjhiODk2Y2UyOGYzZjIyZTJiODQ0ZDhhZTU0YzhhMWM2MjJk",
+    "images": [
+      "https://mitsubishi-electric-eshop.mee.com/medias/4914aaf4-b0eb-4f70-bb5e-4cb87ccdb30e-productDetailsImage?context=bWFzdGVyfHJvb3R8MTUwNTExfGltYWdlL2pwZWd8YURCa0wyaGtOQzg0T0Rrek9USTJPVGs0TURRMkxtcHdad3xiYjNlYjAyYTYyYjkwOGE1NDJjMTllZmMwYmJjYjhiODk2Y2UyOGYzZjIyZTJiODQ0ZDhhZTU0YzhhMWM2MjJk"
     ]
   },
   {
@@ -7891,6 +8484,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "CHINT Chính Hãng"
       }
+    ],
+    "image": "https://codienhaiau.com/wp-content/uploads/2025/10/MCCB-Chint-NXM-160S-4P.jpg",
+    "images": [
+      "https://codienhaiau.com/wp-content/uploads/2025/10/MCCB-Chint-NXM-160S-4P.jpg"
     ]
   },
   {
@@ -7903,6 +8500,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Vỏ tủ điện nhựa ABS cao cấp 24 đường (24 tép MCB), nắp mica khói quan sát bên trong.",
     "description": "Vỏ tủ điện phân phối bằng nhựa ABS/PC chống cháy chứa tối đa 24 module (24 way DIN rail), thiết kế nắp che trong suốt màu khói có ron kín chống bụi nước cho tủ DC/AC ngoài trời mái hiên.",
     "image": "https://gwsolar.vn/wp-content/uploads/2024/04/Vo-tu-dien-cao-cap-chong-nuoc-ETEK-HT-24WAY-.jpg",
+    "images": [
+      "https://gwsolar.vn/wp-content/uploads/2024/04/Vo-tu-dien-cao-cap-chong-nuoc-ETEK-HT-24WAY-.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -7942,6 +8542,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Vỏ tủ điện nhựa 18 way kích thước vừa vặn cho tủ Solar 2–3 String gọn gàng.",
     "description": "Vỏ tủ điện nhựa 18 module (18 way) trang bị sẵn thanh cài DIN rail và thanh đấu nối N/PE bên trong, thiết kế kín bụi/nước IP65 tiện lợi cho lắp đặt tường ngoài trời có mái che.",
     "image": "https://gwsolar.vn/wp-content/uploads/2024/04/Vo-tu-dien-cao-cap-chong-nuoc-ETEK-HT-18WAY-.jpg",
+    "images": [
+      "https://gwsolar.vn/wp-content/uploads/2024/04/Vo-tu-dien-cao-cap-chong-nuoc-ETEK-HT-18WAY-.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -7981,6 +8584,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Vỏ tủ điện nhựa 12 way nhỏ gọn tiện lợi cho hệ thống 1–2 String DC hoặc nhánh phụ tải.",
     "description": "Vỏ tủ điện nhựa 12 way nhỏ gọn lắp nổi tường với cửa nhựa trong suốt dễ quan sát aptomat, phù hợp làm tủ DC nhánh hoặc tủ hòa lưới công suất nhỏ 3kW–5kW.",
     "image": "https://gwsolar.vn/wp-content/uploads/2024/04/Vo-tu-dien-cao-cap-chong-nuoc-ETEK-HT-12WAY-1-1.jpg",
+    "images": [
+      "https://gwsolar.vn/wp-content/uploads/2024/04/Vo-tu-dien-cao-cap-chong-nuoc-ETEK-HT-12WAY-1-1.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -8020,6 +8626,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Vỏ tủ sắt sơn tĩnh điện 300x550x200mm chuyên dụng lắp biến tần bơm nước năng lượng mặt trời.",
     "description": "Vỏ tủ điện thép sơn tĩnh điện chống trầy xước kích thước 300x550x200mm thiết kế chuyên dụng cho biến tần bơm năng lượng mặt trời, có khoang thoáng tản nhiệt & tấm panel lắp thiết bị chắc chắn.",
     "image": "https://cdn.tcenergy.vn/wp-content/uploads/san-pham/thiet-bi-dien/vo-tu-bom.jpg",
+    "images": [
+      "https://cdn.tcenergy.vn/wp-content/uploads/san-pham/thiet-bi-dien/vo-tu-bom.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -8059,6 +8668,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "shortDesc": "Vỏ tủ sắt 350x650x250mm lòng sâu 250mm cho biến tần bơm công suất lớn 5.5HP–15HP.",
     "description": "Vỏ tủ biến tần bơm cỡ lớn kích thước 350x650x250mm chiều sâu 250mm giúp tản nhiệt tốt và đủ không gian bố trí CB DC, chống sét cùng biến tần bơm 3 pha công suất cao.",
     "image": "https://cdn.tcenergy.vn/wp-content/uploads/san-pham/thiet-bi-dien/vo-tu-bom.jpg",
+    "images": [
+      "https://cdn.tcenergy.vn/wp-content/uploads/san-pham/thiet-bi-dien/vo-tu-bom.jpg"
+    ],
     "warranty": "Bảo hành chính hãng 1 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -8125,6 +8737,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Việt Nam"
       }
+    ],
+    "image": "https://product.hstatic.net/200000949262/product/ta400x600x200.1_5a578fe768df4b5ea0cf64a3710bdfe3_master.png",
+    "images": [
+      "https://product.hstatic.net/200000949262/product/ta400x600x200.1_5a578fe768df4b5ea0cf64a3710bdfe3_master.png"
     ]
   },
   {
@@ -8164,6 +8780,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Việt Nam"
       }
+    ],
+    "image": "https://codienhaiau.com/wp-content/uploads/2026/06/tu-dien-mica.jpg",
+    "images": [
+      "https://codienhaiau.com/wp-content/uploads/2026/06/tu-dien-mica.jpg"
     ]
   },
   {
@@ -8203,6 +8823,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Việt Nam"
       }
+    ],
+    "image": "https://product.hstatic.net/200000949262/product/ta400x600x200.1_5a578fe768df4b5ea0cf64a3710bdfe3_master.png",
+    "images": [
+      "https://product.hstatic.net/200000949262/product/ta400x600x200.1_5a578fe768df4b5ea0cf64a3710bdfe3_master.png"
     ]
   },
   {
@@ -8242,6 +8866,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Việt Nam"
       }
+    ],
+    "image": "https://product.hstatic.net/200000949262/product/ta400x600x200.1_5a578fe768df4b5ea0cf64a3710bdfe3_master.png",
+    "images": [
+      "https://product.hstatic.net/200000949262/product/ta400x600x200.1_5a578fe768df4b5ea0cf64a3710bdfe3_master.png"
     ]
   },
   {
@@ -8253,7 +8881,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần hòa lưới 3 pha 10kW dòng SDT G3, 2 MPPT (22/27.5A), PV Max 150%, hiệu suất 98.6%, IP66 êm <30dB, kèm WiFi Stick.",
     "description": "Biến tần hòa lưới 3 pha GoodWe GW10K-SDT-30 thuộc thế hệ SDT G3 siêu êm (<30dB) với thiết kế nhỏ gọn, hiện đại. Hỗ trợ PV đầu vào vượt tải 150%, 2 MPPT độc lập hiệu suất tối đa 98.6%, chuẩn chống bụi nước IP66 lắp đặt linh hoạt trong nhà và ngoài trời, tích hợp sẵn WiFi Stick theo dõi qua GoodWe SEMS.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20240422/(Venus)SDTG38-15kW-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -8305,6 +8933,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20240422/(Venus)SDTG38-15kW-1.png"
     ]
   },
   {
@@ -8316,7 +8947,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần hòa lưới 3 pha 20kW dòng SDT G3, 2 MPPT (32/22A), 2 chuỗi/MPPT, PV Max 150%, hiệu suất 98.6%, IP66, kèm WiFi Stick.",
     "description": "Biến tần hòa lưới 3 pha GoodWe GW20K-SDT-30 công suất 20kW tối ưu cho hệ mái 3 pha công suất trung bình. Sở hữu 2 MPPT (32A/22A) tương thích tấm pin công suất lớn, PV Max input 150%, hiệu suất đỉnh 98.6%, bảo vệ IP66 và vận hành êm <45dB.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20240422/(Venus)SDTG38-15kW-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -8368,6 +8999,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20240422/(Venus)SDTG38-15kW-1.png"
     ]
   },
   {
@@ -8379,7 +9013,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần hòa lưới 3 pha 30kW dòng SDT G3, 2 MPPT (42/32A), 2 chuỗi/MPPT, PV Max 150%, hiệu suất 98.6%, IP66, kèm WiFi Stick.",
     "description": "GoodWe GW30K-SDT-C30 là model 30kW 3 pha hòa lưới dòng SDT G3 với dòng vào MPPT cao (42A/32A), cho phép ghép nối các dòng tấm pin 550W–700W+ hiệu quả. Hiệu suất đạt 98.6%, chuẩn chống bụi nước IP66, độ ồn <45dB, kèm WiFi Stick.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250630/SDTG350kW-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -8431,6 +9065,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250630/SDTG350kW-1.png"
     ]
   },
   {
@@ -8442,7 +9079,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần hòa lưới 3 pha 50kW SDT G3, 4 MPPT (40/27.5A), 2 chuỗi/MPPT, PV Max 180%, hiệu suất 98.7%, IP66, kèm WiFi Stick.",
     "description": "GoodWe GW50K-SDT-C30 thuộc dòng SDT G3 công suất 50kW tối ưu cho doanh nghiệp và nhà xưởng. Trang bị 4 MPPT độc lập (40/27.5A) hỗ trợ oversizing PV lên đến 180%, hiệu suất tối đa 98.7%, bảo vệ IP66 chống bụi nước toàn diện và độ ồn <50dB.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250630/SDTG350kW-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -8494,6 +9131,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250630/SDTG350kW-1.png"
     ]
   },
   {
@@ -8505,7 +9145,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần hòa lưới 3 pha 80kW dòng SMT, 6 MPPT (52.5/42A), 2 chuỗi/MPPT, PV Max 180%, hiệu suất 98.6%, IP66, kèm WiFi Stick.",
     "description": "GoodWe GW80K-SMT là dòng biến tần hòa lưới công nghiệp 80kW với 6 MPPT hiệu năng cao (52.5A/42A), tối đa hóa sản lượng trên các mái nhiều hướng. Hỗ trợ DC input 180%, hiệu suất tối đa 98.6%, cấp bảo vệ IP66, vận hành ổn định <50dB.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20251103/SMTG260kW-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -8557,6 +9197,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20251103/SMTG260kW-1.png"
     ]
   },
   {
@@ -8568,7 +9211,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần hòa lưới bám tải C&I 3 pha 125kW dòng GT, 10 MPPT (42A), 2 chuỗi/MPPT, PV Max 150%, hiệu suất 99%, IP66.",
     "description": "GoodWe GW125K-GT thuộc dòng GT Series chuyên biệt cho dự án C&I hòa lưới bám tải công suất lớn. Sở hữu 10 MPPT (42A mỗi MPPT, 2 chuỗi/MPPT) tương thích tấm pin dòng cao thế hệ mới, hiệu suất tối đa đạt 99.0%, bảo vệ IP66 và hỗ trợ giải pháp bám tải thông minh khi kết hợp SEC3000C.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250903/GT125-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -8620,6 +9263,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250903/GT125-1.png"
     ]
   },
   {
@@ -8631,7 +9277,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần hòa lưới bám tải C&I 3 pha 150kW dòng GT, 10 MPPT (42A), 2 chuỗi/MPPT, hiệu suất cao nhất 99%, kèm WiFi Stick.",
     "description": "Biến tần C&I GoodWe GW150K-GT-G10 công suất 150kW mang lại mật độ công suất vượt trội giúp tiết kiệm chi phí BOS cho hệ thống áp mái doanh nghiệp. Trang bị 10 MPPT dòng 42A (2 chuỗi/MPPT), hiệu suất đạt 99.0%, chuẩn công nghiệp IP66 và giám sát thông minh qua WiFi Stick.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20251021/GT150kW-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -8683,6 +9329,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20251021/GT150kW-1.png"
     ]
   },
   {
@@ -8694,7 +9343,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha áp thấp GoodWe ES Uniq 5kW, màn hình LCD, kèm CT & WiFi Stick, 2 MPPT, 2 chuỗi, PV Max 10 kW (200%), hiệu suất 99.9%, IP66 cực êm.",
     "description": "GoodWe GW5000-ES-C10 thuộc dòng ES Uniq Hybrid 1 pha áp thấp (48V/51.2V) thế hệ mới, tích hợp màn hình hiển thị trực quan, đi kèm biến dòng CT bám tải và WiFi Stick. Hỗ trợ công suất PV đầu vào lên đến 10 kW (200%), vận hành ổn định ngay cả khi nắng yếu, công suất hòa lưới 5kW và backup 5kW chuyển mạch siêu nhanh, chuẩn IP66 tản nhiệt tự nhiên không gây tiếng ồn.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250611/ESUniq3-6kW-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -8746,6 +9395,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250611/ESUniq3-6kW-1.png"
     ]
   },
   {
@@ -8757,7 +9409,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha áp thấp GoodWe ES Uniq 6kW, màn hình LCD, kèm CT & WiFi Stick, 2 MPPT, 2 chuỗi, PV Max 12 kW (200%), hiệu suất 99.9%, IP66 cực êm.",
     "description": "GoodWe GW6000-ES-C10 thuộc dòng ES Uniq Hybrid 1 pha áp thấp (48V/51.2V) thế hệ mới, tích hợp màn hình hiển thị trực quan, đi kèm biến dòng CT bám tải và WiFi Stick. Hỗ trợ công suất PV đầu vào lên đến 12 kW (200%), vận hành ổn định ngay cả khi nắng yếu, công suất hòa lưới 6kW và backup 6kW chuyển mạch siêu nhanh, chuẩn IP66 tản nhiệt tự nhiên không gây tiếng ồn.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250611/ESUniq3-6kW-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -8809,6 +9461,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250611/ESUniq3-6kW-1.png"
     ]
   },
   {
@@ -8820,7 +9475,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha áp thấp GoodWe ES Uniq 8kW, màn hình LCD, kèm CT & WiFi Stick, 2 MPPT, 2 chuỗi, PV Max 16 kW (200%), hiệu suất 99.9%, IP66 cực êm.",
     "description": "GoodWe GW8000-ES-C10 thuộc dòng ES Uniq Hybrid 1 pha áp thấp (48V/51.2V) thế hệ mới, tích hợp màn hình hiển thị trực quan, đi kèm biến dòng CT bám tải và WiFi Stick. Hỗ trợ công suất PV đầu vào lên đến 16 kW (200%), vận hành ổn định ngay cả khi nắng yếu, công suất hòa lưới 8kW và backup 8kW chuyển mạch siêu nhanh, chuẩn IP66 tản nhiệt tự nhiên không gây tiếng ồn.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20251210/ESLD-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -8872,6 +9527,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20251210/ESLD-1.png"
     ]
   },
   {
@@ -8883,7 +9541,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha áp thấp GoodWe ES Uniq 10kW, màn hình LCD, kèm CT & WiFi Stick, 2 MPPT, 4 chuỗi, PV Max 20 kW (200%), hiệu suất 99.9%, IP66 cực êm.",
     "description": "GoodWe GW10K-ES-C10 thuộc dòng ES Uniq Hybrid 1 pha áp thấp (48V/51.2V) thế hệ mới, tích hợp màn hình hiển thị trực quan, đi kèm biến dòng CT bám tải và WiFi Stick. Hỗ trợ công suất PV đầu vào lên đến 20 kW (200%), vận hành ổn định ngay cả khi nắng yếu, công suất hòa lưới 10kW và backup 10kW chuyển mạch siêu nhanh, chuẩn IP66 tản nhiệt tự nhiên không gây tiếng ồn.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20251210/ESLD-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -8935,6 +9593,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20251210/ESLD-1.png"
     ]
   },
   {
@@ -8946,7 +9607,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha áp thấp GoodWe ES Uniq 12kW, màn hình LCD, kèm CT & WiFi Stick, 2 MPPT, 4 chuỗi, PV Max 24 kW (200%), hiệu suất 99.9%, IP66 cực êm.",
     "description": "GoodWe GW12K-ES-C10 thuộc dòng ES Uniq Hybrid 1 pha áp thấp (48V/51.2V) thế hệ mới, tích hợp màn hình hiển thị trực quan, đi kèm biến dòng CT bám tải và WiFi Stick. Hỗ trợ công suất PV đầu vào lên đến 24 kW (200%), vận hành ổn định ngay cả khi nắng yếu, công suất hòa lưới 12kW và backup 12kW chuyển mạch siêu nhanh, chuẩn IP66 tản nhiệt tự nhiên không gây tiếng ồn.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20251210/ESLD-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -8998,6 +9659,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20251210/ESLD-1.png"
     ]
   },
   {
@@ -9009,7 +9673,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha áp thấp GoodWe ET-LV 8kW, màn hình LCD, kèm CT & WiFi Stick, 3 MPPT, 3 chuỗi, PV Max 16 kW (200%), lệch tải 3 pha 150%, IP66.",
     "description": "GoodWe GW8K-ET-L-G10 thuộc dòng ET-LV Hybrid 3 pha sử dụng pin lưu trữ áp thấp 48V/51.2V cực kỳ kinh tế. Trang bị 3 MPPT, 3 chuỗi, hỗ trợ PV đầu vào tới 16 kW (200%), hoạt động hiệu quả ngay khi nắng yếu. Nổi bật với khả năng cân bằng khi dùng lệch tải 3 pha lên đến 150%, công suất hòa lưới & backup 8kW, chuẩn bảo vệ IP66 vận hành cực êm.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250729/ETLV6-20K-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -9065,6 +9729,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250729/ETLV6-20K-1.png"
     ]
   },
   {
@@ -9076,7 +9743,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha áp thấp GoodWe ET-LV 10kW, màn hình LCD, kèm CT & WiFi Stick, 3 MPPT, 3 chuỗi, PV Max 20 kW (200%), lệch tải 3 pha 150%, IP66.",
     "description": "GoodWe GW10K-ET-L-G10 thuộc dòng ET-LV Hybrid 3 pha sử dụng pin lưu trữ áp thấp 48V/51.2V cực kỳ kinh tế. Trang bị 3 MPPT, 3 chuỗi, hỗ trợ PV đầu vào tới 20 kW (200%), hoạt động hiệu quả ngay khi nắng yếu. Nổi bật với khả năng cân bằng khi dùng lệch tải 3 pha lên đến 150%, công suất hòa lưới & backup 10kW, chuẩn bảo vệ IP66 vận hành cực êm.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250729/ETLV6-20K-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -9132,6 +9799,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250729/ETLV6-20K-1.png"
     ]
   },
   {
@@ -9143,7 +9813,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha áp thấp GoodWe ET-LV 12kW, màn hình LCD, kèm CT & WiFi Stick, 3 MPPT, 3 chuỗi, PV Max 24 kW (200%), lệch tải 3 pha 150%, IP66.",
     "description": "GoodWe GW12K-ET-L-G10 thuộc dòng ET-LV Hybrid 3 pha sử dụng pin lưu trữ áp thấp 48V/51.2V cực kỳ kinh tế. Trang bị 3 MPPT, 3 chuỗi, hỗ trợ PV đầu vào tới 24 kW (200%), hoạt động hiệu quả ngay khi nắng yếu. Nổi bật với khả năng cân bằng khi dùng lệch tải 3 pha lên đến 150%, công suất hòa lưới & backup 12kW, chuẩn bảo vệ IP66 vận hành cực êm.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250729/ETLV6-20K-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -9199,6 +9869,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250729/ETLV6-20K-1.png"
     ]
   },
   {
@@ -9210,7 +9883,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha áp thấp GoodWe ET-LV 15kW, màn hình LCD, kèm CT & WiFi Stick, 4 MPPT, 4 chuỗi, PV Max 30 kW (200%), lệch tải 3 pha 150%, IP66.",
     "description": "GoodWe GW15K-ET-L-G10 thuộc dòng ET-LV Hybrid 3 pha sử dụng pin lưu trữ áp thấp 48V/51.2V cực kỳ kinh tế. Trang bị 4 MPPT, 4 chuỗi, hỗ trợ PV đầu vào tới 30 kW (200%), hoạt động hiệu quả ngay khi nắng yếu. Nổi bật với khả năng cân bằng khi dùng lệch tải 3 pha lên đến 150%, công suất hòa lưới & backup 15kW, chuẩn bảo vệ IP66 vận hành cực êm.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250729/ETLV6-20K-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -9266,6 +9939,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250729/ETLV6-20K-1.png"
     ]
   },
   {
@@ -9277,7 +9953,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha áp thấp GoodWe ET-LV 20kW, màn hình LCD, kèm CT & WiFi Stick, 4 MPPT, 4 chuỗi, PV Max 40 kW (200%), lệch tải 3 pha 150%, IP66.",
     "description": "GoodWe GW20K-ET-L-G10 thuộc dòng ET-LV Hybrid 3 pha sử dụng pin lưu trữ áp thấp 48V/51.2V cực kỳ kinh tế. Trang bị 4 MPPT, 4 chuỗi, hỗ trợ PV đầu vào tới 40 kW (200%), hoạt động hiệu quả ngay khi nắng yếu. Nổi bật với khả năng cân bằng khi dùng lệch tải 3 pha lên đến 150%, công suất hòa lưới & backup 20kW, chuẩn bảo vệ IP66 vận hành cực êm.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250729/ETLV6-20K-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -9333,6 +10009,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250729/ETLV6-20K-1.png"
     ]
   },
   {
@@ -9344,7 +10023,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha áp cao GoodWe ET HV 30kW, 3 MPPT 6 chuỗi, PV Max 150%, lệch tải 3 pha 110%, IP66, kèm CT & WiFi Stick.",
     "description": "GoodWe GW30K-ET-10 là dòng biến tần Hybrid 3 pha áp cao (HV) công suất 30kW cho biệt thự lớn và doanh nghiệp nhỏ. Sở hữu 3 MPPT 6 chuỗi, hỗ trợ PV đầu vào vượt tải 150% (45kWp), cân bằng lệch tải 3 pha lên tới 110%, vận hành êm ái chuẩn IP66, đi kèm CT và WiFi Stick.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20240823/ET-50kW-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -9400,6 +10079,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20240823/ET-50kW-1.png"
     ]
   },
   {
@@ -9411,7 +10093,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha áp cao GoodWe ET HV 40kW, 3 MPPT 6 chuỗi, PV Max 60kW (150%), cân bằng lệch tải 110%, IP66.",
     "description": "Biến tần Hybrid 3 pha áp cao GoodWe GW40K-ET-10 công suất 40kW được thiết kế cho hệ thống lưu trữ C&I và thương mại. Hỗ trợ 3 MPPT 6 chuỗi với công suất PV Max input 60kW (150%), hỗ trợ backup tải nặng khi kết hợp bộ chuyển mạch tĩnh STS200-80-10, cân bằng lệch tải 110%, IP66.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20240823/ET-50kW-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -9467,6 +10149,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20240823/ET-50kW-1.png"
     ]
   },
   {
@@ -9478,7 +10163,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha áp cao GoodWe ET HV 50kW, 3 MPPT 6 chuỗi, PV Max 75kW (150%), lệch tải 110%, IP66, kèm CT & WiFi Stick.",
     "description": "GoodWe GW50K-ET-10 là dòng biến tần Hybrid 3 pha áp cao 50kW chủ lực cho phân khúc thương mại và công nghiệp (C&I). Trang bị 3 MPPT 6 chuỗi (PV Max 75kW / 150%), hiệu suất MPPT 99.9%, hỗ trợ cân bằng lệch tải 3 pha 110%, dễ dàng kết nối cùng STS200-80-10 và tủ pin 51.2kWh–112.6kWh.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20240823/ET-50kW-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -9534,6 +10219,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20240823/ET-50kW-1.png"
     ]
   },
   {
@@ -9545,7 +10233,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha áp cao C&I GoodWe 80kW, 8 MPPT 16 chuỗi, PV Max 200%, lệch tải 110%, IP66, kèm CT & WiFi Stick.",
     "description": "GoodWe GW80KW-ET-G10 thuộc dòng Hybrid 3 pha áp cao C&I thế hệ mới công suất 80kW với 8 MPPT (16 chuỗi) giúp khai thác tối đa giàn pin lớn. Hỗ trợ kết nối bộ chuyển mạch tĩnh GW125K-STS-G10 và tủ pin lưu trữ công nghiệp BAT-C, cấp bảo vệ IP66.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20251015/ET100K-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -9601,6 +10289,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20251015/ET100K-1.png"
     ]
   },
   {
@@ -9612,7 +10303,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha áp cao C&I GoodWe 99kW, 8 MPPT 16 chuỗi, PV Max 198kW (200%), lệch tải 110%, IP66, kèm CT & WiFi Stick.",
     "description": "Biến tần Hybrid C&I GoodWe GW99.99KW-ET-G10 đáp ứng hoàn hảo ngưỡng công suất <100kW với 8 MPPT 16 chuỗi, hỗ trợ PV Max input tới 198kW (200%). Tích hợp CT, WiFi Stick, hoạt động ổn định khi nắng yếu, cân bằng lệch tải 110% và đạt chuẩn IP66.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20251015/ET100K-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -9668,6 +10359,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20251015/ET100K-1.png"
     ]
   },
   {
@@ -9679,7 +10373,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha áp cao C&I GoodWe 100kW, 8 MPPT 16 chuỗi, PV Max 200kW (200%), cân bằng lệch tải 110%, IP66.",
     "description": "GoodWe GW100K-ET-G10 là biến tần Hybrid 3 pha áp cao công suất 100kW mạnh mẽ nhất trong dòng ET Series, sở hữu 8 MPPT 16 chuỗi với PV Max input 200%, hiệu suất chuyển đổi đỉnh cao, hỗ trợ mở rộng song song nhiều máy và phối ghép mượt mà với tủ pin BAT-C 102.4kWh / 112.6kWh.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20251015/ET100K-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -9735,6 +10429,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20251015/ET100K-1.png"
     ]
   },
   {
@@ -9746,7 +10443,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Pin lưu trữ áp thấp 51.2V 100Ah (5.12kWh) dòng Lynx A G3, cell EVE AA+, 6000 chu kỳ DOD 96%, xả 100A/150A (1.5C), IP20, 44kg.",
     "description": "Pin lưu trữ áp thấp GoodWe LX A5.0-30 (Lynx A Series) dung lượng 5.12kWh (51.2V / 16S / 100Ah) sử dụng cell LFP EVE AA+ cao cấp cho tuổi thọ trên 6000 chu kỳ (DOD 96%). Dòng sạc liên tục/cực đại 60A/90A, dòng xả liên tục/cực đại 100A/150A (1.5C). Thiết kế siêu mỏng 133mm gắn tường hoặc đặt sàn linh hoạt.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250730/LynxAG3combination-1.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -9802,6 +10499,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250730/LynxAG3combination-1.png"
     ]
   },
   {
@@ -9813,7 +10513,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Pin lưu trữ áp thấp 16.1kWh (51.2V / 314Ah) chuẩn IP65, 8000 chu kỳ DOD 96%, dòng sạc/xả 157A/200A, nặng 122kg.",
     "description": "Pin lưu trữ áp thấp GoodWe GW16.1-BAT-LV-G10 (Lynx A G4 16kWh) dung lượng lớn 16.1kWh (51.2V / 314Ah / 16S) đáp ứng nhu cầu lưu trữ cao cho biệt thự và hộ gia đình dùng điều hòa/xe điện. Đạt chuẩn chống bụi nước IP65, dòng sạc/xả lên tới 157A/200A, tuổi thọ 8000 chu kỳ (DOD 96%).",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20260416/20260416-141311.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -9861,6 +10561,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20260416/20260416-141311.png"
     ]
   },
   {
@@ -9872,7 +10575,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Bộ quản lý pin áp cao GoodWe PCU (750V / 110A) quản lý từ 5 đến 11 pack pin 5.12kWh GW5.1-PACK-I-G10.",
     "description": "GW110/750-PCU-I-G10 là bộ điều khiển & quản lý cụm pin áp cao trung tâm (Power Control Unit) của hệ lưu trữ GoodWe BAT-S C&I. Có khả năng quản lý linh hoạt 5–11 pack pin GW5.1-PACK-I-G10 (25.6kWh đến 56.3kWh), kiểm soát dòng sạc xả 110A/750V, cân bằng cell và giao tiếp trực tiếp với biến tần Hybrid ET HV.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20231030/Lynx-F-G2.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -9904,6 +10607,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20231030/Lynx-F-G2.png"
     ]
   },
   {
@@ -9915,7 +10621,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Mô-đun pack pin lưu trữ áp cao C&I GoodWe 5.12kWh LFP an toàn, thiết kế dạng ngăn kéo tủ rack ghép nối linh hoạt 5–11 pack.",
     "description": "GW5.1-PACK-I-G10 là mô-đun pin lưu trữ công nghệ LiFePO4 (LFP) dung lượng 5.12kWh chuyên dụng cho hệ lưu trữ áp cao GoodWe C&I. Thiết kế chuẩn rack dạng thanh cắm nối tiếp nhanh bằng giắc cao áp chống cắm nhầm, kết hợp cùng bộ quản lý GW110/750-PCU-I-G10 và khung Rack để tùy biến dung lượng từ 25.6kWh đến 56.3kWh.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20231030/Lynx-F-G2.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -9947,6 +10653,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20231030/Lynx-F-G2.png"
     ]
   },
   {
@@ -9958,7 +10667,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Bộ pin lưu trữ công nghiệp áp cao GoodWe 51.2kWh cấu hình 10 pack 5.12kWh + PCU + Rack đồng bộ cho C&I.",
     "description": "GoodWe GW51.2-BAT-G10 là hệ thống pin lưu trữ điện áp cao 51.2kWh hoàn chỉnh dành cho thương mại và công nghiệp (gồm 10 pack pin GW5.1-PACK-I-G10, bộ quản lý PCU và khung Rack đồng bộ). Sử dụng cell LFP siêu bền, vận hành ổn định cùng dòng biến tần Hybrid 3 pha ET 30–50kW.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20231030/Lynx-C.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -9990,6 +10699,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20231030/Lynx-C.png"
     ]
   },
   {
@@ -10001,7 +10713,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Bộ pin lưu trữ công nghiệp áp cao GoodWe 56.3kWh cấu hình full 11 pack 5.12kWh + PCU + Rack cho C&I.",
     "description": "GoodWe GW56.3-BAT-G10 là cấu hình dung lượng tối đa trên một tháp rack (56.3kWh = 11 pack 5.12kWh + PCU GW110/750 + Rack), tối ưu chi phí trên mỗi kWh lưu trữ cho dự án thương mại công nghiệp. Phối ghép hoàn hảo với biến tần Hybrid 3 pha ET 40–50kW.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20231030/Lynx-C.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -10033,6 +10745,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20231030/Lynx-C.png"
     ]
   },
   {
@@ -10044,7 +10759,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Tủ pin lưu trữ công nghiệp C&I ngoài trời GoodWe 102.4kWh dòng BAT-C Series, bảo vệ IP55, tích hợp làm mát & PCCC thông minh.",
     "description": "GoodWe GW102.4-BAT-AC-G10 là hệ thống tủ pin lưu trữ năng lượng mặt trời công nghiệp dung lượng 102.4kWh thuộc dòng BAT-C Series. Thiết kế tủ kín chuẩn ngoài trời IP55 tích hợp giám sát nhiệt ẩm, PCCC an toàn cao, ghép nối trực tiếp cùng biến tần Hybrid C&I GoodWe ET 50–100kW.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20240206/Lynx-C-outdoor-1.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -10076,6 +10791,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20240206/Lynx-C-outdoor-1.png"
     ]
   },
   {
@@ -10087,7 +10805,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Tủ pin lưu trữ công nghiệp C&I ngoài trời GoodWe 112.6kWh dòng BAT-C Series, IP55, an toàn LFP, tối ưu hệ thống ET 80–100kW.",
     "description": "GoodWe GW112.6-BAT-AC-G10 nâng tổng dung lượng lưu trữ lên 112.6kWh trên thiết kế tủ ngoài trời chuẩn IP55. Giải pháp plug-and-play cho doanh nghiệp với hệ thống giám sát BMS thông minh, ổn định lâu dài cùng Inverter Hybrid GoodWe ET 80kW / 99.99kW / 100kW.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20240206/Lynx-C-outdoor-1.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -10119,6 +10837,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20240206/Lynx-C-outdoor-1.png"
     ]
   },
   {
@@ -10130,7 +10851,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Hệ thống BESS All-in-One công nghiệp GoodWe ESA 125kW / 261kWh, làm mát chất lỏng, IP54, tích hợp PCS + Pin + EMS + PCCC.",
     "description": "GoodWe GW125/261-ESA-LCN-G10 thuộc dòng ESA 125kW/261kWh All-in-One tích hợp trọn bộ PCS 125kW 3 pha, khối pin lưu trữ 261kWh làm mát bằng chất lỏng (Liquid Cooling), hệ thống EMS và phòng cháy chữa cháy đa cấp trong một tủ duy nhất đạt chuẩn IP54. Hỗ trợ ghép song song nhiều tủ cho dự án công nghiệp quy mô lớn.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250623/20250623-154051.png",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -10166,6 +10887,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250623/20250623-154051.png"
     ]
   },
   {
@@ -10213,6 +10937,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20260722/ResidentialSTS-1.png",
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20260722/ResidentialSTS-1.png"
     ]
   },
   {
@@ -10256,6 +10984,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20251021/ET100STS-1.png",
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20251021/ET100STS-1.png"
     ]
   },
   {
@@ -10295,6 +11027,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20231030/Lynx-C.png",
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20231030/Lynx-C.png"
     ]
   },
   {
@@ -10334,6 +11070,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20260529/SEC3000C-1.png",
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20260529/SEC3000C-1.png"
     ]
   },
   {
@@ -10373,6 +11113,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250120/Ezlogger3000C_oneantenna-1.png",
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250120/Ezlogger3000C_oneantenna-1.png"
     ]
   },
   {
@@ -10412,6 +11156,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20231010/Single-Meter-1.png",
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20231010/Single-Meter-1.png"
     ]
   },
   {
@@ -10451,6 +11199,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20230922/1.png",
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20230922/1.png"
     ]
   },
   {
@@ -10490,6 +11242,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20240410/Ezlink3000-1.png",
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20240410/Ezlink3000-1.png"
     ]
   },
   {
@@ -10529,6 +11285,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính hãng GoodWe (Tier 1)"
       }
+    ],
+    "image": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20230901/WiFi-LAN-2.0-1.png",
+    "images": [
+      "https://en.goodwe.com/Public/Uploads/uploadfile/images/20230901/WiFi-LAN-2.0-1.png"
     ]
   },
   {
@@ -10540,7 +11300,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha 5kW dòng S6 L-PLUS thế hệ mới, 2 MPPT (16A/16A), PV vào tới 160%, hỗ trợ pin lưu trữ 40–60V dòng sạc/xả 112A, quá tải 200% (10s), kèm WiFi.",
     "description": "Solis S6-EH1P5K-L-PLUS là biến tần Hybrid 1 pha 5kW tối ưu cho hộ gia đình sử dụng pin lưu trữ áp thấp 48V (40–60V). Thiết bị hỗ trợ vượt tải PV 160% (khuyến nghị tới 10kWp), quá tải đầu ra dự phòng 200% trong 10 giây, thời gian chuyển mạch chuẩn UPS dưới 10ms, tương thích máy phát điện và ghép song song mở rộng công suất lên tới 6 máy. Tích hợp sẵn WiFi Stick giám sát qua SolisCloud.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/1752160774732_d66a7603-8eca-43c7-9bff-c793c1dc258e-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -10592,6 +11352,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/1752160774732_d66a7603-8eca-43c7-9bff-c793c1dc258e-1.png"
     ]
   },
   {
@@ -10603,7 +11366,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha 6kW dòng S6 L-PLUS, 2 MPPT hiệu suất cao, PV vượt tải 160%, pin 40–60V dòng 135A, quá tải 200% (10s), chuyển mạch <10ms, kèm WiFi.",
     "description": "Solis S6-EH1P6K-L-PLUS cung cấp công suất danh định 6kW 1 pha cùng khả năng vượt tải PV 160%, đáp ứng hoàn hảo nhu cầu sử dụng điện gia đình cỡ trung. Hỗ trợ dòng sạc/xả pin 48V lên đến 135A, thời gian chuyển mạch <10ms không gián đoạn thiết bị nhạy cảm, ghép song song tới 6 máy và trang bị sẵn bộ phát WiFi kết nối SolisCloud.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/1752160774732_d66a7603-8eca-43c7-9bff-c793c1dc258e-2.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -10655,6 +11418,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/1752160774732_d66a7603-8eca-43c7-9bff-c793c1dc258e-2.png"
     ]
   },
   {
@@ -10666,7 +11432,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha 8kW dòng S6 L-PLUS dòng cao 21A/MPPT, PV vượt tải 160%, pin 40–60V dòng sạc/xả tới 190A, chuyển mạch <10ms, kèm WiFi.",
     "description": "Solis S6-EH1P8K-L-PLUS sở hữu công suất 8kW 1 pha với 2 MPPT hỗ trợ dòng DC đầu vào tới 21A tương thích các tấm pin 550W–700W+ thế hệ mới. Dòng sạc/xả pin áp thấp 40–60V đạt tới 190A giúp nạp đầy nhanh vào giờ nắng đỉnh và cấp tải mạnh mẽ khi mất lưới, hỗ trợ ghép song song tối đa 6 máy.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/1752160774732_d66a7603-8eca-43c7-9bff-c793c1dc258e-3.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -10718,6 +11484,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/1752160774732_d66a7603-8eca-43c7-9bff-c793c1dc258e-3.png"
     ]
   },
   {
@@ -10729,7 +11498,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha 10kW dòng S6 L-PLUS mạnh mẽ nhất phân khúc, 2 MPPT 4 chuỗi (21A/21A), PV khuyến nghị 20kW, pin 40–60V dòng 210A, kèm WiFi.",
     "description": "Solis S6-EH1P10K-L-PLUS là biến tần Hybrid 1 pha 10kW hiệu năng cao hỗ trợ 2 MPPT / 4 chuỗi PV dòng 21A mỗi chuỗi, tổng PV khả dụng 16kW (khuyến nghị 20kWp). Dòng sạc/xả pin lưu trữ 40–60V đạt tới 210A, tích hợp quản lý năng lượng AI TOU, chuyển mạch <10ms và khả năng ghép song song tối đa 6 bộ cho cả hệ thống 1 pha hoặc 3 pha.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/1752160774732_d66a7603-8eca-43c7-9bff-c793c1dc258e-4.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -10781,6 +11550,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/1752160774732_d66a7603-8eca-43c7-9bff-c793c1dc258e-4.png"
     ]
   },
   {
@@ -10792,7 +11564,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha công suất lớn 12kW thế hệ NV-YD-L, 3 MPPT / 6 chuỗi, vượt tải PV gấp 2 lần (24kW), pin 40–60V dòng 250A, IP66, kèm WiFi.",
     "description": "Solis S6-EH1P12K03-NV-YD-L thuộc thế hệ Hybrid 1 pha công suất cao tích hợp 3 MPPT / 6 chuỗi PV (tới 40A/MPPT) cho phép lắp đặt dàn pin mặt trời gấp đôi công suất AC (24kWp). Trang bị dòng sạc/xả pin 48V đạt tới 250A, chuyển mạch UPS siêu tốc (<4–10ms), chịu tải khởi động động cơ bơm/điều hòa 200% và ghép song song tới 6 máy.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/1752160774732_d66a7603-8eca-43c7-9bff-c793c1dc258e-5.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -10840,6 +11612,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/1752160774732_d66a7603-8eca-43c7-9bff-c793c1dc258e-5.png"
     ]
   },
   {
@@ -10851,7 +11626,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha 14kW thế hệ NV-YD-L, 3 MPPT / 6 chuỗi PV công suất lớn, PV Oversizing 2× (28kWp), pin 40–60V dòng 290A, IP66, kèm WiFi.",
     "description": "Solis S6-EH1P14K03-NV-YD-L mang lại công suất Hybrid 1 pha 14kW vượt trội với 3 MPPT độc lập (6 chuỗi PV đầu vào), cho phép cấu hình giàn pin mặt trời tới 28kWp. Dòng sạc/xả pin 48V lên đến 290A kết hợp cổng kết nối máy phát điện thông minh và chế độ chuyển mạch dự phòng <10ms, vận hành bền bỉ ngoài trời chuẩn IP66.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/1752160774732_d66a7603-8eca-43c7-9bff-c793c1dc258e.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -10899,6 +11674,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/1752160774732_d66a7603-8eca-43c7-9bff-c793c1dc258e.png"
     ]
   },
   {
@@ -10910,7 +11688,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha 16kW thế hệ NV-YD-L, 3 MPPT / 6 chuỗi, hỗ trợ PV gấp đôi 32kWp, pin 40–60V dòng sạc/xả 290A, ghép song song 6 máy, kèm WiFi.",
     "description": "Solis S6-EH1P16K03-NV-YD-L đáp ứng phụ tải 1 pha lên đến 16kW mà không cần nâng cấp lưới 3 pha. Với 3 MPPT (6 ngõ vào chuỗi PV) hỗ trợ PV Oversizing gấp 2 lần (32kWp), dòng sạc/xả pin 48V 290A và khả năng hòa lưới bám tải / chạy độc lập linh hoạt, thiết bị là lựa chọn hàng đầu cho các công trình 1 pha tải nặng.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/1752160774732_d66a7603-8eca-43c7-9bff-c793c1dc258e-6.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -10958,6 +11736,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/1752160774732_d66a7603-8eca-43c7-9bff-c793c1dc258e-6.png"
     ]
   },
   {
@@ -10969,7 +11750,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha công suất khủng 18kW dòng NV-YD-L, 3 MPPT / 6 chuỗi, PV Oversizing tới 36kWp, pin 40–60V dòng sạc/xả 320A, IP66, kèm WiFi.",
     "description": "Solis S6-EH1P18K03-NV-YD-L là dòng Hybrid 1 pha đầu bảng công suất 18kW giúp giải quyết triệt để bài toán phụ tải lớn trên lưới 1 pha. Thiết bị sở hữu 3 MPPT (6 chuỗi) tiếp nhận giàn PV lên tới 36kWp, dòng sạc/xả pin áp thấp 40–60V đạt đỉnh 320A, thời gian chuyển mạch cấp UPS và hỗ trợ ghép song song tối đa 6 bộ.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://vietnamsolar.vn/wp-content/uploads/2025/12/s6-eh1p18k03-nv-yd-l-inverter-hybrid-solis-18kw-1-pha-mat-truoc.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -11017,6 +11798,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://vietnamsolar.vn/wp-content/uploads/2025/12/s6-eh1p18k03-nv-yd-l-inverter-hybrid-solis-18kw-1-pha-mat-truoc.png"
     ]
   },
   {
@@ -11028,7 +11812,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha 8kW dùng pin áp thấp 40–60V, xuất lệch pha 100%, quá tải 200%, 2 MPPT hỗ trợ PV 160%, chuyển mạch <10ms, IP66, kèm WiFi.",
     "description": "Solis S6-EH3P8K02-NV-YD-L kết hợp ưu điểm lưới điện 3 pha 380/400V cùng khả năng sử dụng pin lưu trữ áp thấp 48V (40–60V) phổ thông, giúp tiết kiệm đáng kể chi phí đầu tư pin. Thiết bị hỗ trợ xuất công suất lệch pha 100% ở cả chế độ hòa lưới và dự phòng, chuyển mạch <10ms và ghép song song tới 6 máy.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/Bien-Tan-Inverter-Hybrid-Solis-8KW-3-Pha-S6-EH3P8K02-NV-YD-L.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -11076,6 +11860,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/Bien-Tan-Inverter-Hybrid-Solis-8KW-3-Pha-S6-EH3P8K02-NV-YD-L.png"
     ]
   },
   {
@@ -11087,7 +11874,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha 10kW pin áp thấp 40–60V, 2 MPPT, lệch pha 100%, PV vượt tải 160%, 2 cổng pin lưu trữ, IP66, ghép song song 6 máy, kèm WiFi.",
     "description": "Solis S6-EH3P10K02-NV-YD-L là dòng biến tần Hybrid 3 pha 10kW chạy pin lưu trữ áp thấp 48V (40–60V) thế hệ NV-YD-L. Trang bị 2 cổng kết nối pin độc lập, khả năng xuất lệch pha 100% cho từng pha 1 chiều tải gia đình, quá tải dự phòng lên tới 200% và kết nối thông minh với máy phát điện qua SolisCloud.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/Bien-Tan-Inverter-Hybrid-Solis-10KW-3-Pha-S6-EH3P10K02-NV-YD-L.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -11135,6 +11922,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/Bien-Tan-Inverter-Hybrid-Solis-10KW-3-Pha-S6-EH3P10K02-NV-YD-L.png"
     ]
   },
   {
@@ -11146,7 +11936,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha 12kW áp thấp 40–60V, 2 MPPT / 4 chuỗi (40A/40A), pin sạc/xả 250A (2 cổng), lệch pha 100%, chuyển mạch <10ms, IP66, kèm WiFi.",
     "description": "Solis S6-EH3P12K02-NV-YD-L sở hữu 2 MPPT / 4 chuỗi dòng lớn 40A/40A cùng công suất PV khả dụng 19.2kW (khuyến nghị tới 24kWp). Tích hợp 2 cổng pin áp thấp 40–60V tổng dòng sạc/xả tới 250A, hỗ trợ xuất lệch pha 100%, vận hành song song tối đa 6 máy và chuẩn bảo vệ IP66.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/Bien-Tan-Inverter-Hybrid-Solis-12KW-3-Pha-S6-EH3P12K02-NV-YD-L.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -11194,6 +11984,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/Bien-Tan-Inverter-Hybrid-Solis-12KW-3-Pha-S6-EH3P12K02-NV-YD-L.png"
     ]
   },
   {
@@ -11205,7 +11998,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha 15kW áp thấp 40–60V, 2 MPPT / 4 chuỗi (40A/40A), PV 24kW–30kWp, 2 cổng pin 48V dòng lớn, lệch pha 100%, IP66, kèm WiFi.",
     "description": "Solis S6-EH3P15K02-NV-YD-L mang đến sức mạnh Hybrid 3 pha 15kW tương thích hoàn toàn với các khối pin áp thấp 48V (40–60V) phổ biến trên thị trường. Hỗ trợ 2 MPPT / 4 chuỗi PV 40A/40A (tổng PV khả dụng 24kW, khuyến nghị tới 30kWp), cấp tải lệch pha 100%, chuyển mạch dự phòng <10ms và mở rộng song song lên tới 90kW.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/2024-05-28-150720_1716880040108-1-768x853-1-1.webp",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -11253,6 +12046,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/2024-05-28-150720_1716880040108-1-768x853-1-1.webp"
     ]
   },
   {
@@ -11264,7 +12060,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha áp thấp mạnh nhất 18kW, 2 MPPT / 4 chuỗi (40A/40A), PV max 28.8–36kWp, pin 40–60V dòng sạc/xả 320A (2 cổng), IP66, kèm WiFi.",
     "description": "Solis S6-EH3P18K02-NV-YD-L đạt công suất AC 18kW 3 pha trên nền tảng pin lưu trữ áp thấp 40–60V với dòng sạc/xả kỷ lục tới 320A qua 2 cổng pin. Hỗ trợ PV lắp đặt lên tới 36kWp (28.8kW khả dụng), xuất công suất lệch pha 100%, quá tải 200% và ghép song song tối đa 6 bộ tạo thành hệ microgrid lên tới 108kW.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://vietnamsolar.vn/wp-content/uploads/2025/12/s6-eh3p18k02-nv-yd-l-inverter-hybrid-solis-18kw-3-pha-mat-truoc.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -11312,6 +12108,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://vietnamsolar.vn/wp-content/uploads/2025/12/s6-eh3p18k02-nv-yd-l-inverter-hybrid-solis-18kw-3-pha-mat-truoc.png"
     ]
   },
   {
@@ -11323,7 +12122,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha 10kW áp cao (120–600V), 2 MPPT (16A/16A), PV tối đa 20kWp, pin sạc/xả 50A hiệu suất cao, chuyển mạch <10ms, IP66, kèm WiFi.",
     "description": "Solis S6-EH3P10K2-H là dòng biến tần Hybrid 3 pha điện áp cao (120–600V) nhỏ gọn cho biệt thự và văn phòng. Kiến trúc pin áp cao giúp giảm suy hao dây dẫn, tối ưu hiệu suất nạp/xả tới 50A (10kW), hỗ trợ PV đầu vào tới 20kWp, chuyển mạch cấp UPS <10ms và giám sát thông minh qua WiFi Stick kèm theo.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/solis-s6-eh3p-12-20k-h-2.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -11367,6 +12166,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/solis-s6-eh3p-12-20k-h-2.png"
     ]
   },
   {
@@ -11378,7 +12180,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha 12kW áp cao (120–800V), 4 MPPT dòng cao 4×20A, PV max 24kWp, pin HV 50A (12kW), chuyển mạch <10ms, IP66, kèm WiFi.",
     "description": "Solis S6-EH3P12K2-H trang bị 4 MPPT độc lập dòng 20A/MPPT cho khả năng đón nắng linh hoạt trên mọi góc mái và tương thích tấm pin công suất lớn. Dải điện áp pin HV rộng 120–800V (dòng sạc/xả 50A), công suất PV khuyến nghị tới 24kWp, hỗ trợ ghép song song mở rộng và đi kèm WiFi Stick.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/solis-s6-eh3p-12-20k-h-2.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -11422,6 +12224,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/solis-s6-eh3p-12-20k-h-2.png"
     ]
   },
   {
@@ -11433,7 +12238,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha 15kW áp cao (120–800V), 4 MPPT × 20A, tích hợp AI TOU/VPP/EMS, PV vượt tải 160% (24kWp), chuyển mạch <10ms, IP66, kèm WiFi.",
     "description": "Solis S6-EH3P15K-H tích hợp quản lý năng lượng AI tối ưu biểu giá theo giờ (TOU) & EMS thông minh. Thiết bị có 4 MPPT × 20A (PV khả dụng 24kW, khuyến nghị tới 30kWp), dải pin áp cao 120–800V dòng 50A, hỗ trợ lệch pha và chuyển mạch <10ms cực kỳ ổn định.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/solis-s6-eh3p-12-20k-h-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -11477,6 +12282,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/solis-s6-eh3p-12-20k-h-1.png"
     ]
   },
   {
@@ -11488,7 +12296,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha 20kW áp cao (120–800V), 4 MPPT × 20A, PV max 32–40kWp, AI TOU/VPP, pin HV 50A (20kW), chuyển mạch <10ms, IP66, kèm WiFi.",
     "description": "Solis S6-EH3P20K-H nâng tầm công suất Hybrid 3 pha lên 20kW với 4 MPPT × 20A tiếp nhận giàn pin mặt trời tới 40kWp (32kW khả dụng). Trang bị nền tảng AI tối ưu hóa phụ tải & giờ cao điểm (TOU/EMS), hỗ trợ pin HV 120–800V (20kW), xuất lệch pha linh hoạt và chuẩn IP66 ngoài trời.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/solis-s6-eh3p-12-20k-h.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -11532,6 +12340,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/solis-s6-eh3p-12-20k-h.png"
     ]
   },
   {
@@ -11543,7 +12354,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid C&I 3 pha 30kW áp cao, 3 MPPT / 6 chuỗi (40A/MPPT), PV 2× (60kWp), 2 cổng pin HV tổng 140A (70A+70A), màn hình LCD 7 inch, kèm WiFi.",
     "description": "Solis S6-EH3P30K-H là biến tần Hybrid công nghiệp (C&I) 30kW được trang bị 2 cổng kết nối pin HV độc lập (150–800V) tổng dòng sạc/xả lên tới 140A (70A+70A, công suất pin 33kW). Hỗ trợ 3 MPPT / 6 chuỗi PV cho phép vượt tải DC gấp đôi (60kWp), chịu quá tải Back-up 160% trong 2s, màn hình LCD 7 inch trực quan và ghép song song tới 6–10 máy.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/solis-s6-eh3p-30-50k-h-2.jpg",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -11591,6 +12402,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/solis-s6-eh3p-30-50k-h-2.jpg"
     ]
   },
   {
@@ -11602,7 +12416,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid C&I 3 pha 40kW áp cao, 4 MPPT / 8 chuỗi (40A/MPPT), PV 2× (80kWp), 2 cổng pin HV tổng 140A, LCD 7 inch, song song 6–10 máy, kèm WiFi.",
     "description": "Solis S6-EH3P40K-H cung cấp giải pháp lưu trữ thương mại-công nghiệp 40kW với 4 MPPT / 8 chuỗi PV dòng 20A/chuỗi (40A/MPPT) cho phép lắp tới 80kWp pin mặt trời. Thiết bị tích hợp 2 cổng pin áp cao 150–800V tổng dòng sạc/xả 140A (70A+70A), màn hình LCD 7 inch trực quan, cắt đỉnh phụ tải thông minh và ghép song song mở rộng quy mô lớn.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/solis-s6-eh3p-30-50k-h-1.jpg",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -11650,6 +12464,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/solis-s6-eh3p-30-50k-h-1.jpg"
     ]
   },
   {
@@ -11661,7 +12478,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid C&I 3 pha 50kW áp cao, 4 MPPT / 8 chuỗi (40A/MPPT), PV max 96–100kWp, 2 cổng pin HV tổng 140A (55kW), LCD 7 inch, kèm WiFi.",
     "description": "Solis S6-EH3P50K-H là dòng Hybrid 3 pha 50kW tiêu chuẩn vàng cho hệ thống điện mặt trời C&I có lưu trữ. Sở hữu 4 MPPT / 8 chuỗi (PV khả dụng 96kW / khuyến nghị 100kWp), 2 cổng pin áp cao 150–800V sạc/xả tới 140A (55kW), khả năng quá tải Back-up 160% (2s) và vận hành song song đa máy lên tới 500kW.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/solis-s6-eh3p-30-50k-h.jpg",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -11709,6 +12526,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/solis-s6-eh3p-30-50k-h.jpg"
     ]
   },
   {
@@ -11720,7 +12540,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid C&I 3 pha 60kW áp cao thế hệ nâng cấp, 4 MPPT / 8 chuỗi (21A/chuỗi), PV max 100–120kWp, 2 cổng pin HV 160A, bù cos phi động, kèm WiFi.",
     "description": "Solis S6-EH3P60K-H nâng công suất AC lên 60kW với khả năng hỗ trợ dòng 21A mỗi chuỗi trên 4 MPPT / 8 chuỗi (tổng PV tới 100–120kWp). Trang bị 2 cổng pin áp cao 150–800V tổng dòng sạc/xả tới 160A, tích hợp tính năng bù công suất phản kháng động giúp tối ưu hệ số công suất nhà máy và ghép song song mở rộng linh hoạt.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://vietnamsolar.vn/wp-content/uploads/2026/05/s6-eh3p60k-h-21a%E2%80%93inverter-hybrid-solis-60kw-3-pha-ap-cao-mat-truoc.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -11768,6 +12588,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://vietnamsolar.vn/wp-content/uploads/2026/05/s6-eh3p60k-h-21a%E2%80%93inverter-hybrid-solis-60kw-3-pha-ap-cao-mat-truoc.png"
     ]
   },
   {
@@ -11779,7 +12602,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid C&I công suất lớn 80kW với 10 MPPT / 20 chuỗi (21–42A), PV Oversizing 2×, 2 cổng pin HV 100A+100A (200A) tương thích cell 100–314Ah, AI TOU/VPP, kèm WiFi.",
     "description": "Solis S6-EH3P80K10-NV-YD-H là siêu phẩm Hybrid công nghiệp 80kW trang bị tới 10 MPPT độc lập (20 chuỗi PV đầu vào 21A–42A) hỗ trợ lắp đặt PV vượt tải gấp 2 lần (160kWp). Thiết kế 2 cổng pin HV độc lập 100A+100A (tổng 200A) tương thích đa dạng tủ pin cell 100Ah–314Ah, quá tải ngắn hạn 200% trong 200ms và tích hợp quản lý AI TOU/VPP.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/solis-s6-eh3p-75-125k10-nv-yd-h-2.jpg",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -11827,6 +12650,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/solis-s6-eh3p-75-125k10-nv-yd-h-2.jpg"
     ]
   },
   {
@@ -11838,7 +12664,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid C&I 99.9kW chuẩn ngưỡng dưới 100kW, 10 MPPT / 20 chuỗi (21–42A), PV 2× (~200kWp), 2 cổng pin HV 100A+100A (200A), AI TOU/VPP, kèm WiFi.",
     "description": "Solis S6-EH3P99.9K10-NV-YD-H đạt công suất 99.9kW tối ưu cho phân khúc dự án dưới 100kW AC, trang bị 10 MPPT / 20 chuỗi (21A–42A) hỗ trợ lắp đặt PV gấp đôi (~200kWp). Sở hữu 2 cổng pin HV độc lập 100A+100A (200A) tương thích mọi tủ pin 100–314Ah, quá tải 200% (200ms) và nền tảng AI TOU/VPP.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/solis-s6-eh3p-75-125k10-nv-yd-h-1.jpg",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -11886,6 +12712,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/solis-s6-eh3p-75-125k10-nv-yd-h-1.jpg"
     ]
   },
   {
@@ -11897,7 +12726,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid C&I công suất đỉnh 125kW, 10 MPPT / 20 chuỗi (21–42A), PV 2× (250kWp), 2 cổng pin HV độc lập 100A+100A (200A) cho cell 100–314Ah, AI TOU/VPP, kèm WiFi.",
     "description": "Solis S6-EH3P125K10-NV-YD-H là biến tần Hybrid công nghiệp công suất lớn nhất dòng S6 đạt 125kW AC 3 pha, tích hợp 10 MPPT / 20 chuỗi (21A/chuỗi, 42A/MPPT) cho phép lắp đặt dàn PV lên tới 250kWp. Hệ thống hỗ trợ 2 cổng pin HV độc lập 100A+100A (200A) tương thích cell dung lượng lớn 100–314Ah, chịu quá tải 200% trong 200ms và tối ưu hóa vận hành AI TOU/VPP.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://nbenergy.com.vn/wp-content/uploads/2026/11/solis-s6-eh3p-75-125k10-nv-yd-h.jpg",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -11945,6 +12774,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Solis (Tier 1)"
       }
+    ],
+    "images": [
+      "https://nbenergy.com.vn/wp-content/uploads/2026/11/solis-s6-eh3p-75-125k10-nv-yd-h.jpg"
     ]
   },
   {
@@ -11956,7 +12788,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Pin Lưu Trữ ESS",
     "shortDesc": "Hệ thống lưu trữ C&I All-in-One SolisStorage EverCore tích hợp sẵn Hybrid Inverter 3 pha 125kW & tủ pin LFP 261kWh (cell 314Ah), bảo vệ an toàn 15 lớp, PV 2×, AI TOU/VPP.",
     "description": "SolisStorage EverCore 125kW/261kWh là trạm lưu trữ năng lượng thương mại-công nghiệp (C&I BESS) thiết kế hợp nhất All-in-One kết hợp hoàn chỉnh biến tần Hybrid 3 pha Solis 125kW (2× PV Oversizing, 21A/chuỗi) và hệ pin LFP 261kWh sử dụng cell 314Ah mật độ cao. Trang bị hệ thống làm mát khí cưỡng bức tối ưu, cơ chế bảo vệ an toàn 15 lớp (dập cháy tự động, chống nhiệt lan), chuyển mạch <10ms và điều phối AI TOU/VPP qua SolisCloud.",
-    "image": "/src/assets/images/product_solax_battery_1795829403265.jpg",
+    "image": "https://storage-official-website.oss-eu-central-1.aliyuncs.com/solisstorage/products/EverCore-(100-261)kWh-(50-125)kW-NV/home-pc_20260209135309.jpg",
     "warranty": "Bảo hành chính hãng 10 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -12000,6 +12832,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng SolisStorage (Tier 1)"
       }
+    ],
+    "images": [
+      "https://storage-official-website.oss-eu-central-1.aliyuncs.com/solisstorage/products/EverCore-(100-261)kWh-(50-125)kW-NV/home-pc_20260209135309.jpg"
     ]
   },
   {
@@ -12011,7 +12846,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha 3kW dòng SG04LP1 gọn nhẹ, 1 MPPT (18A), pin lưu trữ 40–60V dòng sạc/xả 70A, màn hình cảm ứng màu, IP65, kèm WiFi & phụ kiện.",
     "description": "Deye SUN-3K-SG04LP1-EU-SM1 là dòng biến tần Hybrid 1 pha 3kW áp thấp 48V (40–60V) lý tưởng cho hộ gia đình nhỏ và tải thiết yếu. Hỗ trợ 1 MPPT 18A, dòng sạc/xả pin 70A, màn hình LCD cảm ứng màu trực quan, chuẩn IP65 chống nước bụi, tích hợp cổng máy phát điện, cài đặt 6 khung giờ sạc/xả và ghép song song tới 16 máy.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-3.6-6K-SG04LP1-EU-SM2.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -12059,6 +12894,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-3.6-6K-SG04LP1-EU-SM2.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-3.6-6K-SG04LP1-EU-SM24.png"
     ]
   },
   {
@@ -12070,7 +12909,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha 5kW dòng SG04LP1 quốc dân, 2 MPPT (18A+18A), pin lưu trữ 40–60V dòng sạc/xả 120A, LCD cảm ứng, IP65, kèm WiFi & phụ kiện.",
     "description": "Deye SUN-5K-SG04LP1-EU-SM2 là model Hybrid 1 pha 5kW bán chạy hàng đầu nhờ độ bền cao và khả năng tương thích pin 48V rộng rãi. Trang bị 2 MPPT độc lập (18A+18A), dòng sạc/xả pin đạt 120A, hỗ trợ AC Coupling, cổng Generator/Smart Load thông minh, ghép song song 16 máy và màn hình cảm ứng màu trực quan.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-3.6-6K-SG04LP1-EU-SM2.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -12118,6 +12957,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-3.6-6K-SG04LP1-EU-SM2.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-3.6-6K-SG04LP1-EU-SM24.png"
     ]
   },
   {
@@ -12129,7 +12972,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha 5kW dòng SG05LP1 thế hệ nâng cấp, 2 MPPT (18A+18A), pin 40–60V dòng 120A, tối ưu tản nhiệt & chống ồn, IP65, kèm WiFi.",
     "description": "Deye SUN-5K-SG05LP1-EU-SM2-P thuộc thế hệ SG05 mới với thiết kế tối ưu khả năng tản nhiệt, vận hành êm ái và bo mạch nâng cấp. Trang bị 2 MPPT (18A+18A, Isc 27A+27A), dòng sạc/xả pin 48V lên đến 120A, chuyển mạch UPS <4–10ms, cổng kết nối máy phát điện và ghép song song tới 16 thiết bị.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/06/30/518c56c84a8f431dbcb55ba62258c04a.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -12177,6 +13020,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/06/30/518c56c84a8f431dbcb55ba62258c04a.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/06/30/9f70db5fbd7848668383ac05e4a68a7d.png"
     ]
   },
   {
@@ -12188,7 +13035,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha 6kW dòng SG04LP1, 2 MPPT (18A+18A), pin lưu trữ 40–60V dòng sạc/xả lớn 135A, LCD cảm ứng màu, IP65, kèm WiFi & phụ kiện.",
     "description": "Deye SUN-6K-SG04LP1-EU-SM2 nâng công suất AC danh định lên 6kW với 2 MPPT độc lập (18A+18A) và dòng sạc/xả pin áp thấp 48V lên tới 135A. Máy hỗ trợ lắp đặt PV tới 7.8–9kWp, tích hợp đầy đủ tính năng hòa lưới bám tải, chạy độc lập Off-grid, điều khiển Smart Load/Generator và kèm WiFi Stick.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-3.6-6K-SG04LP1-EU-SM2.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -12236,6 +13083,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-3.6-6K-SG04LP1-EU-SM2.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-3.6-6K-SG04LP1-EU-SM24.png"
     ]
   },
   {
@@ -12247,7 +13098,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha 6kW thế hệ SG05 mới nhất, 2 MPPT dòng cao, pin lưu trữ 40–60V dòng sạc/xả 135A, tối ưu AC Coupling, IP65, kèm WiFi & phụ kiện.",
     "description": "Deye SUN-6K-SG05LP1-EU-SM2-P thuộc dòng SG05 thế hệ mới sở hữu công suất 6kW 1 pha, 2 MPPT độc lập và dòng sạc/xả pin 48V đạt 135A. Thiết bị tích hợp màn hình cảm ứng màu, hỗ trợ ghép song song tối đa 16 máy cho phép mở rộng lên hệ 1 pha hoặc 3 pha dễ dàng, vận hành bền bỉ chuẩn IP65.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/06/30/518c56c84a8f431dbcb55ba62258c04a.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -12295,6 +13146,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/06/30/518c56c84a8f431dbcb55ba62258c04a.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/06/30/9f70db5fbd7848668383ac05e4a68a7d.png"
     ]
   },
   {
@@ -12306,7 +13161,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha 8kW dòng SG05LP1 dòng PV cực lớn (32A+32A / 4 chuỗi), pin 40–60V dòng sạc/xả 190A, IP65, ghép song song 16 máy, kèm WiFi.",
     "description": "Deye SUN-8K-SG05LP1-EU-SM2-P mang lại công suất mạnh mẽ 8kW 1 pha với 2 MPPT hỗ trợ dòng PV tối đa 32A+32A (4 chuỗi đầu vào) cho phép lắp dàn pin lớn mà không bị nghẽn dòng. Dòng sạc/xả pin 48V lên đến 190A, hỗ trợ quá tải dự phòng cao, chuẩn IP65 ngoài trời và tích hợp sẵn WiFi Stick.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/06/30/518c56c84a8f431dbcb55ba62258c04a.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -12354,6 +13209,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/06/30/518c56c84a8f431dbcb55ba62258c04a.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/06/30/9f70db5fbd7848668383ac05e4a68a7d.png"
     ]
   },
   {
@@ -12365,7 +13224,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha 12kW sở hữu 3 MPPT / 6 chuỗi (26A+26A+26A), pin 40–60V dòng sạc/xả 250A, LCD cảm ứng màu, IP65, kèm WiFi & phụ kiện.",
     "description": "Deye SUN-12K-SG02LP1-EU-AM3-P là giải pháp Hybrid 1 pha 12kW cao cấp với tới 3 MPPT độc lập (6 chuỗi PV 26A/MPPT), đáp ứng hoàn hảo mái nhà phức tạp nhiều hướng nắng. Trang bị dòng sạc/xả pin lưu trữ 48V lên đến 250A, chuyển mạch dự phòng <4–10ms và khả năng ghép song song tối đa 16 máy.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/07/21/12-18.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -12409,6 +13268,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/07/21/12-18.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/07/21/13.png"
     ]
   },
   {
@@ -12420,7 +13283,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 1 pha công suất khủng 16kW, 3 MPPT / 6 chuỗi (32A×3 = 96A), pin 40–60V dòng sạc/xả 290A, IP65, ghép song song 16 máy, kèm WiFi.",
     "description": "Deye SUN-16K-SG01LP1-EU-AM3-P là dòng Hybrid 1 pha áp thấp công suất đầu bảng 16kW trang bị 3 MPPT / 6 chuỗi (32A×3, tổng dòng PV tới 96A) và dòng sạc/xả pin 48V cực đại 290A. Thiết bị giải quyết trọn vẹn bài toán phụ tải nặng trên hệ lưới 1 pha, hỗ trợ AC Coupling và ghép song song tới 16 máy.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/07/21/12-18.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -12464,6 +13327,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/07/21/12-18.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/07/21/13.png"
     ]
   },
   {
@@ -12475,7 +13342,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha 8kW dòng SG05LP3 chạy pin áp thấp 40–60V (190A), xuất lệch pha 100%, 2 MPPT (20A+20A), LCD cảm ứng, IP65, kèm WiFi.",
     "description": "Deye SUN-8K-SG05LP3-EU-SM2 thuộc dòng SG05LP3 3 pha áp thấp thế hệ mới sử dụng pin 48V (40–60V) phổ biến với dòng sạc/xả tới 190A. Thiết bị hỗ trợ xuất công suất lệch pha 100% trên từng pha ở chế độ hòa lưới lẫn dự phòng, 2 MPPT 20A+20A, ghép song song tới 10 máy và chuẩn IP65 ngoài trời.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-3-12K-SG05LP3-EU-SM2.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -12519,6 +13386,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-3-12K-SG05LP3-EU-SM2.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/12/05/1.png"
     ]
   },
   {
@@ -12530,7 +13401,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha 10kW dòng SG05LP3 áp thấp 40–60V (210A), xuất lệch pha 100%, 2 MPPT 20A+20A, LCD cảm ứng màu, IP65, kèm WiFi & phụ kiện.",
     "description": "Deye SUN-10K-SG05LP3-EU-SM2 cung cấp công suất Hybrid 3 pha 10kW với khả năng xuất lệch pha 100% linh hoạt và dòng sạc/xả pin 48V lên tới 210A. Thế hệ SG05LP3 nâng cấp khả năng tản nhiệt, 2 MPPT dòng 20A+20A (tối ưu tấm pin công suất cao), chuyển mạch dự phòng <4–10ms và ghép song song tới 10 máy.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-3-12K-SG05LP3-EU-SM2.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -12574,6 +13445,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-3-12K-SG05LP3-EU-SM2.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/12/05/1.png"
     ]
   },
   {
@@ -12585,7 +13460,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha 12kW dòng SG05LP3 mới, pin 40–60V dòng sạc/xả 240A, lệch pha 100%, 2 MPPT 20A+20A, LCD cảm ứng màu, IP65, kèm WiFi.",
     "description": "Deye SUN-12K-SG05LP3-EU-SM2 là phiên bản nâng cấp của dòng 12kW 3 pha áp thấp trứ danh của Deye. Tích hợp 2 MPPT 20A+20A, dòng sạc/xả pin 48V đạt 240A, hỗ trợ xuất công suất lệch pha 100%, AC Coupling, cổng Generator/Smart Load và vận hành song song tới 10 máy.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-3-12K-SG05LP3-EU-SM2.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -12629,6 +13504,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-3-12K-SG05LP3-EU-SM2.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/12/05/1.png"
     ]
   },
   {
@@ -12640,7 +13519,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha 16kW áp thấp dòng lớn, 2 MPPT / 4 chuỗi (36A+36A), 2 cổng pin 48V dòng tới 290A, lệch pha 100%, IP65, kèm WiFi & phụ kiện.",
     "description": "Deye SUN-16K-SG05LP3-EU-SM2 là biến tần Hybrid 3 pha công suất lớn 16kW chạy pin áp thấp 40–60V với 2 cổng đấu nối pin độc lập (dòng sạc/xả tới 290A). Trang bị 2 MPPT / 4 chuỗi PV dòng cao 36A+36A (Isc 54A+54A), xuất tải lệch pha 100%, màn hình cảm ứng màu và ghép song song tới 10 máy.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/01/16/14-20k-sg05lp3-eu-sm2.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -12684,6 +13563,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/01/16/14-20k-sg05lp3-eu-sm2.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/01/16/14-20k-sg05lp3-eu-sm2-2.png"
     ]
   },
   {
@@ -12695,7 +13578,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Hybrid 3 pha áp thấp mạnh nhất 20kW, 2 MPPT / 4 chuỗi (36A+36A), 2 cổng pin 48V dòng sạc/xả 350A, lệch pha 100%, IP65, kèm WiFi.",
     "description": "Deye SUN-20K-SG05LP3-EU-SM2 đạt công suất danh định 20kW 3 pha trên nền tảng pin 48V (40–60V) với dòng sạc/xả kỷ lục tới 350A qua 2 cổng pin riêng biệt. Hỗ trợ 2 MPPT / 4 chuỗi dòng 36A+36A, xuất công suất lệch pha 100%, AC Coupling, cổng máy phát điện và ghép song song tới 10 máy.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/01/16/14-20k-sg05lp3-eu-sm2.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -12739,6 +13622,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/01/16/14-20k-sg05lp3-eu-sm2.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/01/16/14-20k-sg05lp3-eu-sm2-2.png"
     ]
   },
   {
@@ -12750,7 +13637,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần Off-Grid 1 pha Deye 6kW (1 MPPT dòng cao 36A / Isc 54A), pin lưu trữ 40–60V dòng sạc/xả 135A, tối ưu chạy độc lập không nối lưới, kèm WiFi.",
     "description": "Deye SUN-6K-OG02LP1-EU-AM1 là biến tần độc lập Off-Grid 6kW chuyên dụng cho khu vực chưa có điện lưới hoặc cần hệ thống dự phòng hoàn toàn tách biệt lưới điện. Hỗ trợ MPPT điện áp rộng dòng lớn tới 36A (ngắn mạch 54A), dòng sạc/xả pin 48V mạnh mẽ 135A, cho phép kết hợp máy phát điện và đi kèm WiFi Stick.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2026/05/11/6KW-OG03819-smeB.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -12794,6 +13681,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2026/05/11/6KW-OG03819-smeB.png",
+      "https://www.deyeinverter.com/deyeinverter/2026/05/06/6KW-OG03779.png"
     ]
   },
   {
@@ -12805,7 +13696,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần hòa lưới bám tải 1 pha 3kW gọn nhẹ, 1 MPPT (20A), Max PV 550V, khởi động sớm 80V, hiệu suất 97.5%, hỗ trợ Zero-Export, IP65, kèm WiFi.",
     "description": "Deye SUN-3K-G04P1-EU-AM1 là biến tần hòa lưới bám tải 1 pha 3kW nhỏ gọn với ngưỡng điện áp khởi động siêu thấp chỉ 80V (dải MPPT 70–500V). Hỗ trợ 1 MPPT dòng cao 20A (tương thích tấm pin 550W–700W+), công suất PV đầu vào tới 3.9kWp, tích hợp chức năng Zero-Export chống phát ngược khi lắp cùng Meter/CT và đi kèm WiFi Stick.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/01/18/1-4-g04p1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -12849,6 +13740,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/01/18/1-4-g04p1.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/01/18/1-4-g04p1-2.png"
     ]
   },
   {
@@ -12860,7 +13755,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần hòa lưới bám tải 1 pha 5kW dòng G05 mới, 2 MPPT (18A+18A), Max PV 7.5kWp, khởi động 80V, hỗ trợ Zero-Export, IP65, kèm WiFi & phụ kiện.",
     "description": "Deye SUN-5K-G05P1-EU-AM2 thuộc thế hệ G05 hòa lưới bám tải 1 pha 5kW với 2 MPPT độc lập (18A+18A), cho phép lắp giàn pin mặt trời lên tới 7.5kWp (150%). Khởi động từ điện áp 80V, hiệu suất cao, hỗ trợ chức năng bám tải Zero-Export qua đồng hồ Eastron SDM230/CT và đi kèm sẵn bộ phát WiFi.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2026/06/30/5KW-G05bip1011.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -12904,6 +13799,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2026/06/30/5KW-G05bip1011.png",
+      "https://www.deyeinverter.com/deyeinverter/2026/06/30/5KW-G05bip1012.png"
     ]
   },
   {
@@ -12915,7 +13814,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần hòa lưới bám tải 1 pha 6kW dòng G05 mới, 2 MPPT (18A+18A), PV max 9kWp, khởi động 80V, hỗ trợ Zero-Export, IP65, kèm WiFi & phụ kiện.",
     "description": "Deye SUN-6K-G05P1-EU-AM2 mang lại công suất 6kW 1 pha cùng khả năng tiếp nhận PV tới 9kWp trên 2 MPPT độc lập (18A+18A). Máy hoạt động êm ái không quạt ồn, chống nước bụi chuẩn IP65, hỗ trợ chống phát ngược Zero-Export chính xác và đi kèm sẵn WiFi Stick.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2026/06/30/5KW-G05bip1011.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -12959,6 +13858,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2026/06/30/5KW-G05bip1011.png",
+      "https://www.deyeinverter.com/deyeinverter/2026/06/30/5KW-G05bip1012.png"
     ]
   },
   {
@@ -12970,7 +13873,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần hòa lưới bám tải 1 pha 8kW, 2 MPPT / 3 chuỗi (18A+26A), PV max 12kWp, khởi động 80V, hỗ trợ Zero-Export, IP65, kèm WiFi & phụ kiện.",
     "description": "Deye SUN-8K-G02P1-EU-AM2 sở hữu 2 MPPT / 3 chuỗi PV đầu vào (18A + 26A) giúp mở rộng giàn pin mặt trời lên tới 12kWp trên lưới 1 pha. Thiết bị có dải điện áp MPPT rộng 70–500V (khởi động 80V), hỗ trợ bám tải Zero-Export mượt mà, chuẩn IP65 và đi kèm WiFi Stick.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/01/16/sun-91010-5k.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -13014,6 +13917,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/01/16/sun-91010-5k.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/01/16/sun-91010-5k-2.png"
     ]
   },
   {
@@ -13025,7 +13932,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần hòa lưới bám tải 1 pha 10kW, 2 MPPT / 4 chuỗi (26A+26A), PV max 15kWp, khởi động 80V, hỗ trợ Zero-Export, IP65, kèm WiFi & phụ kiện.",
     "description": "Deye SUN-10K-G02P1-EU-AM2 là giải pháp hòa lưới bám tải 1 pha công suất lớn 10kW với 2 MPPT / 4 chuỗi PV dòng cao (26A+26A, Isc 39A+39A) tiếp nhận giàn pin mặt trời tới 15kWp. Tích hợp chống phát ngược Zero-Export, bảo vệ sét lan truyền DC/AC Type II, chuẩn IP65 và kèm WiFi Stick.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/01/16/sun-91010-5k.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -13069,6 +13976,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/01/16/sun-91010-5k.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/01/16/sun-91010-5k-2.png"
     ]
   },
   {
@@ -13080,7 +13991,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần hòa lưới bám tải 3 pha 10kW thế hệ G06P3, 2 MPPT (20A+20A), Max DC 1100V, khởi động 140V, hỗ trợ Zero-Export, IP65, kèm WiFi & phụ kiện.",
     "description": "Deye SUN-10K-G06P3-EU-BM2-P1 thuộc dòng hòa lưới 3 pha G06 thế hệ mới công suất 10kW, sở hữu 2 MPPT dòng 20A+20A tương thích tấm pin công suất cao. Dải điện áp MPPT siêu rộng 120–1000V (Max 1100V), tích hợp chống phát ngược Zero-Export qua Meter Eastron 3 pha, chuẩn IP65 và đi kèm WiFi Stick.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/05/06/5.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -13124,6 +14035,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/05/06/5.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/05/06/1.png"
     ]
   },
   {
@@ -13135,7 +14050,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần hòa lưới bám tải 3 pha 15kW thế hệ G06P3, 2 MPPT / 3 chuỗi (20A+26A), Max DC 1100V, khởi động 140V, IP65, hỗ trợ Zero-Export, kèm WiFi.",
     "description": "Deye SUN-15K-G06P3-EU-BM2-P1 mang đến hiệu suất vượt trội trên hệ 3 pha 15kW với 2 MPPT / 3 chuỗi PV đầu vào (20A + 26A). Dải điện áp làm việc 120–1000V giúp khởi động sớm và thu tối đa năng lượng bức xạ, hỗ trợ bám tải Zero-Export, chuẩn IP65 và đi kèm WiFi Stick.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/05/06/5.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -13179,6 +14094,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/05/06/5.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/05/06/1.png"
     ]
   },
   {
@@ -13190,7 +14109,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần hòa lưới bám tải 3 pha 20kW dòng G05 thương mại, 2 MPPT / 4 chuỗi (26A+26A), Max DC 1100V, hiệu suất cao, hỗ trợ Zero-Export, IP65, kèm WiFi.",
     "description": "Deye SUN-20K-G05 là dòng biến tần hòa lưới 3 pha 20kW tin cậy cho nhà xưởng nhỏ và tòa nhà thương mại. Trang bị 2 MPPT / 4 chuỗi (26A+26A), dải MPPT 200–1000V (Max 1100V), tích hợp giám sát từng chuỗi thông minh, chống sét Type II AC/DC và hỗ trợ bám tải Zero-Export chính xác.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-18-25K-G051.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -13234,6 +14153,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-18-25K-G051.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-18-25K-G055.png"
     ]
   },
   {
@@ -13245,7 +14168,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần hòa lưới bám tải 3 pha 30kW C&I dòng G04, 2 MPPT / 6 chuỗi dòng cực lớn (40A+40A), Max DC 1100V, hỗ trợ Zero-Export, IP65, kèm WiFi.",
     "description": "Deye SUN-30K-G04 được thiết kế cho các dự án thương mại-công nghiệp 30kW với 2 MPPT / 6 chuỗi PV dòng lớn 40A+40A. Hỗ trợ giàn pin mặt trời lên tới 39–45kWp, tích hợp chống phát ngược Zero-Export qua RS485, chống sét DC/AC Type II và kèm WiFi Stick.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-30-36K-G041.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -13289,6 +14212,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-30-36K-G041.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-30-36K-G045.png"
     ]
   },
   {
@@ -13300,7 +14227,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần hòa lưới bám tải 3 pha 50kW C&I dòng G04, 4 MPPT / 12 chuỗi (40A×4), Max DC 1100V, giám sát từng chuỗi thông minh, IP65, kèm WiFi.",
     "description": "Deye SUN-50K-G04 là dòng biến tần hòa lưới công nghiệp 50kW trang bị 4 MPPT / 12 chuỗi PV (40A×4) mang lại khả năng chia tải đồng đều và chống sụt áp do che bóng cục bộ. Hỗ trợ bám tải Zero-Export công nghiệp qua RS485/CT ngoài, chống sét DC/AC Type II và chống PID tùy chọn.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-40-50K-G044.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -13344,6 +14271,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-40-50K-G044.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-40-50K-G045.png"
     ]
   },
   {
@@ -13355,7 +14286,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần hòa lưới bám tải 3 pha 60kW dòng G04P3 cao cấp, 4 MPPT / 12 chuỗi (40A×4), Max DC 1100V, bù công suất phản kháng, IP65, kèm WiFi.",
     "description": "Deye SUN-60K-G04P3-EU-AM4 mang đến công suất 60kW AC 3 pha với 4 MPPT / 12 chuỗi (40A×4), hiệu suất tối đa lên tới 98.7%. Hỗ trợ bám tải Zero-Export chính xác cao qua Eastron SDM630 MCT hoặc tủ điều khiển tổng, bảo vệ toàn diện chuẩn IP65 và giám sát từ xa qua Deye Cloud.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2024/10/31/16-2.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Đặt hàng trước",
     "specs": [
@@ -13399,6 +14330,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2024/10/31/16-2.png",
+      "https://www.deyeinverter.com/deyeinverter/2024/10/31/13-2.png"
     ]
   },
   {
@@ -13410,7 +14345,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần hòa lưới bám tải 3 pha 80kW C&I dòng G04P3, 4 MPPT / 16 chuỗi dòng siêu lớn (60A×4), Max DC 1100V, chống PID, IP65, kèm WiFi.",
     "description": "Deye SUN-80K-G04P3-EU-AM4 sở hữu 4 MPPT độc lập / 16 chuỗi PV (60A mỗi MPPT) giúp thu nhận năng lượng cực đại từ giàn pin công nghiệp lên tới 104–120kWp. Hỗ trợ giám sát từng string thông minh, chức năng Zero-Export chống phát ngược công nghiệp, chuẩn IP65 và đi kèm WiFi Stick.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2024/10/31/16-2.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -13454,6 +14389,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2024/10/31/16-2.png",
+      "https://www.deyeinverter.com/deyeinverter/2024/10/31/13-2.png"
     ]
   },
   {
@@ -13465,7 +14404,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần hòa lưới bám tải 3 pha 110kW C&I dòng G03, 6 MPPT / 24 chuỗi (40A×6), hiệu suất tới 98.8%, giám sát string, IP65, kèm WiFi & phụ kiện.",
     "description": "Deye SUN-110K-G03 là dòng biến tần công nghiệp 110kW phổ biến cho các mái nhà xưởng khu công nghiệp, trang bị 6 MPPT / 24 chuỗi PV (40A×6). Thiết bị tích hợp giám sát từng chuỗi thông minh, chức năng Zero-Export chống phát ngược công nghiệp, chuẩn IP65, chống sét Type II và đi kèm WiFi Stick.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-70-110K-G031.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -13509,6 +14448,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-70-110K-G031.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/12/05/SUN-70-110K-G035.png"
     ]
   },
   {
@@ -13520,7 +14463,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Biến tần hòa lưới 3 pha công suất siêu lớn 136kW, 8 MPPT / 32 chuỗi (40A×8), Max DC 1100V, hiệu suất 98.8%, giám sát string, IP65, kèm WiFi.",
     "description": "Deye SUN-136K-G01P3 (SUN-136K-G01P3-EU-AM8) là dòng biến tần hòa lưới chuỗi công suất lớn nhất 136kW AC trang bị tới 8 MPPT / 32 chuỗi đầu vào (40A×8) và dải điện áp Max DC 1100V. Hiệu suất đạt tới 98.8%, tích hợp giám sát string thông minh, chống sét DC/AC Type II, chuẩn IP65 và đi kèm WiFi Stick.",
-    "image": "/src/assets/images/product_solax_ongrid_1795829401103.jpg",
+    "image": "https://www.deyeinverter.com/deyeinverter/2025/01/16/136kw-1.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Đặt hàng trước",
     "specs": [
@@ -13564,6 +14507,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Deye (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://www.deyeinverter.com/deyeinverter/2025/01/16/136kw-1.png",
+      "https://www.deyeinverter.com/deyeinverter/2025/01/16/136kw-2.png"
     ]
   },
   {
@@ -13615,6 +14562,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Eastron (CO/CQ Đầy Đủ)"
       }
+    ],
+    "image": "https://eastron-europe.sirv.com/SDM230-MODBUS-NEW/STILLS/SDM230-MODBUS-FRONTVIEW.jpg",
+    "images": [
+      "https://eastron-europe.sirv.com/SDM230-MODBUS-NEW/STILLS/SDM230-MODBUS-FRONTVIEW.jpg"
     ]
   },
   {
@@ -13666,6 +14617,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Eastron (CO/CQ Đầy Đủ)"
       }
+    ],
+    "image": "https://www.eastrongroup.com/eastrongroup/2022/11/24/dm6a9940.jpg",
+    "images": [
+      "https://www.eastrongroup.com/eastrongroup/2022/11/24/dm6a9940.jpg"
     ]
   },
   {
@@ -13717,6 +14672,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Eastron (CO/CQ Đầy Đủ)"
       }
+    ],
+    "image": "https://eastron-europe.sirv.com/SDM630-Modbus-V2/Stills/Eastron-SDM630-Modbus-V2.jpg",
+    "images": [
+      "https://eastron-europe.sirv.com/SDM630-Modbus-V2/Stills/Eastron-SDM630-Modbus-V2.jpg"
     ]
   },
   {
@@ -13768,6 +14727,10 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng Eastron (CO/CQ Đầy Đủ)"
       }
+    ],
+    "image": "https://eastron-europe.sirv.com/SDM630MCT-V2/Stills/Eastron-SDM630MCT-V2.jpg?scale.option=fill&w=400&h=0",
+    "images": [
+      "https://eastron-europe.sirv.com/SDM630MCT-V2/Stills/Eastron-SDM630MCT-V2.jpg?scale.option=fill&w=400&h=0"
     ]
   },
   {
@@ -13779,7 +14742,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid 1 pha SVE HB-SVE 1P/6K Plus chuẩn chống nước IP65, 2 MPPT hỗ trợ PV tối đa 12kWp (9kW thu được), sạc/xả pin 40–60V dòng 135A, On-grid/Backup 6kW.",
     "description": "SVE HB-SVE 1P/6K Plus là biến tần Hybrid 1 pha áp thấp thế hệ mới trang bị vỏ nhôm nguyên khối chuẩn IP65 lắp đặt bền bỉ cả trong nhà lẫn ngoài trời. Máy sở hữu 2 kênh MPPT 18A/18A hỗ trợ lắp đặt PV lên tới 12kWp (thu DC 9kW), công suất hòa lưới và dự phòng Back-up 6kW (tối đa 6.6kVA), tương thích pin Lithium/Acquy 48V (40–60V) với dòng sạc/xả 135A cùng màn hình và ứng dụng tiếng Việt thân thiện.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://dakiatech.com/wp-content/uploads/2025/09/Inverter-Hybrid-SVE-6KW-HB-SVE-1P6K-Plus-%E2%80%93-IP65-1.jpg",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -13819,6 +14782,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng SVE (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://dakiatech.com/wp-content/uploads/2025/09/Inverter-Hybrid-SVE-6KW-HB-SVE-1P6K-Plus-%E2%80%93-IP65-1.jpg"
     ]
   },
   {
@@ -13830,7 +14796,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Off-Grid Luxpower GETA-LB-EU 3.6K hệ 24V công suất 3.600W, 1 MPPT 4kW 18A, dòng sạc/xả pin lên tới 100A/140A, hỗ trợ Acquy/Lithium 24V, kèm Wifi & CT.",
     "description": "LuxpowerTek GETA-LB-EU 3.6K/24V là dòng biến tần độc lập (Off-Grid) nhỏ gọn chuyên dùng cho hệ thống lưu trữ 24V dân dụng, nhà vườn, homestay và xe dã ngoại. Thiết bị tích hợp 1 bộ sạc MPPT công suất PV tối đa 4.000W (dòng 18A, Max PV 500VDC), công suất ngõ ra On-grid/Back-up 3.600W, hỗ trợ sạc/xả 100A/140A với pin Lithium hoặc ắc quy chì 24V, đi kèm Wifi và CT.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://codienhaiau.com/wp-content/uploads/2026/05/bien-tan-luu-tru-luxpower-geta-lb-eu-3-6k-24v-1-pha.jpg",
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -13870,6 +14836,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng LuxpowerTek (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://codienhaiau.com/wp-content/uploads/2026/05/bien-tan-luu-tru-luxpower-geta-lb-eu-3-6k-24v-1-pha.jpg"
     ]
   },
   {
@@ -13881,7 +14850,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid phổ thông Luxpower SNA5000-WPV 5kW 1 pha, 2 MPPT 8kW, sạc/xả 5kW/110A với pin Lithium/Acquy 40–60V, bao gồm sẵn CT ngoài & Wifi.",
     "description": "LuxpowerTek SNA5000-WPV là mẫu biến tần Hybrid/Off-grid phổ thông bán chạy nhất phân khúc dân dụng 5kW 1 pha. Máy hỗ trợ 2 kênh MPPT độc lập tổng PV tới 8kW, công suất hòa lưới/bám tải và dự phòng Back-up 5kW, sạc/xả pin 48V (40–60V) 110A, hỗ trợ ghép song song tối đa 16 máy (1 pha hoặc 3 pha) và đi kèm sẵn CT ngoài cùng module Wifi.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://luxpower.vn/wp-content/uploads/2025/03/lxpsna3-6-Photoroom-1.jpg",
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -13921,6 +14890,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng LuxpowerTek (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://luxpower.vn/wp-content/uploads/2025/03/lxpsna3-6-Photoroom-1.jpg"
     ]
   },
   {
@@ -13932,7 +14904,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid Luxpower SNA6000-WPV 6kW 1 pha phiên bản phổ thông, 2 MPPT 8kW (17A/17A), sạc/xả 6kW/140A pin 40–60V, kèm CT ngoài & Wifi.",
     "description": "LuxpowerTek SNA6000-WPV nâng cấp công suất lên 6kW 1 pha cho tải điều hòa, bếp từ và thiết bị gia đình công suất lớn hơn. Thiết bị trang bị 2 MPPT dòng 17A/17A tổng PV 8kW, công suất sạc/xả pin 48V (40–60V) đạt 6kW / 140A, hỗ trợ cổng Gen/Smart Load và đi kèm sẵn CT ngoài cùng module Wifi giám sát LuxCloud.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://luxpower.vn/wp-content/uploads/2025/03/lxpsna3-6-Photoroom-1.jpg",
     "warranty": "Bảo hành chính hãng 2 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -13972,6 +14944,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng LuxpowerTek (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://luxpower.vn/wp-content/uploads/2025/03/lxpsna3-6-Photoroom-1.jpg"
     ]
   },
   {
@@ -13983,7 +14958,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid 1 pha công suất lớn Luxpower SNA2-EU-LT 10K (Phổ thông), 2 MPPT PV tối đa 18kW (26A/26A), sạc/xả 11kW/230A pin 40–60V, kèm CT ngoài.",
     "description": "LuxpowerTek SNA2-EU-LT 10K thuộc thế hệ SNA2 công suất lớn dành cho hệ 1 pha tải nặng. Máy hỗ trợ 2 MPPT dòng lớn 26A/26A nhận PV lên tới 18kW, công suất hòa lưới/dự phòng 10kW, dòng sạc/xả pin 48V (40–60V) lên đến 230A (11kW), hỗ trợ ghép song song mở rộng quy mô và bao gồm sẵn CT ngoài cùng Wifi.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://luxpower.vn/wp-content/uploads/2025/03/sna12f-Photoroom-e1741834594366.jpg",
     "warranty": "Bảo hành chính hãng 3 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -14023,6 +14998,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng LuxpowerTek (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://luxpower.vn/wp-content/uploads/2025/03/sna12f-Photoroom-e1741834594366.jpg"
     ]
   },
   {
@@ -14034,7 +15012,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid 1 pha Luxpower SNA2-LT 12K (Phổ thông), 2 MPPT cực đại 24kW PV (35A/35A), công suất On-grid/Backup 12kW, sạc/xả 12kW/250A, kèm CT ngoài.",
     "description": "LuxpowerTek SNA2-LT 12K mang lại công suất thực 12kW trên điện áp 1 pha với bộ chuyển đổi PV 2 MPPT dòng 35A/35A hỗ trợ lắp tối đa 24kW pin mặt trời. Thiết bị tương thích pin Lithium/Acquy 40–60V với dòng sạc/xả đạt tới 250A (12kW), đi kèm sẵn CT ngoài và Wifi, bảo hành 3 năm.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://luxpower.vn/wp-content/uploads/2025/03/sna12f-Photoroom-e1741834594366.jpg",
     "warranty": "Bảo hành chính hãng 3 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -14074,6 +15052,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng LuxpowerTek (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://luxpower.vn/wp-content/uploads/2025/03/sna12f-Photoroom-e1741834594366.jpg"
     ]
   },
   {
@@ -14085,7 +15066,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid 1 pha công suất đỉnh Luxpower SNA2-EU-LT 14K, 2 MPPT tối đa 28kW PV (35A/35A), On-grid/Backup 14kW, sạc/xả 14kW/250A, kèm CT ngoài.",
     "description": "LuxpowerTek SNA2-EU-LT 14K là model 1 pha công suất lớn nhất dòng SNA2 phổ thông, cung cấp 14kW công suất liên tục cho cả chế độ hòa lưới lẫn dự phòng độc lập. Máy sở hữu 2 kênh MPPT 35A/35A hỗ trợ dàn PV khổng lồ tới 28kW, sạc/xả 14kW/250A cho hệ pin 40–60V, đi kèm CT ngoài và Wifi.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://luxpower.vn/wp-content/uploads/2025/03/sna12f-Photoroom-e1741834594366.jpg",
     "warranty": "Bảo hành chính hãng 3 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -14125,6 +15106,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng LuxpowerTek (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://luxpower.vn/wp-content/uploads/2025/03/sna12f-Photoroom-e1741834594366.jpg"
     ]
   },
   {
@@ -14136,7 +15120,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Hệ thống Hybrid tích hợp All-in-One Luxpower ECO BEAST 6kW 1 pha (kèm CT ngoài), 2 MPPT 8kW (17A/17A), sạc/xả 6kW/140A hệ 40–60V, thiết kế nguyên khối sang trọng.",
     "description": "LuxpowerTek ECO BEAST là giải pháp lưu trữ năng lượng All-in-One tích hợp biến tần Hybrid 6kW và tủ pin lưu trữ đồng bộ theo chuẩn thẩm mỹ cao cấp, lắp đặt nhanh dạng Plug-and-Play. Cụm inverter tích hợp 2 MPPT 8kW (17A/17A), công suất On-grid/Back-up 6kW, sạc/xả 6kW/140A tương thích pin Lithium/Acquy 40–60V, bao gồm sẵn CT ngoài và giám sát thông minh từng cell qua Wifi.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://luxpower.vn/wp-content/uploads/2025/03/luxpower-beast-e1741835605495.jpg",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -14176,6 +15160,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng LuxpowerTek (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://luxpower.vn/wp-content/uploads/2025/03/luxpower-beast-e1741835605495.jpg"
     ]
   },
   {
@@ -14187,7 +15174,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid cao cấp chuẩn IP65 Luxpower LXP-6K-MG 6kW 1 pha, 2 MPPT max 8kW, hòa lưới 6kW, Backup 6kW (PV+Acquy) / 4kW (chỉ Battery), sạc/xả 80A 4kW.",
     "description": "LuxpowerTek LXP-6K-MG là dòng biến tần Hybrid cao cấp chuẩn chống nước bụi IP65 tản nhiệt tự nhiên không quạt, vận hành siêu êm. Máy có 2 kênh MPPT tổng PV tối đa 8kW, công suất hòa lưới On-grid 6kW, chạy Backup 6kW khi kết hợp PV + Battery (hoặc 4kW khi chỉ chạy bằng Battery), dòng sạc/xả 80A (4kW) và ghép song song tới 10 máy.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://luxpower.vn/wp-content/uploads/2025/03/image-Photoroom-1.jpg",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -14227,6 +15214,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng LuxpowerTek (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://luxpower.vn/wp-content/uploads/2025/03/image-Photoroom-1.jpg"
     ]
   },
   {
@@ -14238,7 +15228,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid thế hệ mới Luxpower GEN 2 6kW (GEN-LB-EU), 2 MPPT 18A/18A nhận PV tới 12kWp (DC max 9kW), sạc/xả 6kW 125A/140A, bảo hành 7–10 năm.",
     "description": "LuxpowerTek GEN 2 6kW (Model: GEN-LB-EU) là dòng Hybrid 1 pha thế hệ mới đạt chuẩn IP66 chống bụi nước vượt trội. Thiết bị trang bị 2 MPPT dòng 18A/18A cho phép lắp đặt giàn PV lên tới 12kWp (công suất DC chuyển đổi tối đa 9kW), ngõ ra On-grid/Backup 6kW, sạc/xả 6.000W (125A sạc / 140A xả) với pin 40–60V, hỗ trợ mở rộng bảo hành lên tới 10 năm khi kết hợp pin HinaESS hoặc LuxPower.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://luxpower.vn/wp-content/uploads/2025/03/GEN-LB-EU-6KW-1.jpg",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -14278,6 +15268,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng LuxpowerTek (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://luxpower.vn/wp-content/uploads/2025/03/GEN-LB-EU-6KW-1.jpg"
     ]
   },
   {
@@ -14289,7 +15282,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid thế hệ mới Luxpower GEN-LB-EU 8K 8kW 1 pha, 2 MPPT 25A/25A PV tới 16kWp (DC max 12kW), sạc/xả 8kW 167A/167A, kèm Wifi & Meter, BH 7–10 năm.",
     "description": "LuxpowerTek GEN-LB-EU 8K nâng cấp mạnh mẽ công suất 8kW 1 pha thế hệ mới, trang bị 2 MPPT dòng lớn 25A/25A hỗ trợ lắp đặt PV lên tới 16kWp (công suất DC tối đa 12kW). Máy cấp công suất On-grid/Backup 8kW, sạc/xả pin 40–60V đối xứng 8.000W (167A/167A), đi kèm sẵn Wifi & Meter (BH 1 năm), bảo hành thân máy 7 năm (lên 10 năm với pin HinaESS/LuxPower).",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://luxpower.vn/wp-content/uploads/2025/03/GEN-LB-EU-8KW-1.jpg",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -14329,6 +15322,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng LuxpowerTek (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://luxpower.vn/wp-content/uploads/2025/03/GEN-LB-EU-8KW-1.jpg"
     ]
   },
   {
@@ -14340,7 +15336,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid thế hệ mới Luxpower GEN-LB-EU 10K 10kW 1 pha, 2 MPPT 25A/25A PV tới 20kWp (DC max 15kW), sạc/xả 10kW 210A/210A, kèm Wifi & Meter.",
     "description": "LuxpowerTek GEN-LB-EU 10K là biến tần Hybrid 1 pha 10kW thế hệ mới hỗ trợ giàn pin mặt trời tới 20kWp (DC chuyển đổi tối đa 15kW) qua 2 MPPT dòng cao 25A/25A. Công suất On-grid/Backup đạt 10kW cùng khả năng sạc/xả pin 40–60V tới 10.000W (210A/210A), đi kèm sẵn Wifi & Meter, bảo hành 7 năm (nâng lên 10 năm với pin HinaESS/LuxPower).",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://luxpower.vn/wp-content/uploads/2025/03/GEN-LB-EU-10KW-1.jpg",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -14380,6 +15376,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng LuxpowerTek (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://luxpower.vn/wp-content/uploads/2025/03/GEN-LB-EU-10KW-1.jpg"
     ]
   },
   {
@@ -14391,7 +15390,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid cao cấp Luxpower LXP-12K 12kW 1 pha, 3 MPPT (12000/7000/7000W) DC max 18kW, On-grid 12kW (đỉnh 13.2kVA), Back-up 12kW (tức thời 24kW).",
     "description": "LuxpowerTek LXP-12K (LXP-LB-EU 12K) là siêu phẩm Hybrid 1 pha áp thấp công suất lớn với 3 kênh MPPT độc lập (12000W / 7000W / 7000W) và tổng công suất chuyển đổi DC tối đa 18kW. Máy cho công suất hòa lưới 12kW (đỉnh 13.2kVA), Back-up độc lập 12kW với khả năng chịu quá tải tức thời lên tới 24kW khởi động máy nén và động cơ nặng, kèm sẵn Wifi & Meter.",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://luxpower.vn/wp-content/uploads/2025/03/7.png",
     "warranty": "Bảo hành chính hãng 5 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -14431,6 +15430,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng LuxpowerTek (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://luxpower.vn/wp-content/uploads/2025/03/7.png"
     ]
   },
   {
@@ -14442,7 +15444,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid thế hệ mới chuẩn IP66 Luxpower GEN-LB-EU 12K 12kW 1 pha, 3 MPPT (12000/7000/7000W) PV tới 26kWp (DC max 18kW), sạc/xả 12kW/250A.",
     "description": "LuxpowerTek GEN-LB-EU 12K là phiên bản GEN 2 thế hệ mới công suất 12kW 1 pha với 3 MPPT (12000W / 7000W / 7000W) cho phép lắp giàn PV tới 26kWp (DC chuyển đổi tối đa 18kW). Máy hỗ trợ pin lưu trữ 40–60V dòng sạc/xả lên đến 250A (12.000W), chuẩn IP66 lắp đặt ngoài trời, kèm sẵn Wifi & Meter và bảo hành 7 năm (lên 10 năm với pin HinaESS/LuxPower).",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://luxpower.vn/wp-content/uploads/2025/03/gen710k-Photoroom-1.jpg",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -14482,6 +15484,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng LuxpowerTek (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://luxpower.vn/wp-content/uploads/2025/03/gen710k-Photoroom-1.jpg"
     ]
   },
   {
@@ -14493,7 +15498,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid thế hệ mới chuẩn IP66 Luxpower GEN-LB-EU 14K 14kW 1 pha, 3 MPPT (14000/7000/7000W) PV tới 28kWp (DC max 21kW), sạc/xả 14kW/250A.",
     "description": "LuxpowerTek GEN-LB-EU 14K sở hữu công suất Hybrid 1 pha đỉnh cao 14kW cùng 3 MPPT (14000W / 7000W / 7000W) hỗ trợ lắp giàn PV tối đa 28kWp (công suất DC sử dụng tới 21kW). Thiết bị sạc/xả pin 40–60V công suất 14.000W / 250A, đạt chuẩn IP66, đi kèm sẵn Wifi & Meter và bảo hành 7 năm (nâng lên 10 năm với pin HinaESS/LuxPower).",
-    "image": "/src/assets/images/product_solax_x1_hybrid_1795829400282.jpg",
+    "image": "https://luxpower.vn/wp-content/uploads/2025/03/gen710k-Photoroom-1.jpg",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -14533,6 +15538,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng LuxpowerTek (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://luxpower.vn/wp-content/uploads/2025/03/gen710k-Photoroom-1.jpg"
     ]
   },
   {
@@ -14544,7 +15552,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid 3 pha áp thấp 48V Luxpower TriP2-LB-3P 12K, 3 MPPT 1000VDC công suất DC max 18kW, On-grid/Backup 12kW, ghép song song tới 10 máy.",
     "description": "LuxpowerTek TriP2-LB-3P 12K là dòng biến tần Hybrid 3 pha áp thấp (48V) đột phá, cho phép kết hợp pin Lithium 48V chi phí hợp lý vào hệ thống điện 3 pha 380/400V. Máy tích hợp 3 MPPT điện áp max 1000VDC tổng DC tối đa 18kW, công suất hòa lưới/Backup 12kW, chuẩn bảo vệ IP66 và ghép song song tối đa 10 máy (lên 120kW), đi kèm Wifi & Meter.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://codienhaiau.com/wp-content/uploads/2026/04/TriP2-LB-3P-12K.jpg",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -14584,6 +15592,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng LuxpowerTek (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://codienhaiau.com/wp-content/uploads/2026/04/TriP2-LB-3P-12K.jpg"
     ]
   },
   {
@@ -14595,7 +15606,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid 3 pha áp thấp 48V Luxpower TriP2-LB-3P 15K, 3 MPPT 1000VDC công suất DC tổng 22.5kW, On-grid/Backup 15kW, song song tới 10 máy.",
     "description": "LuxpowerTek TriP2-LB-3P 15K mang công suất 15kW 3 pha kết hợp hệ pin lưu trữ áp thấp 48V (40–60V). Thiết bị sở hữu 3 kênh MPPT 1000VDC cho phép đạt tổng công suất DC tối đa 22.5kW, cấp tải hòa lưới/Backup 15kW, đạt chuẩn IP66 và ghép song song tối đa 10 máy lên đến 150kW, kèm sẵn Wifi & Meter.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://prosolar.vn/storage/uploads/2025-01-09/TriP2-LB-3P-6-15K-3-768x891.png",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -14635,6 +15646,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng LuxpowerTek (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://prosolar.vn/storage/uploads/2025-01-09/TriP2-LB-3P-6-15K-3-768x891.png"
     ]
   },
   {
@@ -14646,7 +15660,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid 3 pha áp thấp 48V Luxpower TriP2-LB-3P 20K, 3 MPPT 1000VDC công suất DC max 30kW, On-grid/Backup 20kW, ghép song song tối đa 10 máy.",
     "description": "LuxpowerTek TriP2-LB-3P 20K là model 3 pha áp thấp 48V công suất lớn nhất dòng TriP2-LB-3P, đạt công suất thực 20kW cho cả On-grid lẫn Back-up. Với 3 MPPT 1000VDC cho phép khai thác tới 30kW DC từ giàn pin mặt trời và hỗ trợ ghép song song 10 máy (200kW), sản phẩm đi kèm Wifi & Meter và bảo hành 7–10 năm.",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://prosolar.vn/storage/uploads/2025-01-09/TriP2-LB-3P-6-15K-3-768x891.png",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -14686,6 +15700,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng LuxpowerTek (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://prosolar.vn/storage/uploads/2025-01-09/TriP2-LB-3P-6-15K-3-768x891.png"
     ]
   },
   {
@@ -14697,7 +15714,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid 3 pha áp cao Luxpower Trip-10K 10kW, pin 100–700V sạc/xả 25A/25A, 2 MPPT 20A/20A DC max 15kW, hỗ trợ lệch pha 100% (0/5/5kW).",
     "description": "LuxpowerTek Trip-10K là dòng biến tần Hybrid 3 pha pin áp cao (HV 100–700V) hiệu suất cao, giảm tổn thất dây dẫn và tăng hiệu quả chuyển đổi. Máy có 2 MPPT dòng 20A/20A công suất DC tối đa 15kW, công suất On-grid/Backup 10kW, dòng sạc/xả pin 25A/25A và hỗ trợ bám tải, xuất tải độc lập riêng biệt từng pha linh hoạt (0kW/5kW/5kW).",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://luxpower.vn/wp-content/uploads/2025/03/Trip-10K-1.jpg",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -14737,6 +15754,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng LuxpowerTek (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://luxpower.vn/wp-content/uploads/2025/03/Trip-10K-1.jpg"
     ]
   },
   {
@@ -14748,7 +15768,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid 3 pha áp cao Luxpower Trip-15K 15kW, pin 100–700V sạc/xả 50A/50A, 3 MPPT 40A/40A/40A DC max 22.5kW, lệch pha riêng biệt 0/7.5/7.5kW.",
     "description": "LuxpowerTek Trip-15K thuộc series Hybrid 3 pha áp cao công suất lớn, trang bị 3 kênh MPPT dòng cực cao 40A/40A/40A với tổng DC tối đa 22.5kW. Thiết bị hỗ trợ pin Lithium/Acquy dải 100–700V dòng sạc/xả 50A/50A, công suất On-grid/Backup 15kW cùng khả năng điều chỉnh công suất bám tải/độc lập riêng biệt từng pha (0kW/7.5kW/7.5kW).",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://luxpower.vn/wp-content/uploads/2025/03/Trip-15K-1.jpg",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -14788,6 +15808,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng LuxpowerTek (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://luxpower.vn/wp-content/uploads/2025/03/Trip-15K-1.jpg"
     ]
   },
   {
@@ -14799,7 +15822,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid 3 pha áp cao Luxpower Trip-20K 20kW, pin 100–700V sạc/xả 50A/50A, 3 MPPT 40A/40A/40A DC max 30kW, lệch pha 0/10/10kW.",
     "description": "LuxpowerTek Trip-20K cung cấp công suất 20kW 3 pha On-grid và Back-up kết hợp dải pin áp cao 100–700V dòng sạc/xả 50A/50A. Máy sở hữu 3 MPPT dòng 40A mỗi kênh đạt tổng công suất DC đầu vào tới 30kW, tùy chỉnh đa chế độ bám tải và xuất tải độc lập từng pha riêng biệt (0kW/10kW/10kW).",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://luxpower.vn/wp-content/uploads/2025/03/Trip-20K-1.jpg",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -14839,6 +15862,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng LuxpowerTek (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://luxpower.vn/wp-content/uploads/2025/03/Trip-20K-1.jpg"
     ]
   },
   {
@@ -14850,7 +15876,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid 3 pha áp cao Luxpower Trip-25K 25kW, pin 100–700V sạc/xả 50A/50A, 3 MPPT 40A/40A/40A DC max 37.5kW, lệch pha 0/12.5/12.5kW.",
     "description": "LuxpowerTek Trip-25K là biến tần Hybrid 3 pha áp cao công suất 25kW dành cho các hệ thống lưu trữ thương mại cỡ vừa. Máy trang bị 3 MPPT dòng 40A/40A/40A khai thác DC tới 37.5kW, tương thích pin 100–700V dòng sạc/xả 50A/50A và tùy chỉnh linh hoạt bám tải, chạy độc lập từng pha (0kW/12.5kW/12.5kW).",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://luxpower.vn/wp-content/uploads/2025/03/trip630k-Photoroom-1.jpg",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -14890,6 +15916,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng LuxpowerTek (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://luxpower.vn/wp-content/uploads/2025/03/trip630k-Photoroom-1.jpg"
     ]
   },
   {
@@ -14901,7 +15930,7 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
     "categoryLabel": "Biến Tần Inverter",
     "shortDesc": "Inverter Hybrid 3 pha áp cao Luxpower Trip-30K 30kW, pin 100–700V sạc/xả lớn 75A/75A, 3 MPPT 40A/40A/40A DC max 45kW, lệch pha 0/15/15kW.",
     "description": "LuxpowerTek Trip-30K là model đầu bảng dòng Hybrid 3 pha áp cao (HV), đáp ứng 30kW công suất hòa lưới và dự phòng cho nhà xưởng, khách sạn và dự án C&I. Máy tích hợp 3 MPPT 40A/40A/40A nhận công suất DC lên tới 45kW, nâng cấp dòng sạc/xả pin áp cao (100–700V) đạt 75A/75A và xuất tải độc lập riêng biệt từng pha tới 15kW (0/15/15kW).",
-    "image": "/src/assets/images/product_solax_x3_hybrid_1795829401204.jpg",
+    "image": "https://luxpower.vn/wp-content/uploads/2025/03/trip630k-Photoroom-1.jpg",
     "warranty": "Bảo hành chính hãng 7 năm",
     "availability": "Sẵn hàng tại kho",
     "specs": [
@@ -14941,6 +15970,9 @@ export const IMPORTED_PRODUCTS: SolarProduct[] = [
         "priceVnd": 0,
         "specHighlight": "Chính Hãng LuxpowerTek (CO/CQ Đầy Đủ)"
       }
+    ],
+    "images": [
+      "https://luxpower.vn/wp-content/uploads/2025/03/trip630k-Photoroom-1.jpg"
     ]
   }
 ];

@@ -159,12 +159,50 @@ function hydrateCmsData(parsed: Partial<CmsData> | null | undefined): CmsData {
       ? (parsed.contactInfo as Partial<ContactInfo>)
       : {};
 
+  const defaultProductsById = new Map(defaults.products.map((prod) => [prod.id, prod]));
+  const mergedProducts = Array.isArray(parsed.products)
+    ? parsed.products.map((prod) => {
+        const def = defaultProductsById.get(prod.id);
+        if (!def) return prod;
+        const hasDefaultImages = Array.isArray(def.images) && def.images.length > 0;
+        const curImages = Array.isArray(prod.images) ? prod.images : [];
+
+        const isGenericPlaceholder =
+          typeof prod.image === 'string' && prod.image.startsWith('/src/assets/images/product_');
+        const hasRealDefaultImage =
+          typeof def.image === 'string' && /^https?:\/\//i.test(def.image);
+
+        // If persisted item has no primary image or still uses a generic local placeholder, backfill from default catalog
+        if ((!prod.image && def.image) || (isGenericPlaceholder && hasRealDefaultImage)) {
+          return {
+            ...prod,
+            image: def.image,
+            images: hasDefaultImages ? def.images : prod.images,
+          };
+        }
+
+        // If persisted item still uses the same primary image and lacks the full gallery, backfill gallery
+        if (
+          hasDefaultImages &&
+          prod.image === def.image &&
+          curImages.length < (def.images?.length ?? 0)
+        ) {
+          return {
+            ...prod,
+            images: def.images,
+          };
+        }
+
+        return prod;
+      })
+    : defaults.products;
+
   return {
     categories:
       Array.isArray(parsed.categories) && parsed.categories.length > 0
         ? parsed.categories
         : defaults.categories,
-    products: Array.isArray(parsed.products) ? parsed.products : defaults.products,
+    products: mergedProducts,
     packages: Array.isArray(parsed.packages) ? parsed.packages : defaults.packages,
     pumps: Array.isArray(parsed.pumps) ? parsed.pumps : defaults.pumps,
     projects: Array.isArray(parsed.projects) ? parsed.projects : defaults.projects,

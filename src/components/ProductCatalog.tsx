@@ -308,7 +308,7 @@ function ProductMedia({
         : '';
   const failed = !activeSrc;
 
-  if (!srcOverride) {
+  if (failed) {
     if (product.customIllustration === 'smart-meter') {
       return (
         <div className={`w-full h-full ${className}`}>
@@ -330,9 +330,6 @@ function ProductMedia({
         </div>
       );
     }
-  }
-
-  if (failed) {
     const fallbackImg = getCategoryFallbackImage(product.category);
     if (fallbackImg) {
       return (
