@@ -1,0 +1,6 @@
+{
+  "name": "AN VUI SOLAR",
+  "description": "Cửa hàng thiết bị điện mặt trời SolaX chính hãng và công cụ dự toán kinh phí lắp đặt điện năng lượng mặt trời minh bạch tại Việt Nam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
