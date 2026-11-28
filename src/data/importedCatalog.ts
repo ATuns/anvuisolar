@@ -1,4 +1,4 @@
-import type { CategoryMenuBranch, SolarProduct } from './solarData';
+import type { CategoryMenuBranch, SolarProduct } from './solarData.ts';
 
 export const IMPORTED_CATEGORY_TREE: CategoryMenuBranch[] = [
   {

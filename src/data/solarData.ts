@@ -1,4 +1,4 @@
-import { IMPORTED_CATEGORY_TREE, IMPORTED_PRODUCTS } from './importedCatalog';
+import { IMPORTED_CATEGORY_TREE, IMPORTED_PRODUCTS } from './importedCatalog.ts';
 
 export type ProductCategory = 'all' | (string & {});
 
