@@ -31,9 +31,10 @@ export function HeroSection({ onNavigate, onOpenQuickQuote }: HeroSectionProps) 
               </div>
 
               <h1
-                className="font-display font-extrabold text-[#0F223D] tracking-tight leading-[1.12] max-w-xl"
+                className="font-display font-extrabold text-[#0F223D] tracking-tight leading-[1.12] w-[573px] max-w-full text-[42.73px]"
                 style={{
-                  fontSize: 'clamp(2.25rem, 3.8vw, 3.5rem)',
+                  width: '573px',
+                  fontSize: '42.73px',
                   textWrap: 'balance',
                 }}
               >

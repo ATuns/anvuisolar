@@ -66,8 +66,11 @@ export function ProductDetailPage({
   const [confirmDelete, setConfirmDelete] = useState<boolean>(false);
   const [addedFeedback, setAddedFeedback] = useState<boolean>(false);
 
-  // Reset local state whenever viewing a different product
+  // Reset local state and jump to top of page immediately whenever viewing a different product
   useEffect(() => {
+    window.scrollTo(0, 0);
+    document.documentElement.scrollTop = 0;
+    document.body.scrollTop = 0;
     if (!product) return;
     setSelectedVariantId(product.variants[0]?.id || '');
     setQty(1);
