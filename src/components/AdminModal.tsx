@@ -1160,7 +1160,7 @@ export function AdminModal({
             })}
           </div>
 
-          {activeTab === 'leads' ? (
+          {activeTab === 'leads' && (
             <button
               type="button"
               onClick={() => void fetchAdminLeads()}
@@ -1170,18 +1170,6 @@ export function AdminModal({
               <RefreshCw className={`w-3.5 h-3.5 ${leadsLoading ? 'animate-spin' : ''}`} aria-hidden="true" />
               <span>Tải lại</span>
             </button>
-          ) : (
-            activeTab !== 'contact' &&
-            !editingId && (
-              <button
-                type="button"
-                onClick={() => startCreate(activeTab)}
-                className="inline-flex items-center gap-1.5 px-4 py-2 text-xs sm:text-sm font-bold text-[#0F223D] bg-[#F5A600] hover:bg-[#DE9500] rounded-lg whitespace-nowrap shrink-0 cursor-pointer"
-              >
-                <Plus className="w-4 h-4" aria-hidden="true" />
-                <span>Thêm mới</span>
-              </button>
-            )
           )}
         </div>
 
@@ -2178,6 +2166,27 @@ export function AdminModal({
           ) : (
             /* ===================== LIST & SETTINGS VIEWS ===================== */
             <div className="space-y-4">
+              {activeTab !== 'leads' && activeTab !== 'contact' && (
+                <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-[#E5EAF0]">
+                  <div>
+                    <h3 className="font-display font-bold text-base sm:text-lg text-[#0F223D]">
+                      {ADMIN_TABS.find((t) => t.id === activeTab)?.label}
+                    </h3>
+                    <p className="text-xs text-[#5C6F87] tabular-nums">
+                      Hiện có {tabCount[activeTab] ?? 0} mục trong danh sách
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => startCreate(activeTab)}
+                    className="inline-flex items-center gap-1.5 px-4 py-2 text-xs sm:text-sm font-bold text-[#0F223D] bg-[#F5A600] hover:bg-[#DE9500] rounded-lg whitespace-nowrap shrink-0 cursor-pointer"
+                  >
+                    <Plus className="w-4 h-4" aria-hidden="true" />
+                    <span>Thêm mới</span>
+                  </button>
+                </div>
+              )}
+
               {activeTab === 'leads' && (
                 <div className="space-y-4">
                   <div className="flex flex-wrap items-center justify-between gap-3">
