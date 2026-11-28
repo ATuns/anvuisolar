@@ -5,11 +5,17 @@ import {
   TurnkeyPackage,
   formatVnd,
 } from '../data/solarData';
+import {
+  InlineAdminAddButton,
+  InlineAdminCardBar,
+  StorefrontAdminActions,
+} from './InlineAdminControls';
 
 interface PackagesAndProofProps {
   packages: TurnkeyPackage[];
   onAddPackageToCart: (pkg: TurnkeyPackage) => void;
   onConsultPackage: (pkg: TurnkeyPackage) => void;
+  adminActions?: StorefrontAdminActions;
 }
 
 const ENGINEERING_STANDARDS = [
@@ -39,6 +45,7 @@ export function PackagesAndProof({
   packages,
   onAddPackageToCart,
   onConsultPackage,
+  adminActions,
 }: PackagesAndProofProps) {
   const [addedPkgId, setAddedPkgId] = useState<string | null>(null);
 
@@ -55,20 +62,29 @@ export function PackagesAndProof({
       {/* Section: Turnkey Packages */}
       <section id="goi-lap-dat" className="bg-[#F7F9FB] py-16 lg:py-24 border-b border-[#E5EAF0]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-2xl mb-12">
-            <p className="text-xs sm:text-sm font-semibold text-[#D48D00] mb-2">
-              Giải pháp trọn gói · Chìa khóa trao tay
-            </p>
-            <h2
-              className="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-[#0F223D] tracking-tight"
-              style={{ textWrap: 'balance' }}
-            >
-              Các gói lắp đặt SolaX phổ biến nhất
-            </h2>
-            <p className="mt-3 text-sm sm:text-base text-[#334863] leading-relaxed">
-              Thiết kế sẵn cấu hình đồng bộ giữa biến tần SolaX, pin lưu trữ Triple Power và tấm pin N-Type
-              600Wp giúp tối ưu hiệu suất và tiết kiệm thời gian chọn thiết bị.
-            </p>
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+            <div className="max-w-2xl">
+              <p className="text-xs sm:text-sm font-semibold text-[#D48D00] mb-2">
+                Giải pháp trọn gói · Chìa khóa trao tay
+              </p>
+              <h2
+                className="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-[#0F223D] tracking-tight"
+                style={{ textWrap: 'balance' }}
+              >
+                Các gói lắp đặt SolaX phổ biến nhất
+              </h2>
+              <p className="mt-3 text-sm sm:text-base text-[#334863] leading-relaxed">
+                Thiết kế sẵn cấu hình đồng bộ giữa biến tần SolaX, pin lưu trữ Triple Power và tấm pin N-Type
+                600Wp giúp tối ưu hiệu suất và tiết kiệm thời gian chọn thiết bị.
+              </p>
+            </div>
+
+            {adminActions?.isAdmin && (
+              <InlineAdminAddButton
+                label="Thêm gói lắp đặt"
+                onClick={() => adminActions.onCreate('packages')}
+              />
+            )}
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
@@ -77,13 +93,21 @@ export function PackagesAndProof({
               return (
                 <article
                   key={pkg.id}
-                  className={`flex flex-col justify-between rounded-2xl p-6 sm:p-8 bg-white border transition-all duration-200 ${
+                  className={`flex flex-col justify-between rounded-2xl bg-white border overflow-hidden transition-all duration-200 ${
                     pkg.featured
                       ? 'border-[#F5A600] shadow-md'
                       : 'border-[#E5EAF0]'
                   }`}
                 >
                   <div>
+                    {adminActions?.isAdmin && (
+                      <InlineAdminCardBar
+                        itemLabel={pkg.name}
+                        onEdit={() => adminActions.onEdit('packages', pkg.id)}
+                        onDelete={() => adminActions.onDelete('packages', pkg.id, pkg.name)}
+                      />
+                    )}
+                    <div className="p-6 sm:p-8 pb-0">
                     <div className="flex items-center justify-between gap-2 text-xs font-medium text-[#5C6F87]">
                       <span>{pkg.systemTypeLabel}</span>
                       <span className="tabular-nums font-semibold text-[#0F223D]">
@@ -132,9 +156,10 @@ export function PackagesAndProof({
                         </li>
                       ))}
                     </ul>
+                    </div>
                   </div>
 
-                  <div className="mt-8 space-y-2.5">
+                  <div className="mt-8 space-y-2.5 px-6 sm:px-8 pb-6 sm:pb-8">
                     <button
                       type="button"
                       onClick={() => onConsultPackage(pkg)}

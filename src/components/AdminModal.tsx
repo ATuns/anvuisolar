@@ -44,6 +44,7 @@ import {
   normalizeImageUrl,
   parseImageLinkInput,
 } from '../utils/imageUrl';
+import { AdminLaunchAction, AdminTab } from './InlineAdminControls';
 
 const ADMIN_ITEMS_PER_PAGE = 15;
 
@@ -57,16 +58,6 @@ export interface CmsDataState {
   contactInfo: ContactInfo;
 }
 
-type AdminTab =
-  | 'leads'
-  | 'products'
-  | 'categories'
-  | 'packages'
-  | 'pumps'
-  | 'projects'
-  | 'blogs'
-  | 'contact';
-
 interface AdminModalProps {
   isOpen: boolean;
   onClose: () => void;
@@ -76,6 +67,9 @@ interface AdminModalProps {
   adminUsername: string | null;
   onAuthSuccess: (token: string, username: string) => void;
   onLogout: () => void;
+  launchAction?: AdminLaunchAction | null;
+  onConsumeLaunchAction?: () => void;
+  onQuickActionSaved?: (message: string) => void;
 }
 
 const IMAGE_PRESETS = [
@@ -120,6 +114,9 @@ export function AdminModal({
   adminUsername,
   onAuthSuccess,
   onLogout,
+  launchAction,
+  onConsumeLaunchAction,
+  onQuickActionSaved,
 }: AdminModalProps) {
   const [authStatus, setAuthStatus] = useState<{
     loading: boolean;
@@ -163,6 +160,7 @@ export function AdminModal({
 
   // Editor state (null = list mode, 'new' = creating, or existing ID = editing)
   const [editingId, setEditingId] = useState<string | null>(null);
+  const [quickReturnToStorefront, setQuickReturnToStorefront] = useState(false);
 
   // Category & Brands Form State
   const [catForm, setCatForm] = useState({
@@ -321,6 +319,218 @@ export function AdminModal({
       active = false;
     };
   }, [isOpen, adminToken, onLogout, fetchAdminLeads]);
+
+  // Handle direct Create/Edit/Tab launch triggered from the public storefront
+  useEffect(() => {
+    if (!isOpen || !adminToken || !launchAction) return;
+
+    setActiveTab(launchAction.tab);
+    setAdminPage(1);
+    setActionError('');
+    setConfirmDeleteId(null);
+
+    if (launchAction.type === 'create') {
+      setQuickReturnToStorefront(true);
+      setEditingId('new');
+      if (launchAction.tab === 'categories') {
+        setCatForm({ id: '', label: '', description: '', brands: [] });
+        setNewBrandInput('');
+      } else if (launchAction.tab === 'products') {
+        const matchedCat =
+          cmsData.categories.find((c) => c.id === launchAction.presetCategory) ??
+          cmsData.categories[0];
+        setProdForm({
+          name: '',
+          sku: '',
+          brand: launchAction.presetBrand || matchedCat?.brands[0] || 'SolaX',
+          category: matchedCat?.id || 'inverter',
+          warranty: 'Bảo hành chính hãng 5–10 năm',
+          availability: 'Sẵn hàng tại kho',
+          images: [IMAGE_PRESETS[1].value],
+          shortDesc: '',
+          description: '',
+          variants: [
+            { id: `v-${Date.now()}`, label: '5.0 kW', priceVnd: 25_000_000, specHighlight: '' },
+          ],
+          specsText: 'Hiệu suất tối đa: 98,0%\nCấp bảo vệ: IP65',
+        });
+        setNewImageLinkInput('');
+      } else if (launchAction.tab === 'packages') {
+        setPkgForm({
+          name: '',
+          subtitle: '',
+          capacityKwp: 6.0,
+          monthlyBillRange: 'Hóa đơn 2 – 3 triệu/tháng',
+          systemType: 'storage',
+          systemTypeLabel: 'Có lưu trữ Hybrid',
+          priceVnd: 90_000_000,
+          monthlyGenerationKwh: '800 – 900 kWh/tháng',
+          inverterModel: '',
+          batterySpec: '',
+          panelSpec: '',
+          warranty: 'Bảo hành hệ thống 5–10 năm',
+          highlightsText: 'Trọn gói thiết bị chính hãng & lắp đặt hoàn thiện',
+          featured: false,
+        });
+      } else if (launchAction.tab === 'pumps') {
+        setPumpForm({
+          name: '',
+          powerHp: '3 HP (2.2 kW)',
+          panelCapacity: '3.6 kWp (6 tấm 600Wp)',
+          dailyWaterFlow: '60 – 85 m³/ngày',
+          maxHead: 'Cột áp tối đa 60 m',
+          inverterSpec: '',
+          panelSpec: '',
+          priceVnd: 35_000_000,
+          application: '',
+          highlightsText: 'Chạy trực tiếp từ nắng không cần ắc quy',
+        });
+      } else if (launchAction.tab === 'projects') {
+        setProjForm({
+          title: '',
+          category: 'villa',
+          location: '',
+          capacityKwp: '8.4 kWp',
+          equipment: '',
+          beforeBill: '3,000,000 đ/tháng',
+          afterBill: '350,000 đ/tháng',
+          completedDate: 'Tháng 11/2026',
+          image: IMAGE_PRESETS[0].value,
+          summary: '',
+        });
+      } else if (launchAction.tab === 'blogs') {
+        setBlogForm({
+          title: '',
+          category: 'guide',
+          publishedAt: new Date().toLocaleDateString('vi-VN'),
+          readTime: '4 phút đọc',
+          excerpt: '',
+          sections: [{ heading: '1. Nội dung chính', content: '' }],
+        });
+      }
+    } else if (launchAction.type === 'edit') {
+      setQuickReturnToStorefront(true);
+      if (launchAction.tab === 'products') {
+        const item = cmsData.products.find((p) => p.id === launchAction.itemId);
+        if (item) {
+          setEditingId(item.id);
+          const mergedImages: string[] = [];
+          if (item.image?.trim()) mergedImages.push(item.image.trim());
+          if (Array.isArray(item.images)) {
+            for (const u of item.images) {
+              const clean = u?.trim();
+              if (clean && !mergedImages.includes(clean)) mergedImages.push(clean);
+            }
+          }
+          setProdForm({
+            name: item.name,
+            sku: item.sku,
+            brand: item.brand,
+            category: item.category,
+            warranty: item.warranty,
+            availability: item.availability,
+            images: mergedImages,
+            shortDesc: item.shortDesc,
+            description: item.description,
+            variants:
+              item.variants.length > 0
+                ? item.variants.map((v) => ({ ...v }))
+                : [{ id: 'v1', label: 'Tiêu chuẩn', priceVnd: 0, specHighlight: '' }],
+            specsText: item.specs.map((s) => `${s.label}: ${s.value}`).join('\n'),
+          });
+          setNewImageLinkInput('');
+        }
+      } else if (launchAction.tab === 'categories') {
+        const item = cmsData.categories.find((c) => c.id === launchAction.itemId);
+        if (item) {
+          setEditingId(item.id);
+          setCatForm({
+            id: item.id,
+            label: item.label,
+            description: item.description,
+            brands: [...item.brands],
+          });
+          setNewBrandInput('');
+        }
+      } else if (launchAction.tab === 'packages') {
+        const item = cmsData.packages.find((p) => p.id === launchAction.itemId);
+        if (item) {
+          setEditingId(item.id);
+          setPkgForm({
+            name: item.name,
+            subtitle: item.subtitle,
+            capacityKwp: item.capacityKwp,
+            monthlyBillRange: item.monthlyBillRange,
+            systemType: item.systemType,
+            systemTypeLabel: item.systemTypeLabel,
+            priceVnd: item.priceVnd,
+            monthlyGenerationKwh: item.monthlyGenerationKwh,
+            inverterModel: item.inverterModel,
+            batterySpec: item.batterySpec,
+            panelSpec: item.panelSpec,
+            warranty: item.warranty,
+            highlightsText: item.highlights.join('\n'),
+            featured: Boolean(item.featured),
+          });
+        }
+      } else if (launchAction.tab === 'pumps') {
+        const item = cmsData.pumps.find((p) => p.id === launchAction.itemId);
+        if (item) {
+          setEditingId(item.id);
+          setPumpForm({
+            name: item.name,
+            powerHp: item.powerHp,
+            panelCapacity: item.panelCapacity,
+            dailyWaterFlow: item.dailyWaterFlow,
+            maxHead: item.maxHead,
+            inverterSpec: item.inverterSpec,
+            panelSpec: item.panelSpec,
+            priceVnd: item.priceVnd,
+            application: item.application,
+            highlightsText: item.highlights.join('\n'),
+          });
+        }
+      } else if (launchAction.tab === 'projects') {
+        const item = cmsData.projects.find((p) => p.id === launchAction.itemId);
+        if (item) {
+          setEditingId(item.id);
+          setProjForm({
+            title: item.title,
+            category: item.category,
+            location: item.location,
+            capacityKwp: item.capacityKwp,
+            equipment: item.equipment,
+            beforeBill: item.beforeBill,
+            afterBill: item.afterBill,
+            completedDate: item.completedDate,
+            image: item.image,
+            summary: item.summary,
+          });
+        }
+      } else if (launchAction.tab === 'blogs') {
+        const item = cmsData.blogs.find((b) => b.id === launchAction.itemId);
+        if (item) {
+          setEditingId(item.id);
+          setBlogForm({
+            title: item.title,
+            category: item.category,
+            publishedAt: item.publishedAt,
+            readTime: item.readTime,
+            excerpt: item.excerpt,
+            sections:
+              item.sections.length > 0
+                ? item.sections.map((s) => ({ ...s }))
+                : [{ heading: '1. Nội dung', content: '' }],
+          });
+        }
+      }
+    } else if (launchAction.type === 'tab') {
+      setEditingId(null);
+      setQuickReturnToStorefront(launchAction.tab === 'contact');
+    }
+
+    onConsumeLaunchAction?.();
+  }, [isOpen, adminToken, launchAction, cmsData, onConsumeLaunchAction]);
 
   if (!isOpen) return null;
 
@@ -733,7 +943,14 @@ export function AdminModal({
         return;
       }
       onUpdateCmsData(result.data);
-      notify('Đã cập nhật thông tin liên hệ & số Zalo thành công.');
+      const msg = 'Đã cập nhật thông tin liên hệ & số Zalo thành công.';
+      if (quickReturnToStorefront) {
+        setQuickReturnToStorefront(false);
+        onClose();
+        onQuickActionSaved?.(msg);
+      } else {
+        notify(msg);
+      }
     } catch {
       setActionError('Lỗi kết nối máy chủ khi lưu thông tin liên hệ.');
     } finally {
@@ -826,7 +1043,14 @@ export function AdminModal({
       }
       onUpdateCmsData(result.data);
       setEditingId(null);
-      notify(isNew ? 'Đã thêm mục mới thành công.' : 'Đã cập nhật nội dung thành công.');
+      const msg = isNew ? 'Đã thêm mục mới thành công.' : 'Đã cập nhật nội dung thành công.';
+      if (quickReturnToStorefront) {
+        setQuickReturnToStorefront(false);
+        onClose();
+        onQuickActionSaved?.(msg);
+      } else {
+        notify(msg);
+      }
     } catch {
       setActionError('Lỗi kết nối máy chủ khi lưu dữ liệu.');
     } finally {
@@ -1108,11 +1332,15 @@ export function AdminModal({
             </button>
             <button
               type="button"
-              onClick={onClose}
+              onClick={() => {
+                setQuickReturnToStorefront(false);
+                onClose();
+              }}
               className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold text-[#0F223D] bg-[#F5A600] hover:bg-[#DE9500] rounded-lg cursor-pointer"
+              title="Đóng bảng Admin và tiếp tục Thêm/Sửa/Xóa trực tiếp ngoài trang web"
             >
-              <X className="w-3.5 h-3.5" aria-hidden="true" />
-              <span>Đóng</span>
+              <Pencil className="w-3.5 h-3.5" aria-hidden="true" />
+              <span>Sửa ngoài web</span>
             </button>
           </div>
         </div>
@@ -1133,6 +1361,7 @@ export function AdminModal({
                     setEditingId(null);
                     setConfirmDeleteId(null);
                     setActionError('');
+                    setQuickReturnToStorefront(false);
                   }}
                   className={`inline-flex items-center gap-2 px-3.5 py-2 text-xs sm:text-sm font-semibold rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                     isActive

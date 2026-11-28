@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Check } from 'lucide-react';
 import { AdminModal, CmsDataState } from './components/AdminModal';
 import { CartDrawer, CartItem } from './components/CartDrawer';
@@ -7,6 +7,13 @@ import { FloatingZaloButton } from './components/FloatingZaloButton';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { HeroSection } from './components/HeroSection';
+import {
+  AdminLaunchAction,
+  AdminTab,
+  EditableCollectionTab,
+  StorefrontAdminActions,
+  StorefrontAdminBar,
+} from './components/InlineAdminControls';
 import { PackagesAndProof } from './components/PackagesAndProof';
 import { ProductCatalog } from './components/ProductCatalog';
 import { QuoteContext, QuoteModal } from './components/QuoteModal';
@@ -49,7 +56,7 @@ export default function App() {
   const [cartItems, setCartItems] = useState<CartItem[]>([]);
   const [cartOpen, setCartOpen] = useState(false);
   const [quoteContext, setQuoteContext] = useState<QuoteContext | null>(null);
-  const [toastMessage, setToastMessage] = useState<string | null>(null);
+  const [toast, setToast] = useState<{ message: string; showCartLink?: boolean } | null>(null);
   const [selectedCategory, setSelectedCategory] = useState<ProductCategory>('all');
   const [selectedBrand, setSelectedBrand] = useState<string | null>(null);
   const [productPage, setProductPage] = useState<number>(1);
@@ -69,6 +76,7 @@ export default function App() {
   const [adminOpen, setAdminOpen] = useState(false);
   const [adminToken, setAdminToken] = useState<string | null>(null);
   const [adminUsername, setAdminUsername] = useState<string | null>(null);
+  const [adminLaunchAction, setAdminLaunchAction] = useState<AdminLaunchAction | null>(null);
 
   const pressedKeysRef = useRef<Set<string>>(new Set());
   const ctrlXTimestampRef = useRef<number>(0);
@@ -206,11 +214,11 @@ export default function App() {
     setProductPage(page);
   }, [pathname, search, cmsData.categories]);
 
-  const showToast = useCallback((message: string) => {
-    setToastMessage(message);
+  const showToast = useCallback((message: string, showCartLink = false) => {
+    setToast({ message, showCartLink });
     window.setTimeout(() => {
-      setToastMessage((curr) => (curr === message ? null : curr));
-    }, 2600);
+      setToast((curr) => (curr?.message === message ? null : curr));
+    }, 2800);
   }, []);
 
   const handleSelectProductFilter = useCallback(
@@ -267,7 +275,81 @@ export default function App() {
   const handleAdminLogout = useCallback(() => {
     setAdminToken(null);
     setAdminUsername(null);
+    setAdminLaunchAction(null);
   }, []);
+
+  const handleAdminLogoutWithServer = useCallback(async () => {
+    if (adminToken) {
+      try {
+        await fetch('/api/admin/logout', {
+          method: 'POST',
+          headers: { Authorization: `Bearer ${adminToken}` },
+        });
+      } catch {
+        // Ignore network failure on logout
+      }
+    }
+    handleAdminLogout();
+    setAdminOpen(false);
+    showToast('Đã đăng xuất chế độ quản trị');
+  }, [adminToken, handleAdminLogout, showToast]);
+
+  const handleStorefrontAdminDelete = useCallback(
+    async (tab: EditableCollectionTab, itemId: string, itemLabel?: string) => {
+      if (!adminToken) return;
+      try {
+        const res = await fetch(`/api/cms/${tab}/${encodeURIComponent(itemId)}`, {
+          method: 'DELETE',
+          headers: { Authorization: `Bearer ${adminToken}` },
+        });
+        const result = await res.json();
+        if (!res.ok) {
+          if (res.status === 401) {
+            handleAdminLogout();
+            showToast('Phiên đăng nhập Admin đã hết hạn, vui lòng đăng nhập lại');
+            return;
+          }
+          showToast(result.error || 'Không thể xóa mục này');
+          return;
+        }
+        if (result.data) {
+          setCmsData(result.data);
+        }
+        showToast(itemLabel ? `Đã xóa "${itemLabel}"` : 'Đã xóa mục thành công');
+      } catch {
+        showToast('Lỗi kết nối máy chủ khi xóa dữ liệu');
+      }
+    },
+    [adminToken, handleAdminLogout, showToast]
+  );
+
+  const storefrontAdminActions = useMemo<StorefrontAdminActions>(
+    () => ({
+      isAdmin: Boolean(adminToken),
+      onCreate: (
+        tab: EditableCollectionTab,
+        presets?: { presetCategory?: string; presetBrand?: string }
+      ) => {
+        setAdminLaunchAction({
+          type: 'create',
+          tab,
+          presetCategory: presets?.presetCategory,
+          presetBrand: presets?.presetBrand,
+        });
+        setAdminOpen(true);
+      },
+      onEdit: (tab: EditableCollectionTab, itemId: string) => {
+        setAdminLaunchAction({ type: 'edit', tab, itemId });
+        setAdminOpen(true);
+      },
+      onDelete: handleStorefrontAdminDelete,
+      onOpenTab: (tab: AdminTab) => {
+        setAdminLaunchAction({ type: 'tab', tab });
+        setAdminOpen(true);
+      },
+    }),
+    [adminToken, handleStorefrontAdminDelete]
+  );
 
   const addCartItem = useCallback(
     (newItem: Omit<CartItem, 'quantity'>, quantity = 1) => {
@@ -280,7 +362,7 @@ export default function App() {
         }
         return [...prev, { ...newItem, quantity }];
       });
-      showToast(`Đã thêm "${newItem.name}" vào giỏ hàng`);
+      showToast(`Đã thêm "${newItem.name}" vào giỏ hàng`, true);
     },
     [showToast]
   );
@@ -438,6 +520,7 @@ export default function App() {
             onChangePage={handleChangeProductPage}
             onAddToCart={handleAddProductToCart}
             onRequestProductConsult={handleOpenProductConsult}
+            adminActions={storefrontAdminActions}
           />
         </div>
       );
@@ -465,6 +548,7 @@ export default function App() {
             onNavigate={navigate}
             onAddPackageToCart={handleAddPackageToCart}
             onConsultPackage={handleOpenPackageConsult}
+            adminActions={storefrontAdminActions}
           />
         );
 
@@ -475,6 +559,7 @@ export default function App() {
             onNavigate={navigate}
             onAddPumpToCart={handleAddPumpToCart}
             onConsultPump={handleOpenPumpConsult}
+            adminActions={storefrontAdminActions}
           />
         );
 
@@ -484,14 +569,27 @@ export default function App() {
             projects={cmsData.projects}
             onNavigate={navigate}
             onOpenQuickQuote={handleOpenQuickQuote}
+            adminActions={storefrontAdminActions}
           />
         );
 
       case '/blog':
-        return <BlogPage blogs={cmsData.blogs} onNavigate={navigate} />;
+        return (
+          <BlogPage
+            blogs={cmsData.blogs}
+            onNavigate={navigate}
+            adminActions={storefrontAdminActions}
+          />
+        );
 
       case '/lien-he':
-        return <ContactPage contactInfo={cmsData.contactInfo} onNavigate={navigate} />;
+        return (
+          <ContactPage
+            contactInfo={cmsData.contactInfo}
+            onNavigate={navigate}
+            adminActions={storefrontAdminActions}
+          />
+        );
 
       default:
         return (
@@ -514,12 +612,14 @@ export default function App() {
               onChangePage={handleChangeProductPage}
               onAddToCart={handleAddProductToCart}
               onRequestProductConsult={handleOpenProductConsult}
+              adminActions={storefrontAdminActions}
             />
 
             <PackagesAndProof
               packages={cmsData.packages}
               onAddPackageToCart={handleAddPackageToCart}
               onConsultPackage={handleOpenPackageConsult}
+              adminActions={storefrontAdminActions}
             />
           </>
         );
@@ -528,15 +628,27 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-white text-[#0F223D]">
-      <Header
-        currentPath={pathname}
-        cartCount={totalCartCount}
-        products={cmsData.products}
-        categories={cmsData.categories}
-        onNavigate={navigate}
-        onOpenCart={() => setCartOpen(true)}
-        onSelectProductFilter={handleSelectProductFilter}
-      />
+      <div className="sticky top-0 z-40">
+        {adminToken && (
+          <StorefrontAdminBar
+            username={adminUsername}
+            onOpenAdmin={() => {
+              setAdminLaunchAction(null);
+              setAdminOpen(true);
+            }}
+            onLogout={() => void handleAdminLogoutWithServer()}
+          />
+        )}
+        <Header
+          currentPath={pathname}
+          cartCount={totalCartCount}
+          products={cmsData.products}
+          categories={cmsData.categories}
+          onNavigate={navigate}
+          onOpenCart={() => setCartOpen(true)}
+          onSelectProductFilter={handleSelectProductFilter}
+        />
+      </div>
 
       <main className="flex-1">{renderPage()}</main>
 
@@ -572,23 +684,28 @@ export default function App() {
         adminUsername={adminUsername}
         onAuthSuccess={handleAdminAuthSuccess}
         onLogout={handleAdminLogout}
+        launchAction={adminLaunchAction}
+        onConsumeLaunchAction={() => setAdminLaunchAction(null)}
+        onQuickActionSaved={(msg) => showToast(msg)}
       />
 
-      {toastMessage && (
+      {toast && (
         <div
           role="status"
           aria-live="polite"
           className="fixed bottom-20 right-5 z-50 flex items-center gap-3 px-4 py-3 bg-[#0F223D] text-white text-sm font-medium rounded-xl shadow-lg border border-white/10"
         >
           <Check className="w-4 h-4 text-[#F5A600] shrink-0" aria-hidden="true" />
-          <span>{toastMessage}</span>
-          <button
-            type="button"
-            onClick={() => setCartOpen(true)}
-            className="ml-1 text-xs font-semibold text-[#F5A600] hover:underline whitespace-nowrap cursor-pointer"
-          >
-            Xem giỏ
-          </button>
+          <span>{toast.message}</span>
+          {toast.showCartLink && (
+            <button
+              type="button"
+              onClick={() => setCartOpen(true)}
+              className="ml-1 text-xs font-semibold text-[#F5A600] hover:underline whitespace-nowrap cursor-pointer"
+            >
+              Xem giỏ
+            </button>
+          )}
         </div>
       )}
     </div>

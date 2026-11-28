@@ -1,16 +1,21 @@
 import { useEffect, useMemo, useState } from 'react';
 import {
   Check,
+  ChevronDown,
   ChevronLeft,
   ChevronRight,
+  ChevronUp,
   Images,
   Maximize2,
   Minus,
+  Pencil,
   Plus,
   RotateCcw,
   Search,
   ShieldCheck,
   ShoppingBag,
+  Tags,
+  Trash2,
   X,
   ZoomIn,
   ZoomOut,
@@ -23,6 +28,11 @@ import {
   formatVnd,
 } from '../data/solarData';
 import { PaginationBar } from './PaginationBar';
+import {
+  InlineAdminAddButton,
+  InlineAdminCardBar,
+  StorefrontAdminActions,
+} from './InlineAdminControls';
 import { getGoogleDriveFallbackUrl, normalizeImageUrl } from '../utils/imageUrl';
 
 function getProductImages(product: SolarProduct): string[] {
@@ -52,6 +62,7 @@ function getCategoryFallbackImage(category: string): string | null {
 }
 
 const STOREFRONT_PRODUCTS_PER_PAGE = 9;
+const INITIAL_VISIBLE_BRANDS = 5;
 
 interface ProductCatalogProps {
   categories: CategoryMenuBranch[];
@@ -64,6 +75,7 @@ interface ProductCatalogProps {
   onChangePage: (page: number) => void;
   onAddToCart: (product: SolarProduct, variant: ProductVariant, quantity: number) => void;
   onRequestProductConsult: (product: SolarProduct, variant: ProductVariant) => void;
+  adminActions?: StorefrontAdminActions;
 }
 
 function SmartMeterIllustration() {
@@ -386,8 +398,10 @@ export function ProductCatalog({
   onChangePage,
   onAddToCart,
   onRequestProductConsult,
+  adminActions,
 }: ProductCatalogProps) {
   const [searchQuery, setSearchQuery] = useState('');
+  const [showAllBrands, setShowAllBrands] = useState(false);
   const [selectedProduct, setSelectedProduct] = useState<SolarProduct | null>(null);
   const [selectedVariantId, setSelectedVariantId] = useState<string>('');
   const [modalQty, setModalQty] = useState<number>(1);
@@ -395,6 +409,26 @@ export function ProductCatalog({
   const [lightboxOpen, setLightboxOpen] = useState<boolean>(false);
   const [zoomScale, setZoomScale] = useState<number>(1);
   const [recentlyAddedId, setRecentlyAddedId] = useState<string | null>(null);
+  const [confirmDeleteInModal, setConfirmDeleteInModal] = useState<boolean>(false);
+
+  // Reset brand expansion when switching categories
+  useEffect(() => {
+    setShowAllBrands(false);
+  }, [activeCategory]);
+
+  // Keep open detail modal in sync after inline Admin edits or deletes
+  useEffect(() => {
+    if (!selectedProduct) return;
+    const latest = products.find((p) => p.id === selectedProduct.id);
+    if (!latest) {
+      setSelectedProduct(null);
+      setLightboxOpen(false);
+      return;
+    }
+    if (latest !== selectedProduct) {
+      setSelectedProduct(latest);
+    }
+  }, [products, selectedProduct]);
 
   const selectedGallery = useMemo(() => {
     if (!selectedProduct) return [];
@@ -461,6 +495,25 @@ export function ProductCatalog({
     return unique;
   }, [categories, products, activeCategory]);
 
+  const visibleBrands = useMemo(() => {
+    if (showAllBrands || availableBrands.length <= INITIAL_VISIBLE_BRANDS) {
+      return availableBrands;
+    }
+    const firstFive = availableBrands.slice(0, INITIAL_VISIBLE_BRANDS);
+    if (
+      activeBrand &&
+      !firstFive.some((b) => b.toLowerCase() === activeBrand.toLowerCase())
+    ) {
+      const matched = availableBrands.find(
+        (b) => b.toLowerCase() === activeBrand.toLowerCase()
+      );
+      if (matched) return [...firstFive, matched];
+    }
+    return firstFive;
+  }, [availableBrands, showAllBrands, activeBrand]);
+
+  const hiddenBrandCount = Math.max(0, availableBrands.length - visibleBrands.length);
+
   const filteredProducts = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     return products.filter((item) => {
@@ -500,6 +553,7 @@ export function ProductCatalog({
     setActiveImageIndex(0);
     setLightboxOpen(false);
     setZoomScale(1);
+    setConfirmDeleteInModal(false);
   };
 
   const openLightbox = () => {
@@ -541,23 +595,47 @@ export function ProductCatalog({
             </h2>
           </div>
 
-          {/* Search Input */}
-          <div className="relative w-full lg:w-80 shrink-0">
-            <Search
-              className="w-4 h-4 text-[#5C6F87] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
-              aria-hidden="true"
-            />
-            <input
-              type="search"
-              value={searchQuery}
-              onChange={(e) => {
-                setSearchQuery(e.target.value);
-                if (currentPage !== 1) onChangePage(1);
-              }}
-              placeholder="Tìm tên sản phẩm, mã SKU hoặc hãng..."
-              aria-label="Tìm kiếm sản phẩm điện mặt trời"
-              className="w-full h-11 pl-10 pr-4 text-sm text-[#0F223D] bg-[#F7F9FB] border border-[#E5EAF0] rounded-lg focus:bg-white focus:border-[#F5A600] focus:ring-2 focus:ring-[#F5A600]/20 outline-none transition-all"
-            />
+          {/* Search Input + Inline Admin Actions */}
+          <div className="flex flex-col sm:flex-row sm:items-center gap-3 w-full lg:w-auto shrink-0">
+            <div className="relative w-full sm:w-72 lg:w-80 shrink-0">
+              <Search
+                className="w-4 h-4 text-[#5C6F87] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+                aria-hidden="true"
+              />
+              <input
+                type="search"
+                value={searchQuery}
+                onChange={(e) => {
+                  setSearchQuery(e.target.value);
+                  if (currentPage !== 1) onChangePage(1);
+                }}
+                placeholder="Tìm tên sản phẩm, mã SKU hoặc hãng..."
+                aria-label="Tìm kiếm sản phẩm điện mặt trời"
+                className="w-full h-11 pl-10 pr-4 text-sm text-[#0F223D] bg-[#F7F9FB] border border-[#E5EAF0] rounded-lg focus:bg-white focus:border-[#F5A600] focus:ring-2 focus:ring-[#F5A600]/20 outline-none transition-all"
+              />
+            </div>
+
+            {adminActions?.isAdmin && (
+              <div className="flex flex-wrap items-center gap-2 shrink-0">
+                <InlineAdminAddButton
+                  label="Thêm sản phẩm"
+                  onClick={() =>
+                    adminActions.onCreate('products', {
+                      presetCategory: activeCategory !== 'all' ? activeCategory : undefined,
+                      presetBrand: activeBrand || undefined,
+                    })
+                  }
+                />
+                <button
+                  type="button"
+                  onClick={() => adminActions.onOpenTab('categories')}
+                  className="inline-flex items-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-semibold text-[#0F223D] bg-[#FFF8E6] hover:bg-[#FDEFC7] border border-[#F5A600]/70 rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer min-h-[40px]"
+                >
+                  <Tags className="w-4 h-4 text-[#D48D00]" aria-hidden="true" />
+                  <span>Loại &amp; Hãng</span>
+                </button>
+              </div>
+            )}
           </div>
         </div>
 
@@ -598,7 +676,7 @@ export function ProductCatalog({
             Tất cả hãng
           </button>
 
-          {availableBrands.map((brand) => {
+          {visibleBrands.map((brand) => {
             const isSelected = activeBrand?.toLowerCase() === brand.toLowerCase();
             return (
               <button
@@ -615,6 +693,27 @@ export function ProductCatalog({
               </button>
             );
           })}
+
+          {availableBrands.length > INITIAL_VISIBLE_BRANDS && (
+            <button
+              type="button"
+              onClick={() => setShowAllBrands((prev) => !prev)}
+              aria-expanded={showAllBrands}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs sm:text-sm font-semibold text-[#0F223D] bg-[#F7F9FB] hover:bg-[#EDF2F7] border border-[#D4DDE7] rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer min-h-[36px]"
+            >
+              {showAllBrands ? (
+                <>
+                  <span>Thu gọn</span>
+                  <ChevronUp className="w-4 h-4 text-[#5C6F87]" aria-hidden="true" />
+                </>
+              ) : (
+                <>
+                  <span>Xem thêm +{hiddenBrandCount} hãng</span>
+                  <ChevronDown className="w-4 h-4 text-[#D48D00]" aria-hidden="true" />
+                </>
+              )}
+            </button>
+          )}
         </div>
 
         {/* 3-Column Product Grid */}
@@ -648,6 +747,13 @@ export function ProductCatalog({
                   className="group flex flex-col justify-between bg-white border border-[#E5EAF0] rounded-xl overflow-hidden transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md"
                 >
                   <div>
+                    {adminActions?.isAdmin && (
+                      <InlineAdminCardBar
+                        itemLabel={product.name}
+                        onEdit={() => adminActions.onEdit('products', product.id)}
+                        onDelete={() => adminActions.onDelete('products', product.id, product.name)}
+                      />
+                    )}
                     {/* Spacious Uncropped 4:3 Product Showcase */}
                     <button
                       type="button"
@@ -777,7 +883,7 @@ export function ProductCatalog({
             className="bg-white w-full max-w-5xl max-h-[92vh] overflow-y-auto rounded-2xl border border-[#E5EAF0] shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="sticky top-0 z-10 bg-white/95 backdrop-blur-sm px-6 py-4 border-b border-[#E5EAF0] flex items-center justify-between gap-4">
+            <div className="sticky top-0 z-10 bg-white/95 backdrop-blur-sm px-6 py-4 border-b border-[#E5EAF0] flex flex-wrap items-center justify-between gap-3">
               <div className="flex items-center gap-2 text-xs text-[#5C6F87]">
                 <span className="font-semibold text-[#0F223D]">{selectedProduct.brand}</span>
                 <span aria-hidden="true">·</span>
@@ -785,14 +891,62 @@ export function ProductCatalog({
                 <span aria-hidden="true">·</span>
                 <span>Mã: {selectedProduct.sku}</span>
               </div>
-              <button
-                type="button"
-                onClick={() => setSelectedProduct(null)}
-                className="w-9 h-9 inline-flex items-center justify-center rounded-lg text-[#334863] hover:bg-[#F7F9FB] cursor-pointer"
-                aria-label="Đóng chi tiết sản phẩm"
-              >
-                <X className="w-5 h-5" />
-              </button>
+              <div className="flex items-center gap-2">
+                {adminActions?.isAdmin && (
+                  <>
+                    <button
+                      type="button"
+                      onClick={() => adminActions.onEdit('products', selectedProduct.id)}
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-[#0F223D] bg-[#FFF8E6] hover:bg-[#FDEFC7] border border-[#F5A600] rounded-lg transition-colors cursor-pointer"
+                    >
+                      <Pencil className="w-3.5 h-3.5 text-[#D48D00]" aria-hidden="true" />
+                      <span>Sửa sản phẩm</span>
+                    </button>
+                    {confirmDeleteInModal ? (
+                      <div className="inline-flex items-center gap-1.5">
+                        <button
+                          type="button"
+                          onClick={async () => {
+                            await adminActions.onDelete(
+                              'products',
+                              selectedProduct.id,
+                              selectedProduct.name
+                            );
+                            setConfirmDeleteInModal(false);
+                          }}
+                          className="px-2.5 py-1.5 text-xs font-bold text-white bg-red-600 hover:bg-red-700 rounded-lg cursor-pointer"
+                        >
+                          Xác nhận xóa
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => setConfirmDeleteInModal(false)}
+                          className="px-2 py-1.5 text-xs font-semibold text-[#334863] bg-[#F7F9FB] border border-[#D4DDE7] rounded-lg cursor-pointer"
+                        >
+                          Hủy
+                        </button>
+                      </div>
+                    ) : (
+                      <button
+                        type="button"
+                        onClick={() => setConfirmDeleteInModal(true)}
+                        className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-semibold text-red-700 bg-white hover:bg-red-50 border border-red-200 rounded-lg transition-colors cursor-pointer"
+                      >
+                        <Trash2 className="w-3.5 h-3.5" aria-hidden="true" />
+                        <span>Xóa</span>
+                      </button>
+                    )}
+                  </>
+                )}
+                <button
+                  type="button"
+                  onClick={() => setSelectedProduct(null)}
+                  className="w-9 h-9 inline-flex items-center justify-center rounded-lg text-[#334863] hover:bg-[#F7F9FB] cursor-pointer"
+                  aria-label="Đóng chi tiết sản phẩm"
+                >
+                  <X className="w-5 h-5" />
+                </button>
+              </div>
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 p-5 sm:p-8">

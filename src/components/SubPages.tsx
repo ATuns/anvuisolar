@@ -1,4 +1,4 @@
-import { FormEvent, useState } from 'react';
+import { FormEvent, useEffect, useState } from 'react';
 import {
   ArrowRight,
   BookOpen,
@@ -9,6 +9,7 @@ import {
   Mail,
   MapPin,
   MessageCircle,
+  Pencil,
   Phone,
   ShoppingBag,
   X,
@@ -26,6 +27,11 @@ import {
   TurnkeyPackage,
   formatVnd,
 } from '../data/solarData';
+import {
+  InlineAdminAddButton,
+  InlineAdminCardBar,
+  StorefrontAdminActions,
+} from './InlineAdminControls';
 import { getGoogleDriveFallbackUrl, normalizeImageUrl } from '../utils/imageUrl';
 
 interface BreadcrumbProps {
@@ -190,6 +196,7 @@ interface TurnkeyPageProps {
   onNavigate: (path: string) => void;
   onAddPackageToCart: (pkg: TurnkeyPackage) => void;
   onConsultPackage: (pkg: TurnkeyPackage) => void;
+  adminActions?: StorefrontAdminActions;
 }
 
 export function TurnkeyPage({
@@ -197,6 +204,7 @@ export function TurnkeyPage({
   onNavigate,
   onAddPackageToCart,
   onConsultPackage,
+  adminActions,
 }: TurnkeyPageProps) {
   const [addedId, setAddedId] = useState<string | null>(null);
 
@@ -232,14 +240,22 @@ export function TurnkeyPage({
                 vật tư phụ và nhân công lắp đặt hoàn thiện.
               </p>
             </div>
-            <button
-              type="button"
-              onClick={() => onNavigate('/du-toan-chi-phi')}
-              className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-[#0F223D] bg-[#F5A600] hover:bg-[#DE9500] rounded-lg whitespace-nowrap shrink-0 cursor-pointer min-h-[46px]"
-            >
-              <Calculator className="w-4 h-4" aria-hidden="true" />
-              <span>Tự tính theo hóa đơn của bạn</span>
-            </button>
+            <div className="flex flex-wrap items-center gap-3 shrink-0">
+              {adminActions?.isAdmin && (
+                <InlineAdminAddButton
+                  label="Thêm gói lắp đặt"
+                  onClick={() => adminActions.onCreate('packages')}
+                />
+              )}
+              <button
+                type="button"
+                onClick={() => onNavigate('/du-toan-chi-phi')}
+                className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-[#0F223D] bg-[#F5A600] hover:bg-[#DE9500] rounded-lg whitespace-nowrap shrink-0 cursor-pointer min-h-[46px]"
+              >
+                <Calculator className="w-4 h-4" aria-hidden="true" />
+                <span>Tự tính theo hóa đơn của bạn</span>
+              </button>
+            </div>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
@@ -248,11 +264,19 @@ export function TurnkeyPage({
               return (
                 <article
                   key={pkg.id}
-                  className={`flex flex-col justify-between rounded-2xl p-6 sm:p-8 bg-white border ${
+                  className={`flex flex-col justify-between rounded-2xl bg-white border overflow-hidden ${
                     pkg.featured ? 'border-[#F5A600] shadow-md' : 'border-[#E5EAF0]'
                   }`}
                 >
                   <div>
+                    {adminActions?.isAdmin && (
+                      <InlineAdminCardBar
+                        itemLabel={pkg.name}
+                        onEdit={() => adminActions.onEdit('packages', pkg.id)}
+                        onDelete={() => adminActions.onDelete('packages', pkg.id, pkg.name)}
+                      />
+                    )}
+                    <div className="p-6 sm:p-8 pb-0">
                     <div className="flex items-center justify-between text-xs font-medium text-[#5C6F87]">
                       <span>{pkg.systemTypeLabel}</span>
                       <span className="font-semibold text-[#0F223D] tabular-nums">{pkg.capacityKwp} kWp</span>
@@ -292,9 +316,10 @@ export function TurnkeyPage({
                         </li>
                       ))}
                     </ul>
+                    </div>
                   </div>
 
-                  <div className="mt-8 space-y-2.5">
+                  <div className="mt-8 space-y-2.5 px-6 sm:px-8 pb-6 sm:pb-8">
                     <button
                       type="button"
                       onClick={() => onConsultPackage(pkg)}
@@ -350,6 +375,7 @@ interface SolarPumpPageProps {
   onNavigate: (path: string) => void;
   onAddPumpToCart: (pump: SolarPumpSystem) => void;
   onConsultPump: (pump: SolarPumpSystem) => void;
+  adminActions?: StorefrontAdminActions;
 }
 
 export function SolarPumpPage({
@@ -357,6 +383,7 @@ export function SolarPumpPage({
   onNavigate,
   onAddPumpToCart,
   onConsultPump,
+  adminActions,
 }: SolarPumpPageProps) {
   const [addedId, setAddedId] = useState<string | null>(null);
 
@@ -372,18 +399,26 @@ export function SolarPumpPage({
 
       <section className="bg-white py-14 lg:py-20 border-b border-[#E5EAF0]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mb-12">
-            <p className="text-xs sm:text-sm font-semibold text-[#D48D00] mb-2">
-              Giải pháp bơm nước năng lượng mặt trời · Nông nghiệp &amp; Trang trại
-            </p>
-            <h1 className="font-display font-extrabold text-3xl sm:text-4xl text-[#0F223D] tracking-tight">
-              Hệ thống Solar Pump bơm tưới trực tiếp từ nắng
-            </h1>
-            <p className="mt-4 text-sm sm:text-base text-[#334863] leading-relaxed">
-              Không cần kéo điện lưới xa tốn kém, không tốn tiền dầu diesel mỗi vụ tưới. Hệ thống Solar Pump
-              chạy trực tiếp bằng tấm pin năng lượng mặt trời và biến tần bơm MPPT tự động vận hành suốt
-              những ngày nắng cao điểm.
-            </p>
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+            <div className="max-w-3xl">
+              <p className="text-xs sm:text-sm font-semibold text-[#D48D00] mb-2">
+                Giải pháp bơm nước năng lượng mặt trời · Nông nghiệp &amp; Trang trại
+              </p>
+              <h1 className="font-display font-extrabold text-3xl sm:text-4xl text-[#0F223D] tracking-tight">
+                Hệ thống Solar Pump bơm tưới trực tiếp từ nắng
+              </h1>
+              <p className="mt-4 text-sm sm:text-base text-[#334863] leading-relaxed">
+                Không cần kéo điện lưới xa tốn kém, không tốn tiền dầu diesel mỗi vụ tưới. Hệ thống Solar Pump
+                chạy trực tiếp bằng tấm pin năng lượng mặt trời và biến tần bơm MPPT tự động vận hành suốt
+                những ngày nắng cao điểm.
+              </p>
+            </div>
+            {adminActions?.isAdmin && (
+              <InlineAdminAddButton
+                label="Thêm bộ Solar Pump"
+                onClick={() => adminActions.onCreate('pumps')}
+              />
+            )}
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
@@ -392,11 +427,19 @@ export function SolarPumpPage({
               return (
                 <article
                   key={pump.id}
-                  className={`flex flex-col justify-between rounded-2xl p-6 sm:p-8 bg-white border ${
+                  className={`flex flex-col justify-between rounded-2xl bg-white border overflow-hidden ${
                     idx === 1 ? 'border-[#F5A600] shadow-md' : 'border-[#E5EAF0]'
                   }`}
                 >
                   <div>
+                    {adminActions?.isAdmin && (
+                      <InlineAdminCardBar
+                        itemLabel={pump.name}
+                        onEdit={() => adminActions.onEdit('pumps', pump.id)}
+                        onDelete={() => adminActions.onDelete('pumps', pump.id, pump.name)}
+                      />
+                    )}
+                    <div className="p-6 sm:p-8 pb-0">
                     <div className="flex items-center justify-between text-xs text-[#5C6F87]">
                       <span className="inline-flex items-center gap-1.5 font-semibold text-[#0F223D]">
                         <Droplets className="w-4 h-4 text-[#F5A600]" aria-hidden="true" />
@@ -440,9 +483,10 @@ export function SolarPumpPage({
                         </li>
                       ))}
                     </ul>
+                    </div>
                   </div>
 
-                  <div className="mt-8 space-y-2.5">
+                  <div className="mt-8 space-y-2.5 px-6 sm:px-8 pb-6 sm:pb-8">
                     <button
                       type="button"
                       onClick={() => onConsultPump(pump)}
@@ -480,9 +524,15 @@ interface ProjectsPageProps {
   projects: ProjectCase[];
   onNavigate: (path: string) => void;
   onOpenQuickQuote: () => void;
+  adminActions?: StorefrontAdminActions;
 }
 
-export function ProjectsPage({ projects, onNavigate, onOpenQuickQuote }: ProjectsPageProps) {
+export function ProjectsPage({
+  projects,
+  onNavigate,
+  onOpenQuickQuote,
+  adminActions,
+}: ProjectsPageProps) {
   const [filter, setFilter] = useState<'all' | 'residential' | 'villa' | 'commercial'>('all');
 
   const visibleProjects = projects.filter(
@@ -505,13 +555,21 @@ export function ProjectsPage({ projects, onNavigate, onOpenQuickQuote }: Project
               </h1>
             </div>
 
-            <button
-              type="button"
-              onClick={onOpenQuickQuote}
-              className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-[#0F223D] bg-[#F5A600] hover:bg-[#DE9500] rounded-lg whitespace-nowrap shrink-0 cursor-pointer min-h-[46px]"
-            >
-              <span>Đăng ký khảo sát cho công trình của bạn</span>
-            </button>
+            <div className="flex flex-wrap items-center gap-3 shrink-0">
+              {adminActions?.isAdmin && (
+                <InlineAdminAddButton
+                  label="Thêm dự án"
+                  onClick={() => adminActions.onCreate('projects')}
+                />
+              )}
+              <button
+                type="button"
+                onClick={onOpenQuickQuote}
+                className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-[#0F223D] bg-[#F5A600] hover:bg-[#DE9500] rounded-lg whitespace-nowrap shrink-0 cursor-pointer min-h-[46px]"
+              >
+                <span>Đăng ký khảo sát cho công trình của bạn</span>
+              </button>
+            </div>
           </div>
 
           <div className="flex flex-wrap items-center gap-2 mb-10">
@@ -543,6 +601,13 @@ export function ProjectsPage({ projects, onNavigate, onOpenQuickQuote }: Project
                 className="bg-white border border-[#E5EAF0] rounded-2xl overflow-hidden flex flex-col justify-between"
               >
                 <div>
+                  {adminActions?.isAdmin && (
+                    <InlineAdminCardBar
+                      itemLabel={proj.title}
+                      onEdit={() => adminActions.onEdit('projects', proj.id)}
+                      onDelete={() => adminActions.onDelete('projects', proj.id, proj.title)}
+                    />
+                  )}
                   <div className="aspect-[16/10] bg-[#F4F6F9] overflow-hidden">
                     <img
                       src={normalizeImageUrl(proj.image)}
@@ -600,11 +665,22 @@ export function ProjectsPage({ projects, onNavigate, onOpenQuickQuote }: Project
 interface BlogPageProps {
   blogs: BlogPost[];
   onNavigate: (path: string) => void;
+  adminActions?: StorefrontAdminActions;
 }
 
-export function BlogPage({ blogs, onNavigate }: BlogPageProps) {
+export function BlogPage({ blogs, onNavigate, adminActions }: BlogPageProps) {
   const [category, setCategory] = useState<'all' | 'guide' | 'solax' | 'savings'>('all');
   const [activePost, setActivePost] = useState<BlogPost | null>(null);
+
+  useEffect(() => {
+    if (!activePost) return;
+    const latest = blogs.find((b) => b.id === activePost.id);
+    if (!latest) {
+      setActivePost(null);
+    } else if (latest !== activePost) {
+      setActivePost(latest);
+    }
+  }, [blogs, activePost]);
 
   const visiblePosts = blogs.filter((p) => category === 'all' || p.category === category);
 
@@ -614,13 +690,21 @@ export function BlogPage({ blogs, onNavigate }: BlogPageProps) {
 
       <section className="bg-white py-14 lg:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-2xl mb-8">
-            <p className="text-xs sm:text-sm font-semibold text-[#D48D00] mb-2">
-              Kiến thức điện mặt trời · Cẩm nang chọn thiết bị
-            </p>
-            <h1 className="font-display font-extrabold text-3xl sm:text-4xl text-[#0F223D] tracking-tight">
-              Blog &amp; Kinh nghiệm lắp đặt điện mặt trời
-            </h1>
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+            <div className="max-w-2xl">
+              <p className="text-xs sm:text-sm font-semibold text-[#D48D00] mb-2">
+                Kiến thức điện mặt trời · Cẩm nang chọn thiết bị
+              </p>
+              <h1 className="font-display font-extrabold text-3xl sm:text-4xl text-[#0F223D] tracking-tight">
+                Blog &amp; Kinh nghiệm lắp đặt điện mặt trời
+              </h1>
+            </div>
+            {adminActions?.isAdmin && (
+              <InlineAdminAddButton
+                label="Thêm bài viết"
+                onClick={() => adminActions.onCreate('blogs')}
+              />
+            )}
           </div>
 
           <div className="flex flex-wrap items-center gap-2 mb-10">
@@ -649,31 +733,40 @@ export function BlogPage({ blogs, onNavigate }: BlogPageProps) {
             {visiblePosts.map((post) => (
               <article
                 key={post.id}
-                className="bg-white border border-[#E5EAF0] rounded-2xl p-6 sm:p-8 flex flex-col justify-between hover:border-[#CBD5E1] transition-colors"
+                className="bg-white border border-[#E5EAF0] rounded-2xl overflow-hidden flex flex-col justify-between hover:border-[#CBD5E1] transition-colors"
               >
                 <div>
-                  <div className="flex items-center gap-2 text-xs text-[#5C6F87]">
-                    <span className="font-semibold text-[#D48D00]">{post.categoryLabel}</span>
-                    <span aria-hidden="true">·</span>
-                    <span>{post.publishedAt}</span>
-                    <span aria-hidden="true">·</span>
-                    <span>{post.readTime}</span>
+                  {adminActions?.isAdmin && (
+                    <InlineAdminCardBar
+                      itemLabel={post.title}
+                      onEdit={() => adminActions.onEdit('blogs', post.id)}
+                      onDelete={() => adminActions.onDelete('blogs', post.id, post.title)}
+                    />
+                  )}
+                  <div className="p-6 sm:p-8 pb-0">
+                    <div className="flex items-center gap-2 text-xs text-[#5C6F87]">
+                      <span className="font-semibold text-[#D48D00]">{post.categoryLabel}</span>
+                      <span aria-hidden="true">·</span>
+                      <span>{post.publishedAt}</span>
+                      <span aria-hidden="true">·</span>
+                      <span>{post.readTime}</span>
+                    </div>
+
+                    <h2 className="mt-3 font-display font-bold text-xl text-[#0F223D] leading-snug">
+                      <button
+                        type="button"
+                        onClick={() => setActivePost(post)}
+                        className="text-left hover:text-[#1B365D] cursor-pointer"
+                      >
+                        {post.title}
+                      </button>
+                    </h2>
+
+                    <p className="mt-3 text-sm text-[#334863] leading-relaxed">{post.excerpt}</p>
                   </div>
-
-                  <h2 className="mt-3 font-display font-bold text-xl text-[#0F223D] leading-snug">
-                    <button
-                      type="button"
-                      onClick={() => setActivePost(post)}
-                      className="text-left hover:text-[#1B365D] cursor-pointer"
-                    >
-                      {post.title}
-                    </button>
-                  </h2>
-
-                  <p className="mt-3 text-sm text-[#334863] leading-relaxed">{post.excerpt}</p>
                 </div>
 
-                <div className="mt-6 pt-4 border-t border-[#E5EAF0]">
+                <div className="mt-6 mx-6 sm:mx-8 pb-6 sm:pb-8 pt-4 border-t border-[#E5EAF0]">
                   <button
                     type="button"
                     onClick={() => setActivePost(post)}
@@ -711,14 +804,26 @@ export function BlogPage({ blogs, onNavigate }: BlogPageProps) {
                 <span aria-hidden="true">·</span>
                 <span>{activePost.readTime}</span>
               </div>
-              <button
-                type="button"
-                onClick={() => setActivePost(null)}
-                className="w-9 h-9 inline-flex items-center justify-center rounded-lg text-[#334863] hover:bg-[#F7F9FB] cursor-pointer"
-                aria-label="Đóng bài viết"
-              >
-                <X className="w-5 h-5" />
-              </button>
+              <div className="flex items-center gap-2">
+                {adminActions?.isAdmin && (
+                  <button
+                    type="button"
+                    onClick={() => adminActions.onEdit('blogs', activePost.id)}
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-[#0F223D] bg-[#FFF8E6] hover:bg-[#FDEFC7] border border-[#F5A600] rounded-lg transition-colors cursor-pointer"
+                  >
+                    <Pencil className="w-3.5 h-3.5 text-[#D48D00]" aria-hidden="true" />
+                    <span>Sửa bài viết</span>
+                  </button>
+                )}
+                <button
+                  type="button"
+                  onClick={() => setActivePost(null)}
+                  className="w-9 h-9 inline-flex items-center justify-center rounded-lg text-[#334863] hover:bg-[#F7F9FB] cursor-pointer"
+                  aria-label="Đóng bài viết"
+                >
+                  <X className="w-5 h-5" />
+                </button>
+              </div>
             </div>
 
             <div className="p-6 sm:p-8 space-y-6">
@@ -771,9 +876,10 @@ export function BlogPage({ blogs, onNavigate }: BlogPageProps) {
 interface ContactPageProps {
   contactInfo: ContactInfo;
   onNavigate: (path: string) => void;
+  adminActions?: StorefrontAdminActions;
 }
 
-export function ContactPage({ contactInfo, onNavigate }: ContactPageProps) {
+export function ContactPage({ contactInfo, onNavigate, adminActions }: ContactPageProps) {
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
   const [city, setCity] = useState('');
@@ -832,6 +938,16 @@ export function ContactPage({ contactInfo, onNavigate }: ContactPageProps) {
                   Đội ngũ kỹ sư AN VUI SOLAR luôn sẵn sàng tư vấn miễn phí về thiết bị, phương án lắp đặt
                   mái nhà hoặc hệ thống Solar Pump tưới nông nghiệp.
                 </p>
+                {adminActions?.isAdmin && (
+                  <button
+                    type="button"
+                    onClick={() => adminActions.onOpenTab('contact')}
+                    className="mt-4 inline-flex items-center gap-1.5 px-3.5 py-2 text-xs sm:text-sm font-bold text-[#0F223D] bg-[#FFF8E6] hover:bg-[#FDEFC7] border border-[#F5A600] rounded-lg transition-colors cursor-pointer"
+                  >
+                    <Pencil className="w-3.5 h-3.5 text-[#D48D00]" aria-hidden="true" />
+                    <span>Sửa thông tin liên hệ &amp; Zalo</span>
+                  </button>
+                )}
               </div>
 
               <div className="space-y-4 pt-4 border-t border-[#E5EAF0] text-sm">
